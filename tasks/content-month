@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>خطة محتوى شهر كامل — مهام جاهزة | برومبتي</title>
+<meta name="description" content="تطلع 30 فكرة محتوى وتخطيط شهر كامل في جلسة واحدة، من غير ما تقعد كل يوم تفكر.">
+<link rel="canonical" href="https://prompti.pages.dev/tasks/content-month">
+<meta property="og:type" content="article">
+<meta property="og:title" content="خطة محتوى شهر كامل — مهام جاهزة | برومبتي">
+<meta property="og:description" content="تطلع 30 فكرة محتوى وتخطيط شهر كامل في جلسة واحدة، من غير ما تقعد كل يوم تفكر.">
+<meta property="og:url" content="https://prompti.pages.dev/tasks/content-month">
+<meta property="og:image" content="https://prompti.pages.dev/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="خطة محتوى شهر كامل — مهام جاهزة | برومبتي">
+<meta name="twitter:description" content="تطلع 30 فكرة محتوى وتخطيط شهر كامل في جلسة واحدة، من غير ما تقعد كل يوم تفكر.">
+<meta name="twitter:image" content="https://prompti.pages.dev/assets/og-image.png">
+<link rel="stylesheet" href="../assets/fonts.css">
+<link rel="stylesheet" href="../assets/styles.css">
+<link rel="stylesheet" href="../assets/pages.css">
+</head>
+<body>
+<div class="bg"><div class="bg-glow bg-glow-a"></div><div class="bg-glow bg-glow-b"></div><div class="bg-grid"></div></div>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../" aria-label="برومبتي — الصفحة الرئيسية">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7.5A2.5 2.5 0 0 1 6.5 5h4.2c.8 0 1.6.3 2.2.9l.6.6c.6.6 1.4.9 2.2.9h2.8A2.5 2.5 0 0 1 21 9.9v7.6A2.5 2.5 0 0 1 18.5 20h-12A2.5 2.5 0 0 1 4 17.5v-10Z"/><path d="M8.5 13.5h7M8.5 16h4"/></svg></span>
+      <span class="brand-name">برومبتي</span>
+    </a>
+    <nav class="top-nav" aria-label="أقسام الموقع">
+      <a href=".././">المكتبة</a>
+      <a href="../tasks/">مهام جاهزة</a>
+      <a href="../tools/">أدوات</a>
+      <a href="../../ai-tools/">أدوات الذكاء الاصطناعي</a>
+      <a href="../instinct/">برومبتات إنستكت</a>
+      <a href="../youtube/">قناة يوتيوب</a>
+      <a href="../courses/">كورسات مجانية</a>
+      <a href="../content-guide/">دليل المحتوى</a>
+      <a href="../courses/programming-security/">برمجة وأمن</a>
+      <a href="../income/">إزاي تزود دخلك</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap page">
+  <nav class="crumbs"><a href="../">الرئيسية</a> <span>/</span> <a href="./">مهام جاهزة</a></nav>
+  <h1 class="page-title">خطة محتوى شهر كامل</h1>
+  <p class="page-lede">تطلع 30 فكرة محتوى وتخطيط شهر كامل في جلسة واحدة، من غير ما تقعد كل يوم تفكر.</p>
+  <div class="facts">
+    <div><span>الهدف</span><b>تقويم محتوى لشهر: 12–16 بوست، بأفكار ونصوص أولية لكل واحد.</b></div>
+    <div><span>الوقت المتوقع</span><b>ساعة ونص</b></div>
+    <div><span>اللي محتاجه</span><b><ul class="inline-list"><li>وصف جمهورك</li><li>أهم 5 أسئلة بتوصلك من العملاء</li><li>اللي عندك جاهز (صور، منتجات، قصص)</li></ul></b></div>
+  </div>
+  <section class="step">
+  <div class="step-head"><span class="step-num">1</span><h2>حدد أعمدة المحتوى</h2></div>
+  <p class="step-why">قبل الأفكار، حدد 3–4 مواضيع بتتكلم فيها دايمًا.</p>
+  <div class="pblock">
+  <div class="pblock-head"><span>البرومبت</span><button class="copy-btn" type="button">نسخ</button></div>
+  <pre class="pblock-text">شغلي في [المجال] وجمهوري [وصف الجمهور]. اقترح لي 4 أعمدة محتوى أساسية، كل عمود: اسم، إيه اللي بيغطيه، ليه الجمهور مهتم، ونسبة المحتوى الشهرية. لازم يكون فيه عمود تعليمي وواحد يبني ثقة.</pre>
+</div>
+</section>
+<section class="step">
+  <div class="step-head"><span class="step-num">2</span><h2>طلّع 30 فكرة</h2></div>
+  <p class="step-why">أفكار من مصادر حقيقية: أسئلة العملاء، الأخطاء الشائعة، مقارنات.</p>
+  <div class="pblock">
+  <div class="pblock-head"><span>البرومبت</span><button class="copy-btn" type="button">نسخ</button></div>
+  <pre class="pblock-text">اعتمد على أعمدة المحتوى دي وأسئلة العملاء دي [الصق الأسئلة]، وطلّع 30 فكرة بوست لشهر كامل. لكل فكرة: العنوان، الصيغة (ريل/كاروسيل/نص/ستوري)، الفكرة في سطر، وأول جملة. ممنوع أفكار عامة زي «نصائح للنجاح».</pre>
+</div>
+</section>
+<section class="step">
+  <div class="step-head"><span class="step-num">3</span><h2>اختار ووزّع على الشهر</h2></div>
+  <p class="step-why">اختار 14 فكرة ووزّعها على 4 أسابيع.</p>
+  <div class="pblock">
+  <div class="pblock-head"><span>البرومبت</span><button class="copy-btn" type="button">نسخ</button></div>
+  <pre class="pblock-text">من الـ30 فكرة دي، اختار 14 فكرة ووزّعها على 4 أسابيع (3–4 في الأسبوع). وازن بين تعليمي/رأي/قصة. اكتب لكل أسبوع: الهدف، والأفكار بترتيب النشر، وأحسن يوم ووقت.</pre>
+</div>
+</section>
+<section class="step">
+  <div class="step-head"><span class="step-num">4</span><h2>اكتب النصوص</h2></div>
+  <p class="step-why">اكتب نصوص البوستات الـ14 دفعة واحدة.</p>
+  <div class="pblock">
+  <div class="pblock-head"><span>البرومبت</span><button class="copy-btn" type="button">نسخ</button></div>
+  <pre class="pblock-text">اكتب نص كامل لكل بوست من الـ14: أول سطر خطاف، 3–5 سطور، دعوة واحدة، وهاشتاجات مناسبة (5 أقصى). نفس نبرتي: [وصف النبرة]. اكتب بالعامية المصرية البسيطة.</pre>
+</div>
+</section>
+<section class="step">
+  <div class="step-head"><span class="step-num">5</span><h2>جهّز خطة الإنتاج</h2></div>
+  <p class="step-why">إيه اللي محتاج تصوير وإيه اللي نص بس.</p>
+  <div class="pblock">
+  <div class="pblock-head"><span>البرومبت</span><button class="copy-btn" type="button">نسخ</button></div>
+  <pre class="pblock-text">قسّم البوستات الـ14: إيه اللي محتاج تصوير، وإيه اللي تصميم، وإيه اللي نص بس. اعملي قائمة تصوير واحدة تجمع كل الصور المطلوبة في جلسة واحدة، وقوللي إيه اللي ينفع يتعمل بالـAI وإيه اللي لازم يكون حقيقي.</pre>
+</div>
+</section>
+
+  <section class="step">
+    <div class="step-head"><span class="step-num ok">✓</span><h2>النتيجة المتوقعة</h2></div>
+    <p class="step-why">تقويم شهر كامل + نصوص جاهزة + قائمة تصوير واحدة.</p>
+  </section>
+  <section class="callout">
+    <h2>أخطاء تخلي المهمة تفشل</h2>
+    <ul><li>التخطيط لـ30 بوست مش هتعملهم: اختار عدد تقدر عليه.</li><li>نشر بدون أول جملة قوية: 90% من الناس مش هتقرأ.</li><li>نسخ نفس الصيغة كل يوم.</li></ul>
+  </section>
+  <section class="callout">
+    <h2>برومبتات من المكتبة تساعدك</h2>
+    <ul class="related"><li><a href="../?q=خطة محتوى شهر كامل">خطة محتوى شهر كامل</a></li><li><a href="../?q=عشرة هوكات للريلز">عشرة هوكات للريلز</a></li><li><a href="../?q=أعمدة المحتوى بتاعتك">أعمدة المحتوى بتاعتك</a></li><li><a href="../?q=بنك أفكار محتوى لشهر">بنك أفكار محتوى لشهر</a></li></ul>
+  </section>
+  <div class="pager"><a class="btn-load" href="./">كل المهام الجاهزة</a></div>
+</main><footer class="site-footer">
+  <div class="wrap footer-inner">
+    <span class="footer-brand">برومبتي</span>
+    <span class="footer-note">برومبتات عربية مجانية للنسخ</span>
+    <span class="footer-links">
+      <a class="footer-link" href="https://t.me/prompti_ar" target="_blank" rel="noopener">قناة تليجرام</a>
+      <a class="footer-link" href="https://t.me/prompti_ar_bot" target="_blank" rel="noopener">بوت تليجرام</a>
+      <a class="footer-link" href="../instinct/">برومبتات إنستكت</a>
+      <a class="footer-link" href="../youtube/">قناة يوتيوب</a>
+      <a class="footer-link" href="../income/">إزاي تزود دخلك</a>
+      <a class="footer-link" href="../privacy/">سياسة الخصوصية</a>
+      <a class="footer-link" href="../terms/">شروط الاستخدام</a>
+    </span>
+  </div>
+  <div class="wrap footer-legal"><p class="footer-copy">© 2026 برومبتي — جميع الحقوق محفوظة. المحتوى ممنوع نقله أو إعادة نشره بدون إذن.</p></div>
+</footer>
+<script src="../assets/pages.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#16130F">
+<title>برومبت فحص السيرة الذاتية لأنظمة ATS | برومبتي</title>
+<meta name="description" content="برومبت عربي يفحص سيرتك زي نظام التوظيف الآلي: تنسيق بيكسر القراءة، كلمات مفتاحية ناقصة، وأقسام بأسماء غير قياسية، مع إصلاح كل نقطة.">
+<link rel="canonical" href="https://prompti.pages.dev/prompts/career/career-ats-check">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="برومبتي">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:url" content="https://prompti.pages.dev/prompts/career/career-ats-check">
+<meta property="og:title" content="برومبت فحص السيرة الذاتية لأنظمة ATS | برومبتي">
+<meta property="og:description" content="برومبت عربي يفحص سيرتك زي نظام التوظيف الآلي: تنسيق بيكسر القراءة، كلمات مفتاحية ناقصة، وأقسام بأسماء غير قياسية، مع إصلاح كل نقطة.">
+<meta property="og:image" content="https://prompti.pages.dev/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="برومبت فحص السيرة الذاتية لأنظمة ATS | برومبتي">
+<meta name="twitter:description" content="برومبت عربي يفحص سيرتك زي نظام التوظيف الآلي: تنسيق بيكسر القراءة، كلمات مفتاحية ناقصة، وأقسام بأسماء غير قياسية، مع إصلاح كل نقطة.">
+<meta name="twitter:image" content="https://prompti.pages.dev/assets/og-image.png">
+<link rel="stylesheet" href="../../assets/fonts.css">
+<link rel="stylesheet" href="../../assets/styles.css">
+<link rel="stylesheet" href="../../assets/pages.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "برومبت فحص السيرة الذاتية لأنظمة التوظيف", "description": "برومبت عربي يفحص سيرتك زي نظام التوظيف الآلي: تنسيق بيكسر القراءة، كلمات مفتاحية ناقصة، وأقسام بأسماء غير قياسية، مع إصلاح كل نقطة.", "inLanguage": "ar", "url": "https://prompti.pages.dev/prompts/career/career-ats-check", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://prompti.pages.dev/prompts/career/career-ats-check"}, "datePublished": "2026-12-10", "dateModified": "2026-12-10", "author": {"@type": "Organization", "name": "برومبتي", "url": "https://prompti.pages.dev/"}, "publisher": {"@type": "Organization", "name": "برومبتي", "url": "https://prompti.pages.dev/"}, "isPartOf": {"@type": "WebSite", "name": "برومبتي", "url": "https://prompti.pages.dev/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://prompti.pages.dev/"}, {"@type": "ListItem", "position": 2, "name": "برومبتات سيرة ومقابلات", "item": "https://prompti.pages.dev/prompts/career/"}, {"@type": "ListItem", "position": 3, "name": "برومبت فحص السيرة الذاتية لأنظمة التوظيف", "item": "https://prompti.pages.dev/prompts/career/career-ats-check"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "النظام الآلي بيرفضني أكيد لو التنسيق غلط؟", "acceptedAnswer": {"@type": "Answer", "text": "مش أكيد، بس بيقرا سيرتك ناقصة، وساعتها بتتقيّم على جزء من خبرتك. ده أخطر من الرفض الصريح."}}, {"@type": "Question", "name": "أحط الكلمات المفتاحية في قسم المهارات بس؟", "acceptedAnswer": {"@type": "Answer", "text": "لأ. الكلمة لازم تظهر في سياق شغل حقيقي. الحشو في قسم مهارات ملزوق بيتشاف بسهولة."}}, {"@type": "Question", "name": "كل الشركات بتستخدم ATS؟", "acceptedAnswer": {"@type": "Answer", "text": "الشركات الكبيرة أكتر، بس حتى الشركات الصغيرة بتستخدم فلترة نصية. الفحص مفيد في كل الحالات."}}, {"@type": "Question", "name": "ينفع للينكدإن؟", "acceptedAnswer": {"@type": "Answer", "text": "الفحص للسيرة المرفوعة. لينكدإن ليه بحث خاص بيه، وعنوانه وملخصه هما اللي بيحددوا ظهورك."}}]}</script>
+</head>
+<body>
+<div class="bg" aria-hidden="true"><span class="bg-glow bg-glow-a"></span><span class="bg-glow bg-glow-b"></span><span class="bg-grid"></span></div>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../../" aria-label="الصفحة الرئيسية">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7.5A2.5 2.5 0 0 1 6.5 5h4.2c.8 0 1.6.3 2.2.9l.6.6c.6.6 1.4.9 2.2.9h2.8A2.5 2.5 0 0 1 21 9.9v7.6A2.5 2.5 0 0 1 18.5 20h-12A2.5 2.5 0 0 1 4 17.5v-10Z"/><path d="M8.5 13.5h7M8.5 16h4"/></svg></span>
+      <span class="brand-name">برومبتي</span>
+    </a>
+    <nav class="top-nav" aria-label="أقسام الموقع">
+      <a href="../../">المكتبة</a>
+      <a href="../../tasks/">مهام جاهزة</a>
+      <a href="../../tools/">أدوات</a>
+      <a href="../../../ai-tools/">أدوات الذكاء الاصطناعي</a>
+      <a href="../../instinct/">برومبتات إنستكت</a>
+      <a href="../../youtube/">قناة يوتيوب</a>
+      <a href="../../courses/">كورسات مجانية</a>
+      <a href="../../content-guide/">دليل المحتوى</a>
+      <a href="../../courses/programming-security/">برمجة وأمن</a>
+      <a href="../../income/">إزاي تزود دخلك</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap page">
+  <nav class="crumbs" aria-label="مسار التنقل"><a href="../../">الرئيسية</a><span>/</span><a href="./">برومبتات سيرة ومقابلات</a><span>/</span><span>فحص السيرة لأنظمة التوظيف</span></nav>
+  <h1 class="page-title">برومبت فحص السيرة الذاتية لأنظمة التوظيف</h1>
+  <p class="page-lede">سيرتك ممكن تكون قوية ومش بتوصل أصلًا، لأن النظام الآلي مش قادر يقراها. البرومبت ده بيقولك إيه اللي بيكسر القراءة وإيه اللي ناقص من كلمات الإعلان.</p>
+  <div class="facts"><div><span>القسم</span><b>سيرة ومقابلات</b></div><div><span>المناسب لـ</span><b>التقديم على وظائف بتستقبل سير عبر مواقع التوظيف</b></div><div><span>الناتج</span><b>تقرير تنسيق + 10 كلمات مفتاحية + أقسام وإصلاحات</b></div></div>
+  <section class="step">
+    <div class="step-head"><span class="step-num ok">1</span><h2>البرومبت العربي كامل</h2></div>
+    <p class="step-why">انسخه زي ما هو والصقه في المحادثة. اقرأ اللي بين الأقواس المربعة واستبدله بحالتك.</p>
+    <div class="pblock">
+      <div class="pblock-head"><span>النسخة العربية</span><button class="copy-btn" type="button">نسخ</button></div>
+      <pre class="pblock-text">دي سيرتي:
+[الصق نص السيرة].
+والإعلان الوظيفي:
+[الصق الإعلان].
+افحص السيرة:
+1. التحليل الآلي: أي عنصر في التنسيق بيكسر القراءة (جداول، أعمدة، صور، أيقونات، رأس وتذييل، خطوط غريبة) وقولي إزاي يتصلح.
+2. الكلمات المفتاحية: 10 كلمات أساسية من الإعلان، وقولي أي واحدة موجودة في السيرة بنفس الصيغة وأي واحدة ناقصة أو مكتوبة بصيغة تانية.
+3. الأقسام: هل العناوين قياسية (الخبرة، التعليم، المهارات) ولا مبتكرة وصعبة على النظام؟
+4. التواريخ: هل كل فترة لها بداية ونهاية بصيغة واحدة، والفجوات واضحة ولا مخفية؟
+5. الاتصال: هل بيانات التواصل في نص الصفحة مش في الرأس؟
+6. المهارات: هل مكتوبة كقائمة واضحة بأسماء الأدوات اللي النظام بيدور عليها؟
+الإخراج: قائمة المشاكل مرتبة + نسخة نصية نظيفة من السيرة (بدون تصميم) + الكلمات اللي تتحط + تحذير لو الوظيفة متطلبة حاجة مش موجودة فعلاً.</pre>
+    </div>
+    <details class="pen"><summary>النسخة الإنجليزية</summary>
+      <div class="pblock">
+        <div class="pblock-head"><span>English</span><button class="copy-btn" type="button">Copy</button></div>
+        <pre class="pblock-text" dir="ltr">Here is my CV:
+[PASTE CV TEXT].
+And the job ad:
+[PASTE JOB AD].
+Check the CV:
+1. Parsing: which formatting breaks machine reading (tables, columns, images, icons, headers and footers, unusual fonts), and how to fix each.
+2. Keywords: ten key terms from the ad, and which appear in the CV in the same form, which are missing, and which are written differently.
+3. Sections: are the headings standard (experience, education, skills), or creative and hard to parse?
+4. Dates: does every period have a start and end in one format, and are gaps visible rather than hidden?
+5. Contact: are details in the page body rather than the header?
+6. Skills: listed clearly with the tool names the system looks for?
+Output: the issues ranked, a clean plain-text version of the CV, the terms to add, and a warning if the role requires something you genuinely lack.</pre>
+      </div>
+    </details>
+  </section>
+  <section class="step">
+    <div class="step-head"><span class="step-num">2</span><h2>إزاي تستخدمه</h2></div>
+    <div class="hstep"><div class="step-head"><span class="step-num">1</span><h3>الصق نص السيرة مش صورتها</h3></div><p class="step-why">انسخ النص من الملف. النظام الآلي بيقرا النص، ولو بعتله صورة مش هيفهم حاجة.</p></div><div class="hstep"><div class="step-head"><span class="step-num">2</span><h3>الصق الإعلان كامل</h3></div><p class="step-why">الكلمات المفتاحية بتتاخد من الإعلان نفسه، مش من توقعاتك. الإعلان المختصر بيدي نتيجة أقل دقة.</p></div><div class="hstep"><div class="step-head"><span class="step-num">3</span><h3>صلّح التنسيق قبل الكلمات</h3></div><p class="step-why">الجداول والأعمدة والصور بتمنع القراءة أصلًا. إصلاحها الأول قبل أي حاجة تانية.</p></div><div class="hstep"><div class="step-head"><span class="step-num">4</span><h3>قارن النسخة بعد الإصلاح</h3></div><p class="step-why">شغّل نفس الفحص على النسخة المعدّلة، وشوف الكلمات اللي لسه ناقصة. الهدف إن كل كلمة أساسية تظهر مرة على الأقل.</p></div>
+  </section>
+  <section class="step">
+    <div class="step-head"><span class="step-num">3</span><h2>أسئلة شائعة</h2></div>
+    <dl class="faq"><dt>النظام الآلي بيرفضني أكيد لو التنسيق غلط؟</dt><dd>مش أكيد، بس بيقرا سيرتك ناقصة، وساعتها بتتقيّم على جزء من خبرتك. ده أخطر من الرفض الصريح.</dd><dt>أحط الكلمات المفتاحية في قسم المهارات بس؟</dt><dd>لأ. الكلمة لازم تظهر في سياق شغل حقيقي. الحشو في قسم مهارات ملزوق بيتشاف بسهولة.</dd><dt>كل الشركات بتستخدم ATS؟</dt><dd>الشركات الكبيرة أكتر، بس حتى الشركات الصغيرة بتستخدم فلترة نصية. الفحص مفيد في كل الحالات.</dd><dt>ينفع للينكدإن؟</dt><dd>الفحص للسيرة المرفوعة. لينكدإن ليه بحث خاص بيه، وعنوانه وملخصه هما اللي بيحددوا ظهورك.</dd></dl>
+  </section>
+  <section class="callout">
+    <h2>برومبتات قريبة</h2>
+    <ul class="related"><li><a href="./">كل برومبتات السيرة والمقابلات</a></li><li><a href="career-cv-summary">برومبت ملخص السيرة الذاتية</a></li><li><a href="career-star-stories">قصص STAR من إنجازاتك</a></li><li><a href="./#career-cv-gap">شرح فجوة في السيرة</a></li></ul>
+  </section>
+  <p class="updated">آخر تحديث للصفحة: 10 ديسمبر 2026</p>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <span class="footer-brand">برومبتي</span>
+    <span class="footer-note">برومبتات عربية مجانية للنسخ</span>
+    <span class="footer-links">
+      <a class="footer-link" href="https://t.me/prompti_ar" target="_blank" rel="noopener">قناة تليجرام</a>
+      <a class="footer-link" href="https://t.me/prompti_ar_bot" target="_blank" rel="noopener">بوت تليجرام</a>
+      <a class="footer-link" href="../../instinct/">برومبتات إنستكت</a>
+      <a class="footer-link" href="../../youtube/">قناة يوتيوب</a>
+      <a class="footer-link" href="../../income/">إزاي تزود دخلك</a>
+      <a class="footer-link" href="../../privacy/">سياسة الخصوصية</a>
+      <a class="footer-link" href="../../terms/">شروط الاستخدام</a>
+    </span>
+  </div>
+  <div class="wrap footer-legal"><p class="footer-copy">© 2026 برومبتي — جميع الحقوق محفوظة. المحتوى ممنوع نقله أو إعادة نشره بدون إذن.</p></div>
+</footer>
+<script src="../../assets/pages.js" defer></script>
+</body>
+</html>

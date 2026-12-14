@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#16130F">
+<title>برومبت هوك الفيديو: خمس بدايات لأول 3 ثواني | برومبتي</title>
+<meta name="description" content="برومبت عربي يكتب خمس بدايات مختلفة لأول 3 ثواني من نفس الفيديو، كل واحدة بأسلوب مختلف، عشان تختبر أنهي واحدة بتوقف الناس.">
+<link rel="canonical" href="https://prompti.pages.dev/prompts/video/video-hook-variants">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="برومبتي">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:url" content="https://prompti.pages.dev/prompts/video/video-hook-variants">
+<meta property="og:title" content="برومبت هوك الفيديو: خمس بدايات لأول 3 ثواني | برومبتي">
+<meta property="og:description" content="برومبت عربي يكتب خمس بدايات مختلفة لأول 3 ثواني من نفس الفيديو، كل واحدة بأسلوب مختلف، عشان تختبر أنهي واحدة بتوقف الناس.">
+<meta property="og:image" content="https://prompti.pages.dev/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="برومبت هوك الفيديو: خمس بدايات لأول 3 ثواني | برومبتي">
+<meta name="twitter:description" content="برومبت عربي يكتب خمس بدايات مختلفة لأول 3 ثواني من نفس الفيديو، كل واحدة بأسلوب مختلف، عشان تختبر أنهي واحدة بتوقف الناس.">
+<meta name="twitter:image" content="https://prompti.pages.dev/assets/og-image.png">
+<link rel="stylesheet" href="../../assets/fonts.css">
+<link rel="stylesheet" href="../../assets/styles.css">
+<link rel="stylesheet" href="../../assets/pages.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "برومبت هوك الفيديو بالعربي", "description": "برومبت عربي يكتب خمس بدايات مختلفة لأول 3 ثواني من نفس الفيديو، كل واحدة بأسلوب مختلف، عشان تختبر أنهي واحدة بتوقف الناس.", "inLanguage": "ar", "url": "https://prompti.pages.dev/prompts/video/video-hook-variants", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://prompti.pages.dev/prompts/video/video-hook-variants"}, "datePublished": "2026-12-10", "dateModified": "2026-12-10", "author": {"@type": "Organization", "name": "برومبتي", "url": "https://prompti.pages.dev/"}, "publisher": {"@type": "Organization", "name": "برومبتي", "url": "https://prompti.pages.dev/"}, "isPartOf": {"@type": "WebSite", "name": "برومبتي", "url": "https://prompti.pages.dev/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://prompti.pages.dev/"}, {"@type": "ListItem", "position": 2, "name": "برومبتات فيديو", "item": "https://prompti.pages.dev/prompts/video/"}, {"@type": "ListItem", "position": 3, "name": "برومبت هوك الفيديو بالعربي", "item": "https://prompti.pages.dev/prompts/video/video-hook-variants"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "ليه 8 كلمات بالكتير؟", "acceptedAnswer": {"@type": "Answer", "text": "لأن الثلاث ثواني بتاخد 8 لـ12 كلمة بالكتير. أي زيادة معناها إن الجملة هتتقطع."}}, {"@type": "Question", "name": "ينفع استخدمه في إعلان مدفوع؟", "acceptedAnswer": {"@type": "Answer", "text": "أيوه، والهوك هنا أهم من الإعلان العادي لأن التخطي أسرع. جرّب الخمسة بميزانية صغيرة لكل واحد."}}, {"@type": "Question", "name": "البداية اللي فيها رقم دايماً أحسن؟", "acceptedAnswer": {"@type": "Answer", "text": "مش دايماً. الرقم بيشتغل لما يكون مفاجئ وصادق. لو الرقم عادي، بداية السؤال أو الاعتراف بتغلب."}}, {"@type": "Question", "name": "لازم أصوّر الخمسة؟", "acceptedAnswer": {"@type": "Answer", "text": "مش لازم. جرّبهم كتعليق صوتي على نفس اللقطة، وشوف أنهي واحدة خلت الناس تكمل للمشاهدة."}}]}</script>
+</head>
+<body>
+<div class="bg" aria-hidden="true"><span class="bg-glow bg-glow-a"></span><span class="bg-glow bg-glow-b"></span><span class="bg-grid"></span></div>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../../" aria-label="الصفحة الرئيسية">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7.5A2.5 2.5 0 0 1 6.5 5h4.2c.8 0 1.6.3 2.2.9l.6.6c.6.6 1.4.9 2.2.9h2.8A2.5 2.5 0 0 1 21 9.9v7.6A2.5 2.5 0 0 1 18.5 20h-12A2.5 2.5 0 0 1 4 17.5v-10Z"/><path d="M8.5 13.5h7M8.5 16h4"/></svg></span>
+      <span class="brand-name">برومبتي</span>
+    </a>
+    <nav class="top-nav" aria-label="أقسام الموقع">
+      <a href="../../">المكتبة</a>
+      <a href="../../tasks/">مهام جاهزة</a>
+      <a href="../../tools/">أدوات</a>
+      <a href="../../../ai-tools/">أدوات الذكاء الاصطناعي</a>
+      <a href="../../instinct/">برومبتات إنستكت</a>
+      <a href="../../youtube/">قناة يوتيوب</a>
+      <a href="../../courses/">كورسات مجانية</a>
+      <a href="../../content-guide/">دليل المحتوى</a>
+      <a href="../../courses/programming-security/">برمجة وأمن</a>
+      <a href="../../income/">إزاي تزود دخلك</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap page">
+  <nav class="crumbs" aria-label="مسار التنقل"><a href="../../">الرئيسية</a><span>/</span><a href="./">برومبتات فيديو</a><span>/</span><span>خمس بدايات لنفس الفيديو</span></nav>
+  <h1 class="page-title">برومبت هوك الفيديو بالعربي</h1>
+  <p class="page-lede">أول 3 ثواني هي اللي بتحدد إذا كان الفيديو هيتشاف ولا هيتخطى. البرومبت ده بيديك خمس بدايات بأسلوبين مختلفين، تختبر بيهم بدل ما تخمّن.</p>
+  <div class="facts"><div><span>القسم</span><b>فيديو</b></div><div><span>المناسب لـ</span><b>ريلز، تيك توك، شورتس، مقدمة إعلان</b></div><div><span>الناتج</span><b>5 بدايات كل واحدة 8 كلمات كحد أقصى، بنبرات مختلفة</b></div></div>
+  <section class="step">
+    <div class="step-head"><span class="step-num ok">1</span><h2>البرومبت العربي كامل</h2></div>
+    <p class="step-why">انسخه زي ما هو والصقه في المحادثة. اقرأ اللي بين الأقواس المربعة واستبدله بحالتك.</p>
+    <div class="pblock">
+      <div class="pblock-head"><span>النسخة العربية</span><button class="copy-btn" type="button">نسخ</button></div>
+      <pre class="pblock-text">عندي فيديو عن [الموضوع] والجمهور [الجمهور]. اكتب 5 بدايات مختلفة لأول 3 ثواني.
+كل بداية بأسلوب مختلف:
+1. سؤال مباشر يخص مشكلة الجمهور.
+2. جملة تناقض الشائع («كل الناس بتقول… لكن»).
+3. رقم أو نتيجة محددة في أول جملة.
+4. لقطة بصرية غريبة أو غير متوقعة + جملة قصيرة.
+5. اعتراف شخصي قصير من تجربتك.
+القواعد: كل بداية 8 كلمات كحد أقصى، بدون مقدمات زي «في الفيديو ده هنتكلم عن»، وكل واحدة لازم تفهم المشاهد إيه اللي هياخده لو كمل.
+الإخراج: جدول فيه البداية + أول لقطة مقترحة + توقع الجمهور المناسب ليه، وفي الآخر قولي أنهي واحدة أقوى وليه.</pre>
+    </div>
+    <details class="pen"><summary>النسخة الإنجليزية</summary>
+      <div class="pblock">
+        <div class="pblock-head"><span>English</span><button class="copy-btn" type="button">Copy</button></div>
+        <pre class="pblock-text" dir="ltr">I have a video about [TOPIC] for [AUDIENCE]. Write five different openings for the first three seconds.
+Each in a different style:
+1. A direct question about the audience&#x27;s problem.
+2. A line that contradicts the common belief (everyone says... but).
+3. A specific number or result in the first sentence.
+4. A strange or unexpected visual plus one short line.
+5. A short personal confession from your own experience.
+Rules: eight words max each, no throat-clearing like in this video we will talk about, and each must tell the viewer what they get if they stay.
+Output: a table with the opening, the first shot idea, and who it works best for, then tell me which is strongest and why.</pre>
+      </div>
+    </details>
+  </section>
+  <section class="step">
+    <div class="step-head"><span class="step-num">2</span><h2>إزاي تستخدمه</h2></div>
+    <div class="hstep"><div class="step-head"><span class="step-num">1</span><h3>اكتب موضوع الفيديو والجمهور</h3></div><p class="step-why">البداية بتشتغل على مشكلة الجمهور، مش على موضوع الفيديو. حدد الجمهور بدقة الأول.</p></div><div class="hstep"><div class="step-head"><span class="step-num">2</span><h3>صوّر الخمس بدايات</h3></div><p class="step-why">كل بداية في تسجيل منفصل بنفس الإضاءة والخلفية. الاختبار الحقيقي مش في الورق.</p></div><div class="hstep"><div class="step-head"><span class="step-num">3</span><h3>انشر كل واحدة لوحدها</h3></div><p class="step-why">نفس الفيديو بنفس المونتاج، والفرق في أول 3 ثواني بس. كده الرقم بيقولك أي هوك شغال.</p></div><div class="hstep"><div class="step-head"><span class="step-num">4</span><h3>استخدم اللي كسب في السلسلة</h3></div><p class="step-why">الهوك اللي بيوقف الناس هو اللي تكتب بيه باقي فيديوهات الشهر، مش تجرب من الصفر كل مرة.</p></div>
+  </section>
+  <section class="step">
+    <div class="step-head"><span class="step-num">3</span><h2>أسئلة شائعة</h2></div>
+    <dl class="faq"><dt>ليه 8 كلمات بالكتير؟</dt><dd>لأن الثلاث ثواني بتاخد 8 لـ12 كلمة بالكتير. أي زيادة معناها إن الجملة هتتقطع.</dd><dt>ينفع استخدمه في إعلان مدفوع؟</dt><dd>أيوه، والهوك هنا أهم من الإعلان العادي لأن التخطي أسرع. جرّب الخمسة بميزانية صغيرة لكل واحد.</dd><dt>البداية اللي فيها رقم دايماً أحسن؟</dt><dd>مش دايماً. الرقم بيشتغل لما يكون مفاجئ وصادق. لو الرقم عادي، بداية السؤال أو الاعتراف بتغلب.</dd><dt>لازم أصوّر الخمسة؟</dt><dd>مش لازم. جرّبهم كتعليق صوتي على نفس اللقطة، وشوف أنهي واحدة خلت الناس تكمل للمشاهدة.</dd></dl>
+  </section>
+  <section class="callout">
+    <h2>برومبتات قريبة</h2>
+    <ul class="related"><li><a href="./">كل برومبتات الفيديو</a></li><li><a href="video-reel-script">برومبت سكربت ريل 30 ثانية</a></li><li><a href="video-hook-variants">خمس بدايات لنفس الفيديو (من المكتبة)</a></li><li><a href="video-60s-product">برومبت فيديو منتج 60 ثانية</a></li></ul>
+  </section>
+  <p class="updated">آخر تحديث للصفحة: 10 ديسمبر 2026</p>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <span class="footer-brand">برومبتي</span>
+    <span class="footer-note">برومبتات عربية مجانية للنسخ</span>
+    <span class="footer-links">
+      <a class="footer-link" href="https://t.me/prompti_ar" target="_blank" rel="noopener">قناة تليجرام</a>
+      <a class="footer-link" href="https://t.me/prompti_ar_bot" target="_blank" rel="noopener">بوت تليجرام</a>
+      <a class="footer-link" href="../../instinct/">برومبتات إنستكت</a>
+      <a class="footer-link" href="../../youtube/">قناة يوتيوب</a>
+      <a class="footer-link" href="../../income/">إزاي تزود دخلك</a>
+      <a class="footer-link" href="../../privacy/">سياسة الخصوصية</a>
+      <a class="footer-link" href="../../terms/">شروط الاستخدام</a>
+    </span>
+  </div>
+  <div class="wrap footer-legal"><p class="footer-copy">© 2026 برومبتي — جميع الحقوق محفوظة. المحتوى ممنوع نقله أو إعادة نشره بدون إذن.</p></div>
+</footer>
+<script src="../../assets/pages.js" defer></script>
+</body>
+</html>

@@ -974,4 +974,23 @@ window.PROMPTS.push(
   "ar": "ده سجل أسبوعي لوقتي: [الصق: مهمة - مدة - نوع].\nحلّله:\n1. توزيع الوقت على أنواع العمل (تنفيذ، تواصل، اجتماعات، إداري).\n2. أعلى 3 مصادر هدر.\n3. مهام متكررة تصلح لأتمتة أو قالب.\n4. مهام تتفوض ومين ينفع.\n5. إيه اللي يستاهل وقتي فعلًا.\n6. خطة أسبوع جاي: 3 تغييرات بس.\nممنوع: نصايح إنتاجية عامة.",
   "en": "Here's a week of my time: [PASTE: task, duration, type].\nAnalyze it:\n1. Time split by work type (execution, communication, meetings, admin).\n2. The top three sources of waste.\n3. Recurring tasks that fit a template or automation.\n4. Tasks to delegate and to whom.\n5. What actually deserves my time.\n6. Next week's plan: three changes only.\nForbidden: generic productivity advice."
 }
+,
+{
+  "id": "work-leave-request",
+  "section": "work",
+  "title_ar": "طلب إجازة أو إذن",
+  "title_en": "Leave or time-off request",
+  "desc_ar": "طلب إجازة مكتوب صح: مواعيد، تسليم الشغل، ومين هيغطي.",
+  "desc_en": "A well-written leave request: dates, handover, and who covers.",
+  "tags_ar": ["إجازة",
+    "طلب",
+    "مدير",
+    "تسليم"],
+  "tags_en": ["leave",
+    "request",
+    "manager",
+    "handover"],
+  "ar": "عايز أطلب [إجازة / إذن نص يوم / إجازة اضطرارية] من [التاريخ] لـ[التاريخ]، والسبب [عائلي / طبي / سفر / ظرف] — وقول لو مش عايز تذكر السبب.\nالشغل اللي مفتوح عندي وقتها: [المهام]، وفريقي [الأسماء / مفيش فريق].\nاكتب لي:\n1. رسالة طلب قصيرة (4 سطور): المدة بالتواريخ، نوع الإجازة (مدفوعة / من رصيدي)، وإن الشغل مش هيتأثر — من غير تفاصيل شخصية زيادة لو مش عايز.\n2. خطة تسليم: إيه اللي هخلصه قبل الإجازة، إيه اللي مينفعش يستنى، ومين هيغطي كل حاجة.\n3. رسالة تذكير قبل الموعد بأسبوع لو محتاج موافقة رسمية.\n4. رد مهذب لو الرفض جه أو التأجيل مطلوب، مع بديل مقترح (تواريخ تانية أو تغطية جزئية).\n5. سطرين لزملاء الفريق بيقولوا إزاي يتواصلوا معاك في الطوارئ.\nشكل المخرجات: [الطلب] + [خطة التسليم] + [التذكير] + [رد على الرفض] + [رسالة الفريق].\nممنوع: تبرير طويل، أو كلام زي «أرجو التكرم بالموافقة» بلغة قديمة، أو سيب الشغل من غير تسليم.",
+  "en": "I want to request [ANNUAL LEAVE / A HALF DAY / EMERGENCY LEAVE] from [DATE] to [DATE]. Reason: [FAMILY / MEDICAL / TRAVEL / PERSONAL], and say whether I prefer not to state it.\nOpen work at that time: [TASKS]. My team: [NAMES OR NONE].\nWrite me:\n1. A short request (four lines): dates, leave type (paid or from my balance), and that work will not be affected, without extra personal detail if I do not want to share it.\n2. A handover plan: what I finish before leaving, what cannot wait, and who covers each item.\n3. A reminder message a week ahead if formal approval is needed.\n4. A polite reply if it is refused or needs rescheduling, with an alternative (other dates or partial cover).\n5. Two lines for the team on how to reach me in a real emergency.\nOutput shape: [REQUEST] + [HANDOVER] + [REMINDER] + [IF REFUSED] + [TEAM MESSAGE].\nForbidden: long justification, old-fashioned formal pleading, or leaving work with no handover."
+}
 );

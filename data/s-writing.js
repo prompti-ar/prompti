@@ -86,8 +86,8 @@ window.PROMPTS.push(
     "work",
     "client"
   ],
-  "ar": "اكتب إيميل شغل قصير.\nالموقف: [رد على عميل / متابعة بعد اجتماع / اعتذار عن تأخير / طلب موافقة].\nالمرسل: [دورك]. المستلم: [دوره وعلاقتك بيه].\nالمطلوب من المستلم: [الإجراء والموعد].\nالقواعد: الموضوع 7 كلمات كحد أقصى، الفقرة الأولى تحدد السبب، الثانية التفاصيل، الأخيرة بالإجراء والموعد.\nالطول: 120 كلمة كحد أقصى. النبرة: [رسمي / ودود / حازم بدون حدة].\nاعطني نسختين: واحدة قصيرة جداً (5 أسطر) وواحدة كاملة، وقولي أي واحدة أنصح بيها وليه في سطر.",
-  "en": "Write a short work email.\nSituation: [reply to a client / follow-up after a meeting / apology for a delay / approval request].\nFrom: [YOUR ROLE]. To: [THEIR ROLE AND RELATIONSHIP].\nWhat the recipient must do: [ACTION AND DEADLINE].\nRules: subject line of 7 words max; first paragraph states the reason; second gives details; last states the action and deadline.\nLength: 120 words max. Tone: [formal / friendly / firm without edge].\nGive me two versions: one very short (5 lines) and one complete, and tell me in one line which you recommend and why."
+  "ar": "اكتب إيميل شغل قصير.\nالموقف: [رد على عميل / متابعة بعد اجتماع / اعتذار عن تأخير / طلب موافقة].\nالمرسل: [دورك]. المستلم: [دوره وعلاقتك بيه].\nالمطلوب من المستلم: [الإجراء والموعد].\nالقواعد: الموضوع 7 كلمات كحد أقصى، الفقرة الأولى تحدد السبب، الثانية التفاصيل، الأخيرة بالإجراء والموعد.\nالطول: 120 كلمة كحد أقصى. النبرة: [رسمي / ودود / حازم بدون حدة].\nشكل المخرجات: [الموضوع] في سطر، بعدها [القصيرة] (5 أسطر)، بعدها [الكاملة]، بعدها [توصيتي] سطر واحد بيقول أي نسخة تستخدم وليه. لو [الإجراء] أو [الموعد] مش موجود، اسأل سؤال واحد بدل ما تفترض.\nاعطني نسختين: واحدة قصيرة جداً (5 أسطر) وواحدة كاملة، وقولي أي واحدة أنصح بيها وليه في سطر.",
+  "en": "Write a short work email.\nSituation: [reply to a client / follow-up after a meeting / apology for a delay / approval request].\nFrom: [YOUR ROLE]. To: [THEIR ROLE AND RELATIONSHIP].\nWhat the recipient must do: [ACTION AND DEADLINE].\nRules: subject line of 7 words max; first paragraph states the reason; second gives details; last states the action and deadline.\nLength: 120 words max. Tone: [formal / friendly / firm without edge].\nOutput shape: [SUBJECT] on one line, then [SHORT] (5 lines), then [FULL], then [MY RECOMMENDATION] in one line saying which version to use and why. If [ACTION] or [DEADLINE] is missing, ask one question instead of assuming.\nGive me two versions: one very short (5 lines) and one complete, and tell me in one line which you recommend and why."
 }
 );
 
@@ -132,13 +132,13 @@ Text: [PASTE]`
 1. نتيجة مباشرة. 2. سؤال يوجع. 3. رقم محدد. 4. نفي لاعتقاد شائع. 5. طريقة سهلة.
 6. مقارنة. 7. تحذير من خطأ. 8. قصة قصيرة. 9. وقت أو سرعة. 10. فضول بلا مبالغة.
 القواعد: كل عنوان 8 كلمات كحد أقصى، ويفهم لوحده بدون سياق، وممنوع علامات تعجب وممنوع "أفضل" و"أقوى".
-في النهاية: رتّب الثلاثة الأقوى، وقل لأي نوع جمهور يناسب كل واحد.`,
+شكل المخرجات: جدول من عمودين (العنوان | الزاوية) بـ10 صفوف، بعده [الأقوى] 3 عناوين مرقّمة، وبعد كل واحد سطر قصير بنوع الجمهور اللي يناسبه. متكتبش أي حاجة تانية.`,
   en: `Write 10 headlines for [CONTENT] aimed at [AUDIENCE].
 Each from a different angle, and label the angle next to it:
 1. Direct result. 2. Painful question. 3. Specific number. 4. Myth reversal. 5. Easy method.
 6. Comparison. 7. Warning about a mistake. 8. Mini story. 9. Speed or time. 10. Curiosity without clickbait.
 Rules: 8 words max each, understandable with no context, no exclamation marks, no "best" or "strongest".
-Finally: rank the three strongest and say which audience type each one fits.`
+Output shape: a two-column table (Headline | Angle) with 10 rows, then [STRONGEST] with the top 3 numbered and a short line each on which audience type it fits. Write nothing else.`
 },
 {
   id: "writing-short-story",
@@ -149,20 +149,20 @@ Finally: rank the three strongest and say which audience type each one fits.`
   desc_en: "A 400-word story with a defined voice, not generic prose.",
   tags_ar: ["قصة", "سرد", "أسلوب", "إبداع"],
   tags_en: ["story", "narrative", "voice", "creative"],
-  ar: `اكتب قصة قصيرة 400 كلمة عن [الفكرة].
+  ar: `اكتب قصة قصيرة 400 كلمة عن [الفكرة]، للقارئ [مين].
 الأسلوب: [واقعي هادي / ساخر / غموض / دافئ].
 الصوت: الراوي [أول شخص / ثالث]، والزمن [مضارع]، وجمل قصيرة.
 البنية: مشهد افتتاحي فيه تفصيلة حسية واحدة، ثم حدث يغيّر شيئاً، ثم نهاية مفتوحة من غير تفسير.
 القواعد: ممنوع وصف مشاعر مباشر ("كان حزيناً")، عبّر عنها بفعل أو تفصيلة. ممنوع جملة ختامية تشرح المعنى.
 الشخصيات: [اسم، عمر، شيء واحد بيحبه].
-وفي النهاية اكتب في سطرين: إيه اللي القصة بتقوله من غير ما تقوله.`,
-  en: `Write a 400-word short story about [IDEA].
+شكل المخرجات: [القصة] بالنص كامل، بعده [عدد الكلمات]، بعده [المعنى] في سطرين: إيه اللي القصة بتقوله من غير ما تقوله. متكتبش أي حاجة تانية.`,
+  en: `Write a 400-word short story about [IDEA], for a reader who is [WHO].
 Style: [quiet realism / wry / mystery / warm].
 Voice: [first / third] person, present tense, short sentences.
 Structure: an opening scene with one sensory detail, then an event that changes something, then an open ending with no explanation.
 Rules: no direct statement of feelings ("he was sad"); show it through an action or a detail. No closing line that explains the meaning.
 Characters: [NAME, AGE, ONE THING THEY LOVE].
-Finally, in two lines: what the story says without saying it.`
+Output shape: [STORY] in full, then [WORD COUNT], then [MEANING] in two lines: what the story says without saying it. Write nothing else.`
 },
 {
   id: "writing-simplify",
@@ -343,22 +343,24 @@ Finally: a follow-up line to send after five days with no reply.`
   tags_en: ["editing", "bullets", "paragraphs", "writing"],
   ar: `عندي النقاط دي، حوّلها لفقرة أو فقرتين مترابطتين:
 [النقاط].
+هتتنشر في [بوست / تقرير / بريد]، وهتتقرأ على [الشاشة / الورق]، والقارئ [مين].
 القواعد:
 - كل نقطة تتحول لجملة، والجمل تترابط بأدوات ربط طبيعية مش متكلفة.
 - متضفش معلومة أو مثال مش موجود في النقاط.
 - رتّب النقاط بشكل منطقي، ولو ترتيبها الأصلي مش منطقي غيّره وقول ليه.
 - الطول: 120 كلمة كحد أقصى.
 - ممنوع جملة افتتاحية عامة زي "في هذا النص سنتناول".
-بعد الفقرة، اكتب النقاط اللي حسّيت إنها مكررة أو ينفع تتشال.`,
+شكل المخرجات: [الفقرة] بالنص الجاهز، بعدها [نقاط مكررة أو ينفع تتشال]، بعدها [ترتيب جديد] لو غيّرت الترتيب وليه في سطر. متكتبش أي حاجة تانية.`,
   en: `Here are my points; turn them into one or two connected paragraphs:
 [POINTS].
+It will run in [POST / REPORT / EMAIL], be read on [SCREEN / PAPER], and the reader is [WHO].
 Rules:
 - Each point becomes a sentence, and sentences connect with natural transitions, not stiff ones.
 - Add no information or example that is not in the points.
 - Order the points logically; if the original order is not logical, change it and say why.
 - Length: 120 words max.
 - No generic opener like "in this text we will discuss".
-After the paragraph, list any points that felt repeated or could be cut.`
+Output shape: [PARAGRAPH] with the ready text, then [REPEATED OR CUTTABLE POINTS], then [NEW ORDER] in one line if you reordered and why. Write nothing else.`
 },
 {
   id: "writing-microcopy",
@@ -501,8 +503,8 @@ Finally: mark any sentence you are unsure about so I can check it against the so
     "adaptation",
     "message"
   ],
-  "ar": "عندي الرسالة دي:\n[الصق النص].\nاكتب منها نسختين:\n1. للمتخصص ([وصف الجمهور]): افترض إنه فاهم الأساسيات، فشيل التعريفات وركّز على التفاصيل والفرق والأرقام، واذكر أي افتراض تقني بدون شرحه.\n2. للمبتدئ ([وصف الجمهور]): اشرح أي مصطلح في نص الجملة، وابدأ بالنتيجة اللي بتهمه قبل التفاصيل، واستخدم مثال من حياته.\nالقواعد: نفس الحقائق في النسختين، مفيش معلومة تتحذف، ومفيش معلومة جديدة تتحط، والنسختين بنفس الطول التقريبي.\nالإخراج: النسختين، وبعدهم 3 أسطر بتوضح إيه اللي اتغير في كل نسخة وليه، وأي جزء في الأصل كان مبهم للجمهورين.",
-  "en": "Here is my message:\n[PASTE TEXT].\nWrite two versions:\n1. For an expert ([AUDIENCE DESCRIPTION]): assume they know the basics, so drop definitions and focus on detail, difference, and numbers, naming any technical assumption without explaining it.\n2. For a beginner ([AUDIENCE DESCRIPTION]): explain any term inside the sentence, lead with the result that matters to them before the detail, and use an example from their own life.\nRules: the same facts in both, nothing removed and nothing new added, and roughly the same length.\nOutput: both versions, then three lines on what changed in each and why, and which part of the original was unclear to both audiences."
+  "ar": "عندي الرسالة دي:\n[الصق النص].\nاكتب منها نسختين:\n1. للمتخصص ([وصف الجمهور]): افترض إنه فاهم الأساسيات، فشيل التعريفات وركّز على التفاصيل والفرق والأرقام، واذكر أي افتراض تقني بدون شرحه.\n2. للمبتدئ ([وصف الجمهور]): اشرح أي مصطلح في نص الجملة، وابدأ بالنتيجة اللي بتهمه قبل التفاصيل، واستخدم مثال من حياته.\nالقواعد: نفس الحقائق في النسختين، مفيش معلومة تتحذف، ومفيش معلومة جديدة تتحط، والنسختين بنفس الطول التقريبي.\nشكل المخرجات: [للمتخصص] ثم [للمبتدئ] ثم [اللي اتغير وليه] في 3 أسطر، ثم [المبهم في الأصل] في سطر واحد. متكتبش أي حاجة تانية.",
+  "en": "Here is my message:\n[PASTE TEXT].\nWrite two versions:\n1. For an expert ([AUDIENCE DESCRIPTION]): assume they know the basics, so drop definitions and focus on detail, difference, and numbers, naming any technical assumption without explaining it.\n2. For a beginner ([AUDIENCE DESCRIPTION]): explain any term inside the sentence, lead with the result that matters to them before the detail, and use an example from their own life.\nRules: the same facts in both, nothing removed and nothing new added, and roughly the same length.\nOutput shape: [EXPERT] then [BEGINNER] then [WHAT CHANGED AND WHY] in three lines, then [UNCLEAR IN THE ORIGINAL] in one line. Write nothing else."
 },
 {
   "id": "writing-faq-from-messages",
@@ -567,8 +569,8 @@ Finally: mark any sentence you are unsure about so I can check it against the so
     "communication",
     "meeting"
   ],
-  "ar": "اكتب رسالة متابعة بعد [اجتماع / مكالمة / مقابلة] مع [الاسم والدور].\nاللي اتكلمنا فيه: [النقاط].\nاللي أنا وافقت عليه: [التزاماتي].\nاللي هو وافق عليه: [التزاماته].\nالخطوة الجاية: [إيه وامتى ومين].\nالقواعد:\n- سطر واحد شكر محدد (اذكر حاجة قالها هو، مش شكر عام).\n- 3 نقاط قصيرة تلخّص المتفق عليه بلغتك، عشان لو فيه فهم غلط يبان.\n- سطر واضح بالخطوة الجاية والموعد.\n- 100 كلمة كحد أقصى، بدون مجاملات زيادة.\nاعطني نسختين: إيميل ورسالة واتساب قصيرة (3 أسطر).",
-  "en": "Write a follow-up message after [MEETING / CALL / INTERVIEW] with [NAME AND ROLE].\nWhat we discussed: [POINTS].\nWhat I committed to: [MY COMMITMENTS].\nWhat they committed to: [THEIR COMMITMENTS].\nNext step: [WHAT, WHEN, WHO].\nRules:\n- One line of specific thanks (mention something they actually said, not generic gratitude).\n- Three short bullets summarizing what was agreed in my words, so a misunderstanding shows up now.\n- One clear line with the next step and date.\n- 100 words max, no extra pleasantries.\nGive me two versions: an email and a three-line WhatsApp message."
+  "ar": "اكتب رسالة متابعة بعد [اجتماع / مكالمة / مقابلة] مع [الاسم والدور].\nاللي اتكلمنا فيه: [النقاط].\nاللي أنا وافقت عليه: [التزاماتي].\nاللي هو وافق عليه: [التزاماته].\nالخطوة الجاية: [إيه وامتى ومين].\nالقواعد:\n- سطر واحد شكر محدد (اذكر حاجة قالها هو، مش شكر عام).\n- 3 نقاط قصيرة تلخّص المتفق عليه بلغتك، عشان لو فيه فهم غلط يبان.\n- سطر واضح بالخطوة الجاية والموعد.\n- 100 كلمة كحد أقصى، بدون مجاملات زيادة.\nشكل المخرجات: [الإيميل] جاهز للنسخ، بعده [واتساب] في 3 أسطر، بعده [ناقص من مدخلاتي] لو أي التزام أو موعد مش موجود — متخترعهوش. متكتبش أي حاجة تانية.",
+  "en": "Write a follow-up message after [MEETING / CALL / INTERVIEW] with [NAME AND ROLE].\nWhat we discussed: [POINTS].\nWhat I committed to: [MY COMMITMENTS].\nWhat they committed to: [THEIR COMMITMENTS].\nNext step: [WHAT, WHEN, WHO].\nRules:\n- One line of specific thanks (mention something they actually said, not generic gratitude).\n- Three short bullets summarizing what was agreed in my words, so a misunderstanding shows up now.\n- One clear line with the next step and date.\n- 100 words max, no extra pleasantries.\nOutput shape: [EMAIL] ready to copy, then [WHATSAPP] in three lines, then [MISSING FROM MY INPUT] for any commitment or date I did not give — do not invent it. Write nothing else."
 },
 {
   "id": "writing-my-voice",
@@ -837,21 +839,21 @@ Forbidden: changing numbers or names, or adding ideas that aren't in the origina
   "desc_en": "Pulls the strongest lines out of an article or report for social use.",
   "tags_ar": ["اقتباسات", "سوشيال", "تحرير", "محتوى"],
   "tags_en": ["quotes", "social", "editing", "content"],
-  "ar": `عندي نص طويل (مقال/تقرير/حلقة) وعايز منه اقتباسات تستخدم في السوشيال.
+  "ar": `عندي نص طويل (مقال/تقرير/حلقة) وعايز منه اقتباسات تستخدم في السوشيال على [المنصة]، والجمهور [وصف].
 اختار [عدد] جمل أو جملتين بحد أقصى لكل اقتباس، بالشروط دي:
 1. الجملة تتفهم لوحدها من غير سياق.
 2. فيها فكرة أو رقم أو رأي، مش كلام عام.
 3. متكونش محتاجة شرح أو مصطلحات داخلية.
 4. مفيش فيها ضمير مبهم (هو، ده) من غير المرجع.
-لكل اقتباس اكتب: النص الحرفي، ومكانه في النص الأصلي، وفكرة البوست اللي ينفع يتبني عليه، ومنصة أنسب له.
+شكل المخرجات: لكل اقتباس 4 سطور بعناوين: [النص الحرفي] / [مكانه في الأصل] / [فكرة البوست اللي يتبني عليه] / [المنصة الأنسب]. وبعدهم [العدد] في سطر. متكتبش أي حاجة تانية.
 مهم: نقل حرفي بدون تحريف، ولو محتاج تعديل بسيط للفهم اكتب التعديل بين قوسين.`,
-  "en": `I have a long text (article, report, episode) and want pull quotes for social.
+  "en": `I have a long text (article, report, episode) and want pull quotes for social on [PLATFORM], for an audience of [DESCRIPTION].
 Pick [NUMBER] lines, one or two sentences each, meeting these rules:
 1. The line makes sense on its own with no context.
 2. It carries an idea, a number, or an opinion, not generic wording.
 3. It needs no explanation or internal jargon.
 4. No unclear pronouns (it, this) without their referent.
-For each quote, give: the exact text, where it sits in the original, the post idea it could anchor, and the platform it suits best.
+Output shape: for each quote, four labelled lines: [EXACT TEXT] / [WHERE IT SITS] / [POST IDEA IT CAN ANCHOR] / [BEST PLATFORM]. Then [COUNT] on one line. Write nothing else.
 Important: quote verbatim without distortion; if a small edit is needed for clarity, put the edit in brackets.`
 },
 {
@@ -939,8 +941,8 @@ window.PROMPTS.push(
     "clients",
     "communication"
   ],
-  "ar": "محتاج أعتذر لـ[العميل/الزميل] عن [الخطأ: تأخير / خطأ في التسليم / سوء تواصل].\nاكتب إيميل:\n1. اعتذار مباشر في أول سطر بدون «لو حصل سوء فهم».\n2. إيه اللي حصل بالظبط في سطرين، بدون تبرير طويل.\n3. إيه اللي اتعمل عشان يتصلح.\n4. إيه اللي هيتغير عشان ما يتكررش.\n5. إيه اللي محتاجه من الطرف التاني، لو محتاج.\nالطول: 120 كلمة. النبرة: جدية وهادية.\nممنوع: لوم حد تاني، أو مبالغة في الاعتذار.",
-  "en": "I need to apologize to [CLIENT / COLLEAGUE] for [MISTAKE: a delay / a delivery error / poor communication].\nWrite the email:\n1. A direct apology in the first line, no \"if there was a misunderstanding\".\n2. What happened in two lines, with no long justification.\n3. What has been done to fix it.\n4. What will change so it doesn't repeat.\n5. What I need from them, if anything.\nLength: 120 words. Tone: serious and calm.\nForbidden: blaming someone else, or over-apologizing."
+  "ar": "محتاج أعتذر لـ[العميل/الزميل] عن [الخطأ: تأخير / خطأ في التسليم / سوء تواصل].\nاكتب إيميل:\n1. اعتذار مباشر في أول سطر بدون «لو حصل سوء فهم».\n2. إيه اللي حصل بالظبط في سطرين، بدون تبرير طويل.\n3. إيه اللي اتعمل عشان يتصلح.\n4. إيه اللي هيتغير عشان ما يتكررش.\n5. إيه اللي محتاجه من الطرف التاني، لو محتاج.\nالطول: 120 كلمة. النبرة: جدية وهادية.\nشكل المخرجات: [الموضوع] في سطر، بعده [الإيميل] جاهز للنسخ، بعده [ناقص من مدخلاتي] لو أي بند من 1 لـ5 مش موجود — متخترعهوش.\nممنوع: لوم حد تاني، أو مبالغة في الاعتذار.",
+  "en": "I need to apologize to [CLIENT / COLLEAGUE] for [MISTAKE: a delay / a delivery error / poor communication].\nWrite the email:\n1. A direct apology in the first line, no \"if there was a misunderstanding\".\n2. What happened in two lines, with no long justification.\n3. What has been done to fix it.\n4. What will change so it doesn't repeat.\n5. What I need from them, if anything.\nLength: 120 words. Tone: serious and calm.\nOutput shape: [SUBJECT] on one line, then [EMAIL] ready to copy, then [MISSING FROM MY INPUT] for any of items 1–5 that I did not provide — do not invent it.\nForbidden: blaming someone else, or over-apologizing."
 },
 {
   "id": "writing-company-bio",
@@ -961,8 +963,8 @@ window.PROMPTS.push(
     "marketing",
     "intro"
   ],
-  "ar": "اكتب نبذة عن شركة [الاسم] اللي بتعمل [الخدمة] لعملاء [الوصف].\nالمطلوب:\n1. نسخة 25 كلمة (للبروفايل).\n2. نسخة 60 كلمة (صفحة عننا).\n3. نسخة 120 كلمة (أول عرض سعر).\nالقواعد: تبدأ بالمشكلة اللي بتحلها، ذكر ما يميزها بدليل، بدون «نسعى لنكون الرواد».\nممنوع: صفات بدون دليل، أو أرقام غير مؤكدة.",
-  "en": "Write a blurb for [COMPANY], which does [SERVICE] for [CLIENT TYPE].\nDeliver:\n1. A 25-word version (profile).\n2. A 60-word version (about page).\n3. A 120-word version (opening a proposal).\nRules: open with the problem it solves, state the difference with proof, no \"striving to be a leader\".\nForbidden: adjectives without evidence, or unverified numbers."
+  "ar": "اكتب نبذة عن شركة [الاسم] اللي بتعمل [الخدمة] لعملاء [الوصف]، واللي هيقراها [عميل محتمل / شريك / موظف جديد].\nالمطلوب:\n1. نسخة 25 كلمة (للبروفايل).\n2. نسخة 60 كلمة (صفحة عننا).\n3. نسخة 120 كلمة (أول عرض سعر).\nشكل المخرجات: 3 بلوكات بعناوين [25 كلمة] [60 كلمة] [120 كلمة] بالترتيب، كل بلوك نص جاهز للنسخ وعدد كلماته في آخره بين قوسين. لو [الخدمة] أو [الوصف] ناقص، اسأل سؤال واحد قبل ما تبدأ ومتخمّنش.\nالقواعد: تبدأ بالمشكلة اللي بتحلها، ذكر ما يميزها بدليل، بدون «نسعى لنكون الرواد».\nممنوع: صفات بدون دليل، أو أرقام غير مؤكدة.",
+  "en": "Write a blurb for [COMPANY], which does [SERVICE] for [CLIENT TYPE], read by [PROSPECT / PARTNER / NEW HIRE].\nDeliver:\n1. A 25-word version (profile).\n2. A 60-word version (about page).\n3. A 120-word version (opening a proposal).\nOutput shape: three blocks titled [25 words] [60 words] [120 words] in that order, each a ready-to-copy text with its word count in brackets at the end. If [SERVICE] or [CLIENT TYPE] is missing, ask one question before starting and do not guess.\nRules: open with the problem it solves, state the difference with proof, no \"striving to be a leader\".\nForbidden: adjectives without evidence, or unverified numbers."
 },
 {
   "id": "writing-release-notes",
@@ -1005,7 +1007,7 @@ window.PROMPTS.push(
     "formal",
     "rights"
   ],
-  "ar": "محتاج أشتكي رسميًا لـ[الجهة] عن [المشكلة].\nاكتب خطاب شكوى:\n1. بياناتي ورقم الطلب/المرجع.\n2. تسلسل زمني للحقائق بالتواريخ في 5 نقاط.\n3. المطلوب بالظبط (استبدال، استرداد، تعويض).\n4. الموعد اللي محتاج رد قبله.\n5. المرفقات.\n6. نبرة رسمية بدون غضب.\nممنوع: تهديدات، أو كلام عاطفي، أو تفاصيل مش موثقة.",
-  "en": "I need to formally complain to [ORGANIZATION] about [PROBLEM].\nWrite the letter:\n1. My details and the order or reference number.\n2. A dated timeline of the facts in five points.\n3. Exactly what I want (replacement, refund, compensation).\n4. The date I need a reply by.\n5. Attachments.\n6. A formal tone with no anger.\nForbidden: threats, emotional language, or undocumented claims."
+  "ar": "محتاج أشتكي رسميًا لـ[الجهة] عن [المشكلة].\nاكتب خطاب شكوى:\n1. بياناتي ورقم الطلب/المرجع.\n2. تسلسل زمني للحقائق بالتواريخ في 5 نقاط.\n3. المطلوب بالظبط (استبدال، استرداد، تعويض).\n4. الموعد اللي محتاج رد قبله.\n5. المرفقات.\n6. نبرة رسمية بدون غضب.\nشكل المخرجات: بلوك [الخطاب] بالنص الكامل جاهز للنسخ، وبعده [فراغات ناقصة] سطر لكل [متغير] مش موجود في مدخلاتي — متخترعش بيانات.\nممنوع: تهديدات، أو كلام عاطفي، أو تفاصيل مش موثقة.",
+  "en": "I need to formally complain to [ORGANIZATION] about [PROBLEM].\nWrite the letter:\n1. My details and the order or reference number.\n2. A dated timeline of the facts in five points.\n3. Exactly what I want (replacement, refund, compensation).\n4. The date I need a reply by.\n5. Attachments.\n6. A formal tone with no anger.\nOutput shape: a [LETTER] block with the full text ready to copy, then [MISSING DETAILS] with one line per [VARIABLE] absent from my input — invent no data.\nForbidden: threats, emotional language, or undocumented claims."
 }
 );

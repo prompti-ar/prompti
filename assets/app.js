@@ -35,6 +35,12 @@
       .replace(/ؤ/g, "و")
       .replace(/ئ/g, "ي")
       .replace(/ة/g, "ه")
+      .replace(/پ/g, "ب")
+      .replace(/چ/g, "ج")
+      .replace(/ڤ/g, "ف")
+      .replace(/گ/g, "ك")
+      .replace(/[\u0660-\u0669]/g, function (d) { return String.fromCharCode(d.charCodeAt(0) - 0x0660 + 48); })
+      .replace(/[\u06F0-\u06F9]/g, function (d) { return String.fromCharCode(d.charCodeAt(0) - 0x06F0 + 48); })
       .replace(/\s+/g, " ")
       .trim();
   }
@@ -51,10 +57,62 @@
   sections.forEach(function (s) { secById[s.id] = s; });
 
   /* ---------- فهرس البحث ---------- */
+  var TERMS = (typeof window !== "undefined" && window.SEARCH_TERMS) || { groups: [], tags: {} };
   var index = prompts.map(function (p) {
-    return norm([p.title_ar, p.title_en, p.desc_ar, p.desc_en,
-      (p.tags_ar || []).join(" "), (p.tags_en || []).join(" "), p.ar, p.en].join(" "));
+    return {
+      head: norm([p.title_ar, p.title_en, (p.tags_ar || []).join(" "), (p.tags_en || []).join(" "),
+        (TERMS.tags && TERMS.tags[p.id] || []).join(" ")].join(" ")),
+      mid: norm([p.desc_ar, p.desc_en].join(" ")),
+      body: norm([p.ar, p.en].join(" "))
+    };
   });
+
+  /* ---------- مرادفات البحث ---------- */
+  var SYN_GROUPS = [
+    { "باسبور": 3, "باسپور": 3, "فيزا": 3, "صوره شخصيه": 3, "صوره هويه": 3, "كارت هويه": 3, "هويه": 1, "جواز": 2, "بروفايل": 2, "خلفيه بيضا": 1, "خلفيه ساده": 1 },
+    { "بحر": 3, "شاطئ": 3, "ساحل": 3, "مايوه": 2, "بحرية": 2, "مياه": 1 },
+    { "صحراء": 3, "رمال": 3, "رمل": 2, "جبل": 2, "جبال": 2, "صحراوية": 2 },
+    { "حفله": 3, "احتفال": 3, "عيد ميلاد": 3, "احتفالية": 2, "مناسبه": 1 },
+    { "3d": 3, "ثلاثي الابعاد": 3, "ثلاثيه": 2, "مجسم": 2 },
+    { "خلفيه ساده": 3, "خلفيه بيضا": 3, "خلفيه ملونه": 3, "ساده": 2, "بيضا": 2, "ملونه": 2, "استوديو": 2 }
+  ];
+  if (TERMS.groups && TERMS.groups.length) SYN_GROUPS = TERMS.groups;
+  var SYN_MAP = {};
+  SYN_GROUPS.forEach(function (g) {
+    Object.keys(g).forEach(function (term) {
+      var k = norm(term);
+      if (!SYN_MAP[k]) SYN_MAP[k] = {};
+      Object.keys(g).forEach(function (other) {
+        var o = norm(other);
+        if (!SYN_MAP[k][o] || SYN_MAP[k][o] < g[other]) SYN_MAP[k][o] = g[other];
+      });
+    });
+  });
+
+  var STOP = {};
+  ["في", "على", "من", "الى", "مع", "عن", "او", "و", "هو", "هي", "ده", "دي", "اللي"].forEach(function (w) { STOP[norm(w)] = 1; });
+
+  function tokenScore(text, token) {
+    if (text.indexOf(token) !== -1) return 3;
+    var group = SYN_MAP[token];
+    if (group) {
+      var best = 0;
+      Object.keys(group).forEach(function (alt) {
+        if (alt !== token && text.indexOf(alt) !== -1 && group[alt] > best) best = group[alt];
+      });
+      return best;
+    }
+    return 0;
+  }
+
+  /* الوزن حسب مكان الكلمة: العنوان والوسوم أهم بكتير من نص البرومبت */
+  function promptScore(ix, token) {
+    var s = 0, h = tokenScore(ix.head, token), m = tokenScore(ix.mid, token), b = tokenScore(ix.body, token);
+    if (h) s += h * 4;
+    if (m) s += m * 2;
+    if (b) s += b;
+    return s;
+  }
 
   /* ---------- عناصر ---------- */
   var navChips = document.getElementById("navChips");
@@ -69,6 +127,7 @@
   var loadBtn = document.getElementById("loadBtn");
 
   var state = { q: "", section: "all", shown: CHUNK };
+  var fuzzy = false;
   var matches = [];
 
   function countIn(id) {
@@ -107,8 +166,8 @@
     b.addEventListener("click", function () { setSection(id); });
     filterRow.appendChild(b);
   }
-  addFilter("all", "كل الأقسام", "#FFC15E", prompts.length);
-  sections.forEach(function (s) { addFilter(s.id, s.ar, s.color, countIn(s.id)); });
+  addFilter("all", "كل الأقسام", "", prompts.length);
+  sections.forEach(function (s) { addFilter(s.id, s.ar, "", countIn(s.id)); });
 
   function setSection(id) {
     state.section = id;
@@ -133,35 +192,32 @@
 
   /* ---------- بناء كارت ---------- */
   function createCard(p) {
-    var sec = secById[p.section] || { ar: p.section, color: "#FFC15E" };
     var art = document.createElement("article");
     art.className = "card";
-    art.style.setProperty("--sec", sec.color);
     art.dataset.section = p.section;
     art.dataset.lang = "ar";
 
     var tagsHtml = (p.tags_ar || []).map(function (t) { return "<li>" + esc(t) + "</li>"; }).join("");
 
     art.innerHTML =
-      '<div class="card-top">' +
-        '<span class="pill"><span class="dot"></span>' + esc(sec.ar) + "</span>" +
-        '<span class="idx">' + String(p._n).padStart(2, "0") + "</span>" +
+      '<div class="row-num">' + String(p._n).padStart(3, "0") + "</div>" +
+      '<div class="row-body">' +
+        "<h3>" + esc(p.title_ar) + "</h3>" +
+        '<p class="desc">' + esc(p.desc_ar) + "</p>" +
+        '<div class="prompt">' +
+          '<pre class="prompt-text p-ar" dir="rtl">' + esc(p.ar) + "</pre>" +
+          '<pre class="prompt-text p-en" dir="ltr" hidden>' + esc(p.en) + "</pre>" +
+        "</div>" +
+        '<button class="btn-more" type="button" aria-expanded="false">عرض البرومبت كامل</button>' +
+        '<ul class="tags">' + tagsHtml + "</ul>" +
       "</div>" +
-      "<h3>" + esc(p.title_ar) + "</h3>" +
-      '<p class="desc">' + esc(p.desc_ar) + "</p>" +
-      '<div class="prompt">' +
-        '<pre class="prompt-text p-ar" dir="rtl">' + esc(p.ar) + "</pre>" +
-        '<pre class="prompt-text p-en" dir="ltr" hidden>' + esc(p.en) + "</pre>" +
-      "</div>" +
-      '<button class="btn-more" type="button" aria-expanded="false">عرض البرومبت كامل</button>' +
-      '<div class="card-actions">' +
+      '<div class="row-act">' +
         '<button class="btn-copy" type="button">' +
           '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M15 5.5A2.5 2.5 0 0 0 12.5 3H6.5A2.5 2.5 0 0 0 4 5.5v6A2.5 2.5 0 0 0 6.5 14"/></svg>' +
-          "<span>نسخ البرومبت</span>" +
+          "<span>انسخ</span>" +
         "</button>" +
         '<button class="btn-ghost btn-lang" type="button" aria-pressed="false">English</button>' +
-      "</div>" +
-      '<ul class="tags">' + tagsHtml + "</ul>";
+      "</div>";
 
     var copyBtn = art.querySelector(".btn-copy");
     copyBtn.addEventListener("click", function () {
@@ -172,7 +228,7 @@
         copyBtn.querySelector("span").textContent = "تم النسخ";
         setTimeout(function () {
           copyBtn.classList.remove("copied");
-          copyBtn.querySelector("span").textContent = "نسخ البرومبت";
+          copyBtn.querySelector("span").textContent = "انسخ";
         }, 1600);
         showToast(lang === "en" ? "تم نسخ النسخة الإنجليزية" : "تم نسخ البرومبت");
       });
@@ -259,7 +315,7 @@
       : (canonical && canonical.href ? canonical.href : "");
     if (!pageUrl) pageUrl = "https://prompti.pages.dev/";
 
-    var shareText = "٤٤٥ برومبت عربي جاهز للنسخ، مجاني وبدون تسجيل:";
+    var shareText = "481 برومبت عربي جاهز للنسخ، مجاني وبدون تسجيل:";
     var shareMsg = shareText + " " + pageUrl;
 
     var wa = document.getElementById("shareWa");
@@ -325,6 +381,22 @@
     var reqCfg = cfg.requestForm || {};
     if (!modal || !openBtn || !form) return;
 
+    /* الإيميل إلزامي في الطلب المدفوع بس */
+    function syncEmailRequired() {
+      if (!emailField || !typeField) return;
+      var paid = typeField.value === "custom";
+      if (paid) {
+        emailField.setAttribute("required", "required");
+        emailField.setAttribute("aria-required", "true");
+      } else {
+        emailField.removeAttribute("required");
+        emailField.setAttribute("aria-required", "false");
+        emailField.removeAttribute("aria-invalid");
+      }
+    }
+    if (typeField) typeField.addEventListener("change", syncEmailRequired);
+    syncEmailRequired();
+
     var lastFocus = null;
     var busy = false;
 
@@ -370,6 +442,7 @@
       e.preventDefault();
       if (busy) return;
       errBox.hidden = true;
+      if (emailField) emailField.removeAttribute("aria-invalid");
 
       var prompt = (promptField.value || "").trim();
       var details = (detailsField.value || "").trim();
@@ -383,11 +456,13 @@
       }
       if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) {
         showError("الإيميل شكله مش مظبوط. صحّحه أو سيب الخانة فاضية.");
+        emailField.setAttribute("aria-invalid", "true");
         emailField.focus();
         return;
       }
       if (reqType === "custom" && !email) {
         showError("الإيميل مطلوب في الطلب المدفوع، عشان نقدر نرد عليك بتأكيد السعر وطريقة الدفع.");
+        emailField.setAttribute("aria-invalid", "true");
         emailField.focus();
         return;
       }
@@ -402,7 +477,7 @@
         from_name: "مكتبة برومبتات",
         "البرومبت المطلوب": prompt,
         "تفاصيل إضافية": details || "-",
-        "نوع الطلب": reqType === "custom" ? "مدفوع (رد خلال ٢٤–٤٨ ساعة)" : "مجاني (للمكتبة)",
+        "نوع الطلب": reqType === "custom" ? "مدفوع (رد خلال 24–48 ساعة)" : "مجاني (للمكتبة)",
         "إيميل للرد": email || "مش متاح"
       };
       if (email) payload.replyto = email;
@@ -461,13 +536,25 @@
   }
 
   function render() {
-    var q = norm(state.q);
-    matches = [];
+    var rawTokens = norm(state.q).split(/\s+/).filter(Boolean);
+    var tokens = rawTokens.filter(function (t) { return !STOP[t]; });
+    if (!tokens.length) tokens = rawTokens;
+    var exact = [], near = [];
     for (var i = 0; i < prompts.length; i++) {
       if (state.section !== "all" && prompts[i].section !== state.section) continue;
-      if (q && index[i].indexOf(q) === -1) continue;
-      matches.push(prompts[i]);
+      if (!tokens.length) { exact.push({ p: prompts[i], s: 0 }); continue; }
+      var total = 0, all = true;
+      for (var t = 0; t < tokens.length; t++) {
+        var hit = promptScore(index[i], tokens[t]);
+        if (!hit) all = false;
+        total += hit;
+      }
+      if (all) exact.push({ p: prompts[i], s: total });
+      else if (total >= 2) near.push({ p: prompts[i], s: total });
     }
+    fuzzy = !exact.length && near.length > 0;
+    var list = (exact.length ? exact : near).slice().sort(function (a, b) { return b.s - a.s; });
+    matches = list.map(function (x) { return x.p; });
 
     state.shown = CHUNK;
     grid.innerHTML = "";
@@ -476,6 +563,16 @@
   }
 
   function updateChrome() {
+    var rb = document.getElementById("reqBox");
+    if (rb) {
+      var suggEl = document.getElementById("emptySugg");
+      if (matches.length === 0 && suggEl) {
+        if (rb.parentNode !== suggEl) { suggEl.appendChild(rb); rb.classList.add("req-box--inline"); }
+      } else {
+        var homeEl = document.getElementById(rb.getAttribute("data-home") || "library");
+        if (homeEl && rb.parentNode !== homeEl) { homeEl.appendChild(rb); rb.classList.remove("req-box--inline"); }
+      }
+    }
     var remaining = matches.length - state.shown;
     emptyEl.hidden = matches.length !== 0;
     loadWrap.hidden = remaining <= 0;
@@ -485,7 +582,8 @@
 
     var label = state.section === "all" ? "كل الأقسام" : (secById[state.section] ? secById[state.section].ar : "");
     var q = state.q.trim();
-    meta.textContent = "بتشوف " + Math.min(state.shown, matches.length) + " من " + matches.length +
+    meta.textContent = (fuzzy && q ? 'مفيش تطابق كامل لـ"' + q + '" — دي أقرب نتائج. ' : "") +
+      "بتشوف " + Math.min(state.shown, matches.length) + " من " + matches.length +
       (state.section === "all" ? " برومبت في كل الأقسام" : " برومبت في " + label) +
       (q ? ' · بحث: "' + q + '"' : "");
 
@@ -535,6 +633,115 @@
     setSection("all");
   });
 
+  /* ---------- شرائح البحث السريع ---------- */
+  var chipsWrap = document.getElementById("searchChips");
+  if (chipsWrap) {
+    chipsWrap.addEventListener("click", function (e) {
+      var b = e.target.closest(".chip");
+      if (!b) return;
+      searchInput.value = b.dataset.q || "";
+      state.q = searchInput.value;
+      render();
+      var lib = document.getElementById("library");
+      if (lib && lib.getBoundingClientRect().top < 0) lib.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+  }
+
+  /* ---------- اقتراحات لما مفيش نتائج ---------- */
+  function renderEmptySuggestions() {
+    var box = document.getElementById("emptySugg");
+    if (!box) return;
+    var picks = ["photo", "design", "marketing", "video"];
+    var html = '<p class="sugg-title">جرّب قسم بدل كده:</p><div class="sugg-row">';
+    picks.forEach(function (id) {
+      var sec = secById[id];
+      if (sec) html += '<button type="button" class="chip" data-sec="' + id + '">' + esc(sec.ar) + "</button>";
+    });
+    html += "</div>";
+    box.innerHTML = html;
+  }
+  renderEmptySuggestions();
+  var suggBox = document.getElementById("emptySugg");
+  if (suggBox) {
+    suggBox.addEventListener("click", function (e) {
+      var b = e.target.closest(".chip");
+      if (!b) return;
+      searchInput.value = "";
+      state.q = "";
+      setSection(b.dataset.sec);
+    });
+  }
+
+
+  var REQ_ENDPOINT = "https://prompti-requests.ahmedelshamy14.workers.dev/api/request";
+
+  /* ---------- خانة «مش لاقي اللي بتدوّر عليه؟» ---------- */
+  (function () {
+    var box = document.getElementById("reqBox");
+    var form = document.getElementById("reqForm");
+    if (!box || !form) return;
+    var ta = document.getElementById("reqText");
+    var send = document.getElementById("reqSend");
+    var statusEl = document.getElementById("reqStatus");
+    var emailEl = document.getElementById("reqSmallEmail");
+    var emailErr = document.getElementById("reqSmallEmailError");
+    var home = box.parentNode;
+    box.setAttribute("data-home", home.id || "library");
+    var openedAt = Date.now();
+    window.__placeReqBox = function (inEmpty) {
+      var sugg = document.getElementById("emptySugg");
+      if (inEmpty && sugg) {
+        sugg.appendChild(box);
+        box.classList.add("req-box--inline");
+      } else {
+        if (box.parentNode !== home) home.appendChild(box);
+        box.classList.remove("req-box--inline");
+      }
+    };
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var text = (ta.value || "").trim();
+      var email = (emailEl && emailEl.value ? emailEl.value : "").trim();
+      if (emailErr) emailErr.hidden = true;
+      if (emailEl) emailEl.removeAttribute("aria-invalid");
+      if (text.length < 8) {
+        statusEl.textContent = "اكتب طلبك في سطر واضح الأول.";
+        ta.focus();
+        return;
+      }
+      if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) {
+        statusEl.textContent = "";
+        if (emailErr) {
+          emailErr.textContent = "الإيميل شكله مش مظبوط. صحّحه أو سيب الخانة فاضية.";
+          emailErr.hidden = false;
+        }
+        emailEl.setAttribute("aria-invalid", "true");
+        emailEl.focus();
+        return;
+      }
+      if (Date.now() - openedAt < 1500) return;
+      send.disabled = true;
+      statusEl.textContent = "بتبعت…";
+      fetch(REQ_ENDPOINT, {
+        method: "POST",
+        headers: { "content-type": "application/json" },
+        body: JSON.stringify({ text: text, page: location.pathname, reply_email: email, hp: form.hp ? form.hp.value : "" })
+      })
+        .then(function (r) { return r.json(); })
+        .then(function (d) {
+          if (d && d.ok) {
+            statusEl.textContent = "وصل الطلب، شكرًا. هنبص عليه.";
+            ta.value = "";
+            if (emailEl) emailEl.value = "";
+          } else {
+            statusEl.textContent = "ماحصلش إرسال، جرّب تاني بعد شوية.";
+          }
+        })
+        .catch(function () { statusEl.textContent = "ماحصلش إرسال، جرّب تاني بعد شوية."; })
+        .then(function () { send.disabled = false; });
+    });
+  })();
+
   /* ---------- عدّاد الزيارات ---------- */
   (function () {
     var wrap = document.getElementById("visits");
@@ -569,11 +776,51 @@
   /* ---------- أرقام الهيرو ---------- */
   var statCount = document.getElementById("statCount");
   var statSections = document.getElementById("statSections");
+  var statBadge = document.getElementById("statBadge");
   if (statCount) statCount.textContent = prompts.length;
   if (statSections) statSections.textContent = sections.length;
+  if (statBadge) statBadge.textContent = prompts.length;
 
   /* ---------- تشغيل ---------- */
   prompts.forEach(function (p, i) { p._n = i + 1; });
+  /* ---------- برومبت اليوم ---------- */
+  function renderDaily() {
+    var root = document.getElementById("daily");
+    if (!root || !prompts.length) return;
+    var key = new Intl.DateTimeFormat("en-CA", { timeZone: "Africa/Cairo", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
+    var days = Math.floor(Date.parse(key + "T00:00:00Z") / 86400000);
+    var idx = ((days % prompts.length) + prompts.length) % prompts.length;
+    var p = prompts[idx];
+    var dateEl = document.getElementById("dailyDate");
+    try {
+      dateEl.textContent = new Intl.DateTimeFormat("ar-EG-u-nu-latn", {
+        timeZone: "Africa/Cairo", weekday: "long", day: "numeric", month: "long", year: "numeric"
+      }).format(new Date());
+    } catch (e) { dateEl.textContent = key; }
+    document.getElementById("dailyNum").textContent = String(p._n).padStart(3, "0");
+    document.getElementById("dailyTitle").textContent = p.title_ar;
+    document.getElementById("dailyDesc").textContent = p.desc_ar;
+    var withPage = ["career-ats-check","career-cv-summary","career-questions-to-ask","career-star-stories","design-logo","design-poster","mkt-ad-copy","mkt-campaign-plan","mkt-landing-page","mkt-objections","photo-cv-headshot","photo-id-photo","photo-interior-fix","photo-print-ready","photo-product-studio","photo-restore-old","photo-retouch","photo-upscale","study-book-summary","study-study-guide","video-60s-product","video-ai-shotlist","video-hook-variants","video-reel-script","video-ugc-ad"];
+    document.getElementById("dailyLink").href = withPage.indexOf(p.id) > -1
+      ? "prompts/" + p.section + "/" + p.id + ".html"
+      : "prompts/" + p.section + "/#" + p.id;
+    var btn = document.getElementById("dailyCopy");
+    btn.addEventListener("click", function () {
+      copyText(p.ar).then(function (ok) {
+        if (!ok) { showToast("مقدرتش أنسخ، حدد النص وانسخه يدوياً"); return; }
+        btn.classList.add("copied");
+        btn.querySelector("span").textContent = "تم النسخ";
+        setTimeout(function () {
+          btn.classList.remove("copied");
+          btn.querySelector("span").textContent = "انسخ";
+        }, 1600);
+        showToast("تم نسخ برومبت اليوم");
+      });
+    });
+    root.hidden = false;
+  }
+  renderDaily();
+
   syncControls();
   render();
 

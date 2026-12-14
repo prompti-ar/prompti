@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#16130F">
+<title>برومبت دليل مراجعة من ملاحظاتك بالعربي | برومبتي</title>
+<meta name="description" content="برومبت عربي يحوّل ملاحظاتك لدليل مراجعة مرتب بالأهم، بجدول مصطلحات وأرقام، وعلامة على الأجزاء الناقصة في ملاحظاتك.">
+<link rel="canonical" href="https://prompti.pages.dev/prompts/study/study-study-guide">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="برومبتي">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:url" content="https://prompti.pages.dev/prompts/study/study-study-guide">
+<meta property="og:title" content="برومبت دليل مراجعة من ملاحظاتك بالعربي | برومبتي">
+<meta property="og:description" content="برومبت عربي يحوّل ملاحظاتك لدليل مراجعة مرتب بالأهم، بجدول مصطلحات وأرقام، وعلامة على الأجزاء الناقصة في ملاحظاتك.">
+<meta property="og:image" content="https://prompti.pages.dev/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="برومبت دليل مراجعة من ملاحظاتك بالعربي | برومبتي">
+<meta name="twitter:description" content="برومبت عربي يحوّل ملاحظاتك لدليل مراجعة مرتب بالأهم، بجدول مصطلحات وأرقام، وعلامة على الأجزاء الناقصة في ملاحظاتك.">
+<meta name="twitter:image" content="https://prompti.pages.dev/assets/og-image.png">
+<link rel="stylesheet" href="../../assets/fonts.css">
+<link rel="stylesheet" href="../../assets/styles.css">
+<link rel="stylesheet" href="../../assets/pages.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "برومبت دليل مراجعة من ملاحظاتك", "description": "برومبت عربي يحوّل ملاحظاتك لدليل مراجعة مرتب بالأهم، بجدول مصطلحات وأرقام، وعلامة على الأجزاء الناقصة في ملاحظاتك.", "inLanguage": "ar", "url": "https://prompti.pages.dev/prompts/study/study-study-guide", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://prompti.pages.dev/prompts/study/study-study-guide"}, "datePublished": "2026-12-10", "dateModified": "2026-12-10", "author": {"@type": "Organization", "name": "برومبتي", "url": "https://prompti.pages.dev/"}, "publisher": {"@type": "Organization", "name": "برومبتي", "url": "https://prompti.pages.dev/"}, "isPartOf": {"@type": "WebSite", "name": "برومبتي", "url": "https://prompti.pages.dev/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://prompti.pages.dev/"}, {"@type": "ListItem", "position": 2, "name": "برومبتات تعليم ودراسة", "item": "https://prompti.pages.dev/prompts/study/"}, {"@type": "ListItem", "position": 3, "name": "برومبت دليل مراجعة من ملاحظاتك", "item": "https://prompti.pages.dev/prompts/study/study-study-guide"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "البرومبت بيضيف معلومات من بره؟", "acceptedAnswer": {"@type": "Answer", "text": "لأ، البرومبت بيمنع إضافة معلومات جديدة. أي حاجة مش في ملاحظاتك بتتعلّم كناقصة، مش بتتكمل من معرفة عامة."}}, {"@type": "Question", "name": "ينفع لشرائح المحاضرة؟", "acceptedAnswer": {"@type": "Answer", "text": "أيوه، الصق نص الشرائح. لو الشرائح صور، حوّلها نص الأول أو اكتب النقاط اللي فيها."}}, {"@type": "Question", "name": "لو ملاحظاتي قليلة؟", "acceptedAnswer": {"@type": "Answer", "text": "هيقولك إنها ناقصة وهيديك دليل على اللي موجود. ساعتها كمّل من الكتاب ورجّع شغّل البرومبت تاني."}}, {"@type": "Question", "name": "ينفع لمراجعة لغة؟", "acceptedAnswer": {"@type": "Answer", "text": "أيوه، بس بدّل جدول المصطلحات بجدول كلمات ومعانيها وأمثلة جمل. نفس الهيكل بمحتوى مختلف."}}]}</script>
+</head>
+<body>
+<div class="bg" aria-hidden="true"><span class="bg-glow bg-glow-a"></span><span class="bg-glow bg-glow-b"></span><span class="bg-grid"></span></div>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../../" aria-label="الصفحة الرئيسية">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7.5A2.5 2.5 0 0 1 6.5 5h4.2c.8 0 1.6.3 2.2.9l.6.6c.6.6 1.4.9 2.2.9h2.8A2.5 2.5 0 0 1 21 9.9v7.6A2.5 2.5 0 0 1 18.5 20h-12A2.5 2.5 0 0 1 4 17.5v-10Z"/><path d="M8.5 13.5h7M8.5 16h4"/></svg></span>
+      <span class="brand-name">برومبتي</span>
+    </a>
+    <nav class="top-nav" aria-label="أقسام الموقع">
+      <a href="../../">المكتبة</a>
+      <a href="../../tasks/">مهام جاهزة</a>
+      <a href="../../tools/">أدوات</a>
+      <a href="../../../ai-tools/">أدوات الذكاء الاصطناعي</a>
+      <a href="../../instinct/">برومبتات إنستكت</a>
+      <a href="../../youtube/">قناة يوتيوب</a>
+      <a href="../../courses/">كورسات مجانية</a>
+      <a href="../../content-guide/">دليل المحتوى</a>
+      <a href="../../courses/programming-security/">برمجة وأمن</a>
+      <a href="../../income/">إزاي تزود دخلك</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap page">
+  <nav class="crumbs" aria-label="مسار التنقل"><a href="../../">الرئيسية</a><span>/</span><a href="./">برومبتات تعليم ودراسة</a><span>/</span><span>دليل مراجعة من ملاحظاتك</span></nav>
+  <h1 class="page-title">برومبت دليل مراجعة من ملاحظاتك</h1>
+  <p class="page-lede">المراجعة من الكتاب كله بتضيّع الوقت في حاجات مش هتتسأل. البرومبت ده بيبني دليل من ملاحظاتك أنت، ومرتّب على أساس تكرار الفكرة وأهميتها.</p>
+  <div class="facts"><div><span>القسم</span><b>تعليم ودراسة</b></div><div><span>المناسب لـ</span><b>امتحانات، مراجعة قبل محاضرة، تحضير شرح</b></div><div><span>الناتج</span><b>دليل مرتّب بالأهم + جدول مصطلحات + الأجزاء الناقصة</b></div></div>
+  <section class="step">
+    <div class="step-head"><span class="step-num ok">1</span><h2>البرومبت العربي كامل</h2></div>
+    <p class="step-why">انسخه زي ما هو والصقه في المحادثة. اقرأ اللي بين الأقواس المربعة واستبدله بحالتك.</p>
+    <div class="pblock">
+      <div class="pblock-head"><span>النسخة العربية</span><button class="copy-btn" type="button">نسخ</button></div>
+      <pre class="pblock-text">دي ملاحظاتي/الشرائح بتاعتي:
+[الصق الملاحظات].
+اعمل دليل مراجعة:
+1. الأهم أولاً: صنّف المحتوى لـ(لازم أعرفه / مفيد / تفاصيل نادرة)، بناءً على تكرار الفكرة في ملاحظاتك وأهميتها.
+2. لكل موضوع: 3–5 نقاط أساسية بس، بصيغة تقدر تحكيها بصوتك.
+3. المصطلحات: جدول (المصطلح / معنى في سطر / مثال).
+4. الأرقام والتواريخ والقوانين: في جدول منفصل، لو فيه.
+5. الأجزاء اللي ملاحظاتي فيها ناقصة أو مش واضحة: علّمها، وقولي إيه اللي محتاج أرجع له.
+6. أسئلة سريعة: 10 أسئلة إجابتها في الملاحظات، عشان أختبر نفسي.
+ممنوع: إضافة معلومة مش موجودة في ملاحظاتي؛ لو محتاج، قول إنها إضافة من بره.
+الإخراج: الدليل + جدول المصطلحات + 10 أسئلة + قائمة الفجوات.</pre>
+    </div>
+    <details class="pen"><summary>النسخة الإنجليزية</summary>
+      <div class="pblock">
+        <div class="pblock-head"><span>English</span><button class="copy-btn" type="button">Copy</button></div>
+        <pre class="pblock-text" dir="ltr">Here are my notes or slides:
+[PASTE NOTES].
+Build a study guide:
+1. Most important first: sort content into (must know / useful / rare detail), based on how often it appears in my notes and how central it is.
+2. Per topic: three to five key points only, phrased so I could explain them out loud.
+3. Terms: a table (term / one-line meaning / example).
+4. Numbers, dates, and rules: a separate table if any exist.
+5. Gaps: mark where my notes are thin or unclear, and say what I should go back to.
+6. Quick questions: ten questions answerable from the notes, so I can test myself.
+Forbidden: adding information that is not in my notes; if it is needed, label it as coming from outside.
+Output: the guide, the terms table, the ten questions, and the gap list.</pre>
+      </div>
+    </details>
+  </section>
+  <section class="step">
+    <div class="step-head"><span class="step-num">2</span><h2>إزاي تستخدمه</h2></div>
+    <div class="hstep"><div class="step-head"><span class="step-num">1</span><h3>الصق ملاحظاتك زي ما هي</h3></div><p class="step-why">حتى لو مش مرتبة. البرومبت بيصنّف على أساس تكرار الفكرة، والملاحظات المرتبة مسبقًا بتخفي إيه اللي أنت مركز عليه فعلًا.</p></div><div class="hstep"><div class="step-head"><span class="step-num">2</span><h3>اطلب تحديد الناقص</h3></div><p class="step-why">أهم جزء في المخرجات هو قائمة الأجزاء اللي ملاحظاتك فيها ناقصة. دي اللي بتوجّه مذاكرتك بعد كده.</p></div><div class="hstep"><div class="step-head"><span class="step-num">3</span><h3>حوّل كل نقطة لصوتك</h3></div><p class="step-why">البرومبت بيطلب النقاط بصيغة تقدر تحكيها. اللي مش بتقدر تحكيه بصوتك، مش فاهمه.</p></div><div class="hstep"><div class="step-head"><span class="step-num">4</span><h3>راجع بجدول المصطلحات بس</h3></div><p class="step-why">قبل الامتحان بيوم، راجع المصطلحات والأرقام بس. الباقي المفروض تكون فاهمه.</p></div>
+  </section>
+  <section class="step">
+    <div class="step-head"><span class="step-num">3</span><h2>أسئلة شائعة</h2></div>
+    <dl class="faq"><dt>البرومبت بيضيف معلومات من بره؟</dt><dd>لأ، البرومبت بيمنع إضافة معلومات جديدة. أي حاجة مش في ملاحظاتك بتتعلّم كناقصة، مش بتتكمل من معرفة عامة.</dd><dt>ينفع لشرائح المحاضرة؟</dt><dd>أيوه، الصق نص الشرائح. لو الشرائح صور، حوّلها نص الأول أو اكتب النقاط اللي فيها.</dd><dt>لو ملاحظاتي قليلة؟</dt><dd>هيقولك إنها ناقصة وهيديك دليل على اللي موجود. ساعتها كمّل من الكتاب ورجّع شغّل البرومبت تاني.</dd><dt>ينفع لمراجعة لغة؟</dt><dd>أيوه، بس بدّل جدول المصطلحات بجدول كلمات ومعانيها وأمثلة جمل. نفس الهيكل بمحتوى مختلف.</dd></dl>
+  </section>
+  <section class="callout">
+    <h2>برومبتات قريبة</h2>
+    <ul class="related"><li><a href="./">كل برومبتات التعليم والدراسة</a></li><li><a href="study-book-summary">برومبت تلخيص كتاب بالعربي</a></li><li><a href="./#study-concept-map">خريطة مفاهيم للموضوع</a></li><li><a href="./#study-notes-questions">من الملاحظات لأسئلة</a></li></ul>
+  </section>
+  <p class="updated">آخر تحديث للصفحة: 10 ديسمبر 2026</p>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <span class="footer-brand">برومبتي</span>
+    <span class="footer-note">برومبتات عربية مجانية للنسخ</span>
+    <span class="footer-links">
+      <a class="footer-link" href="https://t.me/prompti_ar" target="_blank" rel="noopener">قناة تليجرام</a>
+      <a class="footer-link" href="https://t.me/prompti_ar_bot" target="_blank" rel="noopener">بوت تليجرام</a>
+      <a class="footer-link" href="../../instinct/">برومبتات إنستكت</a>
+      <a class="footer-link" href="../../youtube/">قناة يوتيوب</a>
+      <a class="footer-link" href="../../income/">إزاي تزود دخلك</a>
+      <a class="footer-link" href="../../privacy/">سياسة الخصوصية</a>
+      <a class="footer-link" href="../../terms/">شروط الاستخدام</a>
+    </span>
+  </div>
+  <div class="wrap footer-legal"><p class="footer-copy">© 2026 برومبتي — جميع الحقوق محفوظة. المحتوى ممنوع نقله أو إعادة نشره بدون إذن.</p></div>
+</footer>
+<script src="../../assets/pages.js" defer></script>
+</body>
+</html>

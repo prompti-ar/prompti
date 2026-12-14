@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#16130F">
+<title>برومبت تصميم بوست أو ملصق لحدث بالعربي | برومبتي</title>
+<meta name="description" content="برومبت عربي يبني بوست لحدث بمعلومة أساسية واحدة وترتيب بصري من أربع خطوات، ومعلومات مقروءة من مسافة، وعنصر جرافيكي واحد.">
+<link rel="canonical" href="https://prompti.pages.dev/prompts/design/design-poster">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="برومبتي">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:url" content="https://prompti.pages.dev/prompts/design/design-poster">
+<meta property="og:title" content="برومبت تصميم بوست أو ملصق لحدث بالعربي | برومبتي">
+<meta property="og:description" content="برومبت عربي يبني بوست لحدث بمعلومة أساسية واحدة وترتيب بصري من أربع خطوات، ومعلومات مقروءة من مسافة، وعنصر جرافيكي واحد.">
+<meta property="og:image" content="https://prompti.pages.dev/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="برومبت تصميم بوست أو ملصق لحدث بالعربي | برومبتي">
+<meta name="twitter:description" content="برومبت عربي يبني بوست لحدث بمعلومة أساسية واحدة وترتيب بصري من أربع خطوات، ومعلومات مقروءة من مسافة، وعنصر جرافيكي واحد.">
+<meta name="twitter:image" content="https://prompti.pages.dev/assets/og-image.png">
+<link rel="stylesheet" href="../../assets/fonts.css">
+<link rel="stylesheet" href="../../assets/styles.css">
+<link rel="stylesheet" href="../../assets/pages.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "برومبت تصميم بوست أو ملصق لحدث", "description": "برومبت عربي يبني بوست لحدث بمعلومة أساسية واحدة وترتيب بصري من أربع خطوات، ومعلومات مقروءة من مسافة، وعنصر جرافيكي واحد.", "inLanguage": "ar", "url": "https://prompti.pages.dev/prompts/design/design-poster", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://prompti.pages.dev/prompts/design/design-poster"}, "datePublished": "2026-12-10", "dateModified": "2026-12-10", "author": {"@type": "Organization", "name": "برومبتي", "url": "https://prompti.pages.dev/"}, "publisher": {"@type": "Organization", "name": "برومبتي", "url": "https://prompti.pages.dev/"}, "isPartOf": {"@type": "WebSite", "name": "برومبتي", "url": "https://prompti.pages.dev/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://prompti.pages.dev/"}, {"@type": "ListItem", "position": 2, "name": "برومبتات تصميم", "item": "https://prompti.pages.dev/prompts/design/"}, {"@type": "ListItem", "position": 3, "name": "برومبت تصميم بوست أو ملصق لحدث", "item": "https://prompti.pages.dev/prompts/design/design-poster"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "ينفع لبوست مربع ولا لازم A4؟", "acceptedAnswer": {"@type": "Answer", "text": "الاتنين. المقاس بيغيّر التخطيط مش المحتوى، والبرومبت بيشتغل على أي مقاس تكتبه."}}, {"@type": "Question", "name": "لازم صورة في البوست؟", "acceptedAnswer": {"@type": "Answer", "text": "مش لازم. عنصر جرافيكي واحد قوي أو لون قوي بيشتغل أحسن من صورة مزدحمة."}}, {"@type": "Question", "name": "إزاي أضمن إن النص يبان؟", "acceptedAnswer": {"@type": "Answer", "text": "تباين عالي بين النص والخلفية، ومساحة فاضية حوالين النص الأساسي. البرومبت بيطلب الاتنين."}}, {"@type": "Question", "name": "أستخدمه لإعلان مدفوع؟", "acceptedAnswer": {"@type": "Answer", "text": "أيوه، بس خد نسخة مربعة ونسخة رأسية. كل مقاس ليه تخطيط مختلف والنص بيتقص في التحويل."}}]}</script>
+</head>
+<body>
+<div class="bg" aria-hidden="true"><span class="bg-glow bg-glow-a"></span><span class="bg-glow bg-glow-b"></span><span class="bg-grid"></span></div>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../../" aria-label="الصفحة الرئيسية">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7.5A2.5 2.5 0 0 1 6.5 5h4.2c.8 0 1.6.3 2.2.9l.6.6c.6.6 1.4.9 2.2.9h2.8A2.5 2.5 0 0 1 21 9.9v7.6A2.5 2.5 0 0 1 18.5 20h-12A2.5 2.5 0 0 1 4 17.5v-10Z"/><path d="M8.5 13.5h7M8.5 16h4"/></svg></span>
+      <span class="brand-name">برومبتي</span>
+    </a>
+    <nav class="top-nav" aria-label="أقسام الموقع">
+      <a href="../../">المكتبة</a>
+      <a href="../../tasks/">مهام جاهزة</a>
+      <a href="../../tools/">أدوات</a>
+      <a href="../../../ai-tools/">أدوات الذكاء الاصطناعي</a>
+      <a href="../../instinct/">برومبتات إنستكت</a>
+      <a href="../../youtube/">قناة يوتيوب</a>
+      <a href="../../courses/">كورسات مجانية</a>
+      <a href="../../content-guide/">دليل المحتوى</a>
+      <a href="../../courses/programming-security/">برمجة وأمن</a>
+      <a href="../../income/">إزاي تزود دخلك</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap page">
+  <nav class="crumbs" aria-label="مسار التنقل"><a href="../../">الرئيسية</a><span>/</span><a href="./">برومبتات تصميم</a><span>/</span><span>بوست أو ملصق لحدث</span></nav>
+  <h1 class="page-title">برومبت تصميم بوست أو ملصق لحدث</h1>
+  <p class="page-lede">البوست اللي فيه كل حاجة بنفس الحجم مفيش فيه حاجة باينة. البرومبت ده بيحدد المعلومة الأساسية الأول، وبعدها يبني باقي التصميم حواليها.</p>
+  <div class="facts"><div><span>القسم</span><b>تصميم</b></div><div><span>المناسب لـ</span><b>حدث، ورشة، عرض، إعلان داخلي، بوست سوشيال</b></div><div><span>الناتج</span><b>تخطيط بوست بترتيب بصري ومقاسات قراءة واختيار لون وخط</b></div></div>
+  <section class="step">
+    <div class="step-head"><span class="step-num ok">1</span><h2>البرومبت العربي كامل</h2></div>
+    <p class="step-why">انسخه زي ما هو والصقه في المحادثة. اقرأ اللي بين الأقواس المربعة واستبدله بحالتك.</p>
+    <div class="pblock">
+      <div class="pblock-head"><span>النسخة العربية</span><button class="copy-btn" type="button">نسخ</button></div>
+      <pre class="pblock-text">صمّم بوست لـ[الحدث]، والمقاس [A4 / A3 / مربع للسوشيال].
+1. المعلومة الأساسية: حاجة واحدة بس (اسم الحدث أو الفايدة)، وأكبر عنصر في التصميم.
+2. الترتيب البصري: من أول حاجة العين تشوفها لحد آخر حاجة، في 4 خطوات واضحة.
+3. باقي المعلومات: التاريخ، المكان، الوقت، السعر، طريقة الحجز — بحجم يقرأ من مسافة [متر]، ومجموعة في مكان واحد.
+4. الصورة أو الجرافيك: عنصر واحد قوي، وقولي إيه اللي يتشال منها عشان ما تزحمش النص.
+5. الألوان: خلفية ولون نص وتباين، مع مراعاة الطباعة لو التصميم للطبع.
+6. مساحة فاضية: حدد نسبة المساحة الفاضية المطلوبة، وقولي فين مهمة بالظبط.
+ممنوع: أكتر من خطين، أكتر من 3 أحجام نص، أو معلومات مكررة.
+الإخراج: وصف التصميم كامل بالقياسات + نسخة للسوشيال بنسبة 4:5 + قولي إيه أهم حاجة الناس هتشوفها لو شافت البوست ثانية واحدة.</pre>
+    </div>
+    <details class="pen"><summary>النسخة الإنجليزية</summary>
+      <div class="pblock">
+        <div class="pblock-head"><span>English</span><button class="copy-btn" type="button">Copy</button></div>
+        <pre class="pblock-text" dir="ltr">Design a poster for [EVENT], size [A4 / A3 / square for social].
+1. The main message: one thing only (the event name or the benefit), and the largest element in the design.
+2. Visual order: what the eye hits first through fourth, in four clear steps.
+3. The rest: date, place, time, price, how to book, sized to read from [METERS] away and grouped in one place.
+4. Image or graphic: one strong element, and what to remove from it so it does not crowd the text.
+5. Color: background, text color, contrast, and print-safe choices if it is going to print.
+6. Negative space: the share of empty space needed, and exactly where it matters.
+Forbidden: more than two typefaces, more than three text sizes, or repeated information.
+Output: the full design described with measurements, a 4:5 social version, and what people will actually see in the first second.</pre>
+      </div>
+    </details>
+  </section>
+  <section class="step">
+    <div class="step-head"><span class="step-num">2</span><h2>إزاي تستخدمه</h2></div>
+    <div class="hstep"><div class="step-head"><span class="step-num">1</span><h3>حدد المعلومة الأساسية</h3></div><p class="step-why">اسم الحدث ولا الفايدة ولا التاريخ؟ واحدة بس. البرومبت بيبني التصميم على أساس اختيارك.</p></div><div class="hstep"><div class="step-head"><span class="step-num">2</span><h3>اكتب مسافة القراءة</h3></div><p class="step-why">بوست على الحيطة بيتقرأ من 2 متر، وبوست على الموبايل من 30 سم. الرقم ده بيحدد أحجام النص.</p></div><div class="hstep"><div class="step-head"><span class="step-num">3</span><h3>اسأله إيه اللي يتشال</h3></div><p class="step-why">قبل ما تضيف عناصر، اسأل إيه اللي يفضل بره التصميم. الزحمة هي السبب الأول في بوستات مش بتتقرأ.</p></div><div class="hstep"><div class="step-head"><span class="step-num">4</span><h3>راجع على مقاس الموبايل</h3></div><p class="step-why">صغّر التصميم لحد مقاس الشاشة. لو المعلومة الأساسية اختفت، حجمها محتاج يزيد.</p></div>
+  </section>
+  <section class="step">
+    <div class="step-head"><span class="step-num">3</span><h2>أسئلة شائعة</h2></div>
+    <dl class="faq"><dt>ينفع لبوست مربع ولا لازم A4؟</dt><dd>الاتنين. المقاس بيغيّر التخطيط مش المحتوى، والبرومبت بيشتغل على أي مقاس تكتبه.</dd><dt>لازم صورة في البوست؟</dt><dd>مش لازم. عنصر جرافيكي واحد قوي أو لون قوي بيشتغل أحسن من صورة مزدحمة.</dd><dt>إزاي أضمن إن النص يبان؟</dt><dd>تباين عالي بين النص والخلفية، ومساحة فاضية حوالين النص الأساسي. البرومبت بيطلب الاتنين.</dd><dt>أستخدمه لإعلان مدفوع؟</dt><dd>أيوه، بس خد نسخة مربعة ونسخة رأسية. كل مقاس ليه تخطيط مختلف والنص بيتقص في التحويل.</dd></dl>
+  </section>
+  <section class="callout">
+    <h2>برومبتات قريبة</h2>
+    <ul class="related"><li><a href="./">كل برومبتات التصميم</a></li><li><a href="./#design-social-post">تصميم بوست سوشيال واضح</a></li><li><a href="design-logo">برومبت تصميم شعار احترافي</a></li><li><a href="./#design-print-checklist">قائمة تحقق قبل الطباعة</a></li></ul>
+  </section>
+  <p class="updated">آخر تحديث للصفحة: 10 ديسمبر 2026</p>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <span class="footer-brand">برومبتي</span>
+    <span class="footer-note">برومبتات عربية مجانية للنسخ</span>
+    <span class="footer-links">
+      <a class="footer-link" href="https://t.me/prompti_ar" target="_blank" rel="noopener">قناة تليجرام</a>
+      <a class="footer-link" href="https://t.me/prompti_ar_bot" target="_blank" rel="noopener">بوت تليجرام</a>
+      <a class="footer-link" href="../../instinct/">برومبتات إنستكت</a>
+      <a class="footer-link" href="../../youtube/">قناة يوتيوب</a>
+      <a class="footer-link" href="../../income/">إزاي تزود دخلك</a>
+      <a class="footer-link" href="../../privacy/">سياسة الخصوصية</a>
+      <a class="footer-link" href="../../terms/">شروط الاستخدام</a>
+    </span>
+  </div>
+  <div class="wrap footer-legal"><p class="footer-copy">© 2026 برومبتي — جميع الحقوق محفوظة. المحتوى ممنوع نقله أو إعادة نشره بدون إذن.</p></div>
+</footer>
+<script src="../../assets/pages.js" defer></script>
+</body>
+</html>

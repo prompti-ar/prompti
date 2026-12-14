@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#16130F">
+<title>برومبت تحسين جودة الصور 4K بالعربي — جاهز للنسخ | برومبتي</title>
+<meta name="description" content="برومبت عربي جاهز للنسخ يرفع جودة صورة قديمة أو صغيرة من غير ما يغيّر ملامح الوش. مع النسخة الإنجليزية وشرح بالعامية إزاي تنفذه خطوة بخطوة.">
+<link rel="canonical" href="https://prompti.pages.dev/prompts/photo/photo-upscale">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="برومبتي">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:url" content="https://prompti.pages.dev/prompts/photo/photo-upscale">
+<meta property="og:title" content="برومبت تحسين جودة الصور 4K بالعربي — جاهز للنسخ | برومبتي">
+<meta property="og:description" content="برومبت عربي جاهز للنسخ يرفع جودة صورة قديمة أو صغيرة من غير ما يغيّر ملامح الوش. مع النسخة الإنجليزية وشرح بالعامية إزاي تنفذه خطوة بخطوة.">
+<meta property="og:image" content="https://prompti.pages.dev/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="برومبت تحسين جودة الصور 4K بالعربي — جاهز للنسخ | برومبتي">
+<meta name="twitter:description" content="برومبت عربي جاهز للنسخ يرفع جودة صورة قديمة أو صغيرة من غير ما يغيّر ملامح الوش. مع النسخة الإنجليزية وشرح بالعامية إزاي تنفذه خطوة بخطوة.">
+<meta name="twitter:image" content="https://prompti.pages.dev/assets/og-image.png">
+<link rel="stylesheet" href="../../assets/fonts.css">
+<link rel="stylesheet" href="../../assets/styles.css">
+<link rel="stylesheet" href="../../assets/pages.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "برومبت تحسين جودة الصور 4K بالعربي", "description": "برومبت عربي جاهز للنسخ يرفع جودة صورة قديمة أو صغيرة من غير ما يغيّر ملامح الوش. مع النسخة الإنجليزية وشرح بالعامية إزاي تنفذه خطوة بخطوة.", "inLanguage": "ar", "url": "https://prompti.pages.dev/prompts/photo/photo-upscale", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://prompti.pages.dev/prompts/photo/photo-upscale"}, "datePublished": "2026-12-10", "dateModified": "2026-12-10", "author": {"@type": "Organization", "name": "برومبتي", "url": "https://prompti.pages.dev/"}, "publisher": {"@type": "Organization", "name": "برومبتي", "url": "https://prompti.pages.dev/"}, "isPartOf": {"@type": "WebSite", "name": "برومبتي", "url": "https://prompti.pages.dev/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://prompti.pages.dev/"}, {"@type": "ListItem", "position": 2, "name": "برومبتات تصوير وصور", "item": "https://prompti.pages.dev/prompts/photo/"}, {"@type": "ListItem", "position": 3, "name": "برومبت تحسين جودة الصور 4K بالعربي", "item": "https://prompti.pages.dev/prompts/photo/photo-upscale"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "البرومبت ده بيطلّع الصورة لوحده؟", "acceptedAnswer": {"@type": "Answer", "text": "لأ. بيطلّع خطة وإعدادات لكل خطوة، والتنفيذ في أداة الصور اللي عندك أو في برنامج تعديل. ده أحسن من زرار «حسّن» لأنه بيخليك عارف إيه اللي اتغير في كل خطوة."}}, {"@type": "Question", "name": "أكبر مقاس أقدر أوصله؟", "acceptedAnswer": {"@type": "Answer", "text": "التكبير الآمن من 2× لـ4×. فوق كده الأداة بتبدأ تخترع تفاصيل مش في الأصل، وده بيبان أول حاجة في الوش والكتابة على الصورة."}}, {"@type": "Question", "name": "الملامح هتتغير؟", "acceptedAnswer": {"@type": "Answer", "text": "البرومبت بيمنع ده بالنص: ممنوع تغيير ملامح الوش ولا اختراع تفاصيل. لو الأداة عملت كده، ارجع للنسخة اللي قبل التكبير."}}, {"@type": "Question", "name": "ينفع لصورة أبيض وأسود؟", "acceptedAnswer": {"@type": "Answer", "text": "أيوه. بس اعمل التلوين في خطوة لوحدها بعد ما تخلص الجودة، عشان تقدر ترجع لو اللون طلع غلط."}}]}</script>
+</head>
+<body>
+<div class="bg" aria-hidden="true"><span class="bg-glow bg-glow-a"></span><span class="bg-glow bg-glow-b"></span><span class="bg-grid"></span></div>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../../" aria-label="الصفحة الرئيسية">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7.5A2.5 2.5 0 0 1 6.5 5h4.2c.8 0 1.6.3 2.2.9l.6.6c.6.6 1.4.9 2.2.9h2.8A2.5 2.5 0 0 1 21 9.9v7.6A2.5 2.5 0 0 1 18.5 20h-12A2.5 2.5 0 0 1 4 17.5v-10Z"/><path d="M8.5 13.5h7M8.5 16h4"/></svg></span>
+      <span class="brand-name">برومبتي</span>
+    </a>
+    <nav class="top-nav" aria-label="أقسام الموقع">
+      <a href="../../">المكتبة</a>
+      <a href="../../tasks/">مهام جاهزة</a>
+      <a href="../../tools/">أدوات</a>
+      <a href="../../../ai-tools/">أدوات الذكاء الاصطناعي</a>
+      <a href="../../instinct/">برومبتات إنستكت</a>
+      <a href="../../youtube/">قناة يوتيوب</a>
+      <a href="../../courses/">كورسات مجانية</a>
+      <a href="../../content-guide/">دليل المحتوى</a>
+      <a href="../../courses/programming-security/">برمجة وأمن</a>
+      <a href="../../income/">إزاي تزود دخلك</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap page">
+  <nav class="crumbs" aria-label="مسار التنقل"><a href="../../">الرئيسية</a><span>/</span><a href="./">برومبتات تصوير وصور</a><span>/</span><span>تكبير صورة قديمة أو صغيرة</span></nav>
+  <h1 class="page-title">برومبت تحسين جودة الصور 4K بالعربي</h1>
+  <p class="page-lede">الصورة القديمة أو الصورة اللي جاية من واتساب بتبقى مبكسلة، ومهما كبّرتها بتفضل مبكسلة. البرومبت ده بيطلّع لك خطة معالجة كاملة: إيه اللي ينفع يتحسن، وإيه اللي مش هينفع، والترتيب الصح للخطوات قبل أي تكبير.</p>
+  <div class="facts"><div><span>القسم</span><b>تصوير وصور</b></div><div><span>بيشتغل على</span><b>صور قديمة، صور موبايل، صور منتجات صغيرة</b></div><div><span>الناتج</span><b>خطة معالجة وخطوات وإعدادات، وطريقة مقارنة قبل وبعد</b></div></div>
+  <section class="step">
+    <div class="step-head"><span class="step-num ok">1</span><h2>البرومبت العربي كامل</h2></div>
+    <p class="step-why">انسخه زي ما هو والصقه في المحادثة. اقرأ اللي بين الأقواس المربعة واستبدله بحالتك.</p>
+    <div class="pblock">
+      <div class="pblock-head"><span>النسخة العربية</span><button class="copy-btn" type="button">نسخ</button></div>
+      <pre class="pblock-text">عندي صورة قديمة/صغيرة وعايز أرفع جودتها.
+اعملي خطة معالجة:
+1. إيه اللي ينفع يتحسن (حدة، ضوضاء، إضاءة، ألوان) وإيه اللي مستحيل.
+2. إزاي تتجنب تغيير ملامح الوش أو اختراع تفاصيل مش موجودة.
+3. ترتيب الخطوات الصح (تنضيف ← تصحيح ألوان ← حدة ← تكبير).
+4. إعدادات مقترحة لكل خطوة.
+5. إزاي تقارن قبل/بعد بشكل عادل.
+6. علامات إن الصورة اتعدلت زيادة عن اللزوم.
+ممنوع: وعود باسترجاع تفاصيل مش موجودة في الأصل.</pre>
+    </div>
+    <details class="pen"><summary>النسخة الإنجليزية</summary>
+      <div class="pblock">
+        <div class="pblock-head"><span>English</span><button class="copy-btn" type="button">Copy</button></div>
+        <pre class="pblock-text" dir="ltr">I have an old or low-resolution photo and want to improve it.
+Give me a processing plan:
+1. What can be improved (sharpness, noise, light, color) and what can&#x27;t.
+2. How to avoid changing facial features or inventing detail.
+3. The correct step order (cleanup, color, sharpening, upscale).
+4. Suggested settings per step.
+5. How to compare before and after fairly.
+6. Signs the photo is over-processed.
+Forbidden: promising detail that isn&#x27;t in the original.</pre>
+      </div>
+    </details>
+  </section>
+  <section class="step">
+    <div class="step-head"><span class="step-num">2</span><h2>إزاي تستخدمه</h2></div>
+    <div class="hstep"><div class="step-head"><span class="step-num">1</span><h3>ارفع الصورة الأصلية الأول</h3></div><p class="step-why">الأداة محتاجة تشوف الصورة نفسها، مش وصف ليها. ارفع الأصل قبل ما تبعت البرومبت.</p></div><div class="hstep"><div class="step-head"><span class="step-num">2</span><h3>قول الصورة رايحة فين</h3></div><p class="step-why">برنت مقاس كام، ولا بوست، ولا صورة منتج في متجر. الإعدادات بتختلف حسب الوجهة، والبرومبت محتاج يعرفها.</p></div><div class="hstep"><div class="step-head"><span class="step-num">3</span><h3>نفّذ الخطة خطوة خطوة</h3></div><p class="step-why">البرومبت بيرجع خطة وإعدادات، مش صورة. نفّذها بالترتيب: تنضيف، ألوان، حدة، وبعدهم تكبير. مش كله مرة واحدة.</p></div><div class="hstep"><div class="step-head"><span class="step-num">4</span><h3>قارن قبل وبعد بشكل عادل</h3></div><p class="step-why">جنب بعض بنفس مقاس العرض، وبص على الوش في 100٪. لو البشرة بقت ملساء زيادة أو العين لمعة غريبة، ارجع خطوة للورا.</p></div>
+  </section>
+  <section class="step">
+    <div class="step-head"><span class="step-num">3</span><h2>أسئلة شائعة</h2></div>
+    <dl class="faq"><dt>البرومبت ده بيطلّع الصورة لوحده؟</dt><dd>لأ. بيطلّع خطة وإعدادات لكل خطوة، والتنفيذ في أداة الصور اللي عندك أو في برنامج تعديل. ده أحسن من زرار «حسّن» لأنه بيخليك عارف إيه اللي اتغير في كل خطوة.</dd><dt>أكبر مقاس أقدر أوصله؟</dt><dd>التكبير الآمن من 2× لـ4×. فوق كده الأداة بتبدأ تخترع تفاصيل مش في الأصل، وده بيبان أول حاجة في الوش والكتابة على الصورة.</dd><dt>الملامح هتتغير؟</dt><dd>البرومبت بيمنع ده بالنص: ممنوع تغيير ملامح الوش ولا اختراع تفاصيل. لو الأداة عملت كده، ارجع للنسخة اللي قبل التكبير.</dd><dt>ينفع لصورة أبيض وأسود؟</dt><dd>أيوه. بس اعمل التلوين في خطوة لوحدها بعد ما تخلص الجودة، عشان تقدر ترجع لو اللون طلع غلط.</dd></dl>
+  </section>
+  <section class="callout">
+    <h2>برومبتات قريبة</h2>
+    <ul class="related"><li><a href="./">كل برومبتات تصوير وصور</a></li><li><a href="photo-restore-old">ترميم صورة قديمة</a></li><li><a href="photo-print-ready">تجهيز صورة للطباعة</a></li><li><a href="photo-cv-headshot">صورة بروفايل مهنية من صورة عادية</a></li></ul>
+  </section>
+  <p class="updated">آخر تحديث للصفحة: 10 ديسمبر 2026</p>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <span class="footer-brand">برومبتي</span>
+    <span class="footer-note">برومبتات عربية مجانية للنسخ</span>
+    <span class="footer-links">
+      <a class="footer-link" href="https://t.me/prompti_ar" target="_blank" rel="noopener">قناة تليجرام</a>
+      <a class="footer-link" href="https://t.me/prompti_ar_bot" target="_blank" rel="noopener">بوت تليجرام</a>
+      <a class="footer-link" href="../../instinct/">برومبتات إنستكت</a>
+      <a class="footer-link" href="../../youtube/">قناة يوتيوب</a>
+      <a class="footer-link" href="../../income/">إزاي تزود دخلك</a>
+      <a class="footer-link" href="../../privacy/">سياسة الخصوصية</a>
+      <a class="footer-link" href="../../terms/">شروط الاستخدام</a>
+    </span>
+  </div>
+  <div class="wrap footer-legal"><p class="footer-copy">© 2026 برومبتي — جميع الحقوق محفوظة. المحتوى ممنوع نقله أو إعادة نشره بدون إذن.</p></div>
+</footer>
+<script src="../../assets/pages.js" defer></script>
+</body>
+</html>

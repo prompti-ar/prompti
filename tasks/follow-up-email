@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>إيميل متابعة ياخد رد — مهام جاهزة | برومبتي</title>
+<meta name="description" content="متابعة بعد مقابلة أو اجتماع أو عرض سعر، بلهجة محترمة تفتح باب مش تقفله.">
+<link rel="canonical" href="https://prompti.pages.dev/tasks/follow-up-email">
+<meta property="og:type" content="article">
+<meta property="og:title" content="إيميل متابعة ياخد رد — مهام جاهزة | برومبتي">
+<meta property="og:description" content="متابعة بعد مقابلة أو اجتماع أو عرض سعر، بلهجة محترمة تفتح باب مش تقفله.">
+<meta property="og:url" content="https://prompti.pages.dev/tasks/follow-up-email">
+<meta property="og:image" content="https://prompti.pages.dev/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="إيميل متابعة ياخد رد — مهام جاهزة | برومبتي">
+<meta name="twitter:description" content="متابعة بعد مقابلة أو اجتماع أو عرض سعر، بلهجة محترمة تفتح باب مش تقفله.">
+<meta name="twitter:image" content="https://prompti.pages.dev/assets/og-image.png">
+<link rel="stylesheet" href="../assets/fonts.css">
+<link rel="stylesheet" href="../assets/styles.css">
+<link rel="stylesheet" href="../assets/pages.css">
+</head>
+<body>
+<div class="bg"><div class="bg-glow bg-glow-a"></div><div class="bg-glow bg-glow-b"></div><div class="bg-grid"></div></div>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../" aria-label="برومبتي — الصفحة الرئيسية">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7.5A2.5 2.5 0 0 1 6.5 5h4.2c.8 0 1.6.3 2.2.9l.6.6c.6.6 1.4.9 2.2.9h2.8A2.5 2.5 0 0 1 21 9.9v7.6A2.5 2.5 0 0 1 18.5 20h-12A2.5 2.5 0 0 1 4 17.5v-10Z"/><path d="M8.5 13.5h7M8.5 16h4"/></svg></span>
+      <span class="brand-name">برومبتي</span>
+    </a>
+    <nav class="top-nav" aria-label="أقسام الموقع">
+      <a href=".././">المكتبة</a>
+      <a href="../tasks/">مهام جاهزة</a>
+      <a href="../tools/">أدوات</a>
+      <a href="../../ai-tools/">أدوات الذكاء الاصطناعي</a>
+      <a href="../instinct/">برومبتات إنستكت</a>
+      <a href="../youtube/">قناة يوتيوب</a>
+      <a href="../courses/">كورسات مجانية</a>
+      <a href="../content-guide/">دليل المحتوى</a>
+      <a href="../courses/programming-security/">برمجة وأمن</a>
+      <a href="../income/">إزاي تزود دخلك</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap page">
+  <nav class="crumbs"><a href="../">الرئيسية</a> <span>/</span> <a href="./">مهام جاهزة</a></nav>
+  <h1 class="page-title">إيميل متابعة ياخد رد</h1>
+  <p class="page-lede">متابعة بعد مقابلة أو اجتماع أو عرض سعر، بلهجة محترمة تفتح باب مش تقفله.</p>
+  <div class="facts">
+    <div><span>الهدف</span><b>إيميل متابعة قصير، بيذكّر بالسياق، وبيطلب خطوة واحدة واضحة.</b></div>
+    <div><span>الوقت المتوقع</span><b>15 دقيقة</b></div>
+    <div><span>اللي محتاجه</span><b><ul class="inline-list"><li>تاريخ المقابلة/الاجتماع</li><li>أهم نقطة اتكلمتوا فيها</li><li>الخطوة اللي عايزها</li></ul></b></div>
+  </div>
+  <section class="step">
+  <div class="step-head"><span class="step-num">1</span><h2>حدد الهدف من المتابعة</h2></div>
+  <p class="step-why">كل متابعة ليها طلب واحد بس.</p>
+  <div class="pblock">
+  <div class="pblock-head"><span>البرومبت</span><button class="copy-btn" type="button">نسخ</button></div>
+  <pre class="pblock-text">عايز أبعت إيميل متابعة بعد [مقابلة/اجتماع] مع [الشخص] في [الشركة]. الهدف من الإيميل: [الخطوة اللي عايزها]. اكتبلي 3 نسخ مختلفة: واحدة مختصرة جدًا (4 سطور)، وواحدة فيها قيمة مضافة (فكرة أو معلومة)، وواحدة محايدة لو مش متأكد من اهتمامهم.</pre>
+</div>
+</section>
+<section class="step">
+  <div class="step-head"><span class="step-num">2</span><h2>اكتب الإيميل</h2></div>
+  <p class="step-why">السياق في سطر، القيمة في سطر، الطلب في سطر.</p>
+  <div class="pblock">
+  <div class="pblock-head"><span>البرومبت</span><button class="copy-btn" type="button">نسخ</button></div>
+  <pre class="pblock-text">اكتب النسخة النهائية: موضوع واضح في 6 كلمات، سطر يذكّر بالسياق بدون تلخيص الاجتماع كله، سطر قيمة مضافة، طلب واحد محدد بتاريخ، وخاتمة قصيرة. الطول 100 كلمة أقصى. النبرة: مهني ودافي بدون مجاملة زيادة.</pre>
+</div>
+</section>
+<section class="step">
+  <div class="step-head"><span class="step-num">3</span><h2>جهّز المتابعة التانية</h2></div>
+  <p class="step-why">لو مردوش، إيه اللي تبعته وبعد قد إيه.</p>
+  <div class="pblock">
+  <div class="pblock-head"><span>البرومبت</span><button class="copy-btn" type="button">نسخ</button></div>
+  <pre class="pblock-text">لو مردش بعد أسبوع، اكتبلي متابعة تانية أقصر (3 سطور) بتضيف حاجة جديدة مش مجرد تذكير. وقوللي بعد كام محاولة أتوقف، وإزاي أقفل الموضوع بشكل محترم.</pre>
+</div>
+</section>
+
+  <section class="step">
+    <div class="step-head"><span class="step-num ok">✓</span><h2>النتيجة المتوقعة</h2></div>
+    <p class="step-why">إيميل جاهز للإرسال + خطة متابعة تانية.</p>
+  </section>
+  <section class="callout">
+    <h2>أخطاء تخلي المهمة تفشل</h2>
+    <ul><li>إيميل طويل بيلخّص الاجتماع كله.</li><li>«مستني ردك» بدون طلب محدد.</li><li>متابعة كل يوم: بتبان إلحاح.</li></ul>
+  </section>
+  <section class="callout">
+    <h2>برومبتات من المكتبة تساعدك</h2>
+    <ul class="related"><li><a href="../?q=إيميل متابعة بعد المقابلة">إيميل متابعة بعد المقابلة</a></li><li><a href="../?q=إيميل شغل مكتوب صح">إيميل شغل مكتوب صح</a></li><li><a href="../?q=رسالة شكر ومتابعة بعد لقاء">رسالة شكر ومتابعة بعد لقاء</a></li><li><a href="../?q=إيميل بارد بياخد رد">إيميل بارد بياخد رد</a></li></ul>
+  </section>
+  <div class="pager"><a class="btn-load" href="./">كل المهام الجاهزة</a></div>
+</main><footer class="site-footer">
+  <div class="wrap footer-inner">
+    <span class="footer-brand">برومبتي</span>
+    <span class="footer-note">برومبتات عربية مجانية للنسخ</span>
+    <span class="footer-links">
+      <a class="footer-link" href="https://t.me/prompti_ar" target="_blank" rel="noopener">قناة تليجرام</a>
+      <a class="footer-link" href="https://t.me/prompti_ar_bot" target="_blank" rel="noopener">بوت تليجرام</a>
+      <a class="footer-link" href="../instinct/">برومبتات إنستكت</a>
+      <a class="footer-link" href="../youtube/">قناة يوتيوب</a>
+      <a class="footer-link" href="../income/">إزاي تزود دخلك</a>
+      <a class="footer-link" href="../privacy/">سياسة الخصوصية</a>
+      <a class="footer-link" href="../terms/">شروط الاستخدام</a>
+    </span>
+  </div>
+  <div class="wrap footer-legal"><p class="footer-copy">© 2026 برومبتي — جميع الحقوق محفوظة. المحتوى ممنوع نقله أو إعادة نشره بدون إذن.</p></div>
+</footer>
+<script src="../assets/pages.js" defer></script>
+</body>
+</html>

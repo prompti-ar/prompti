@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#16130F">
+<title>برومبت صفحة هبوط تبيع بالعربي — جاهز للنسخ | برومبتي</title>
+<meta name="description" content="برومبت عربي يكتب محتوى صفحة هبوط كامل بالترتيب: عنوان بيقول النتيجة، فوائد، طريقة الشغل، خمس اعتراضات وإجاباتها، ودعوة واحدة.">
+<link rel="canonical" href="https://prompti.pages.dev/prompts/marketing/mkt-landing-page">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="برومبتي">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:url" content="https://prompti.pages.dev/prompts/marketing/mkt-landing-page">
+<meta property="og:title" content="برومبت صفحة هبوط تبيع بالعربي — جاهز للنسخ | برومبتي">
+<meta property="og:description" content="برومبت عربي يكتب محتوى صفحة هبوط كامل بالترتيب: عنوان بيقول النتيجة، فوائد، طريقة الشغل، خمس اعتراضات وإجاباتها، ودعوة واحدة.">
+<meta property="og:image" content="https://prompti.pages.dev/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="برومبت صفحة هبوط تبيع بالعربي — جاهز للنسخ | برومبتي">
+<meta name="twitter:description" content="برومبت عربي يكتب محتوى صفحة هبوط كامل بالترتيب: عنوان بيقول النتيجة، فوائد، طريقة الشغل، خمس اعتراضات وإجاباتها، ودعوة واحدة.">
+<meta name="twitter:image" content="https://prompti.pages.dev/assets/og-image.png">
+<link rel="stylesheet" href="../../assets/fonts.css">
+<link rel="stylesheet" href="../../assets/styles.css">
+<link rel="stylesheet" href="../../assets/pages.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "برومبت صفحة هبوط تبيع بالعربي", "description": "برومبت عربي يكتب محتوى صفحة هبوط كامل بالترتيب: عنوان بيقول النتيجة، فوائد، طريقة الشغل، خمس اعتراضات وإجاباتها، ودعوة واحدة.", "inLanguage": "ar", "url": "https://prompti.pages.dev/prompts/marketing/mkt-landing-page", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://prompti.pages.dev/prompts/marketing/mkt-landing-page"}, "datePublished": "2026-12-10", "dateModified": "2026-12-10", "author": {"@type": "Organization", "name": "برومبتي", "url": "https://prompti.pages.dev/"}, "publisher": {"@type": "Organization", "name": "برومبتي", "url": "https://prompti.pages.dev/"}, "isPartOf": {"@type": "WebSite", "name": "برومبتي", "url": "https://prompti.pages.dev/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://prompti.pages.dev/"}, {"@type": "ListItem", "position": 2, "name": "برومبتات تسويق وإعلانات", "item": "https://prompti.pages.dev/prompts/marketing/"}, {"@type": "ListItem", "position": 3, "name": "برومبت صفحة هبوط تبيع بالعربي", "item": "https://prompti.pages.dev/prompts/marketing/mkt-landing-page"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "البرومبت بيبني الصفحة؟", "acceptedAnswer": {"@type": "Answer", "text": "لأ، بيكتب المحتوى بالترتيب. البناء في أداة زي صفحات جوجل أو أي منشئ صفحات، والنسخ مباشر."}}, {"@type": "Question", "name": "كام اعتراض أحط؟", "acceptedAnswer": {"@type": "Answer", "text": "خمسة كفاية: السعر، الثقة، الوقت، البديل، والتأجيل. البرومبت بيطلعهم بنفس الترتيب ده."}}, {"@type": "Question", "name": "ينفع لصفحة تسجيل في كورس؟", "acceptedAnswer": {"@type": "Answer", "text": "أيوه، بس غيّر الهدف وقسم الدليل: بدل صور المنتج حط نتائج متعلمين سابقين."}}, {"@type": "Question", "name": "محتاج صور؟", "acceptedAnswer": {"@type": "Answer", "text": "الصور بتزيد الثقة، بس النص هو اللي بيبيع. ابدأ بالنص وحدد بعد كده فين محتاج صورة أو فيديو."}}]}</script>
+</head>
+<body>
+<div class="bg" aria-hidden="true"><span class="bg-glow bg-glow-a"></span><span class="bg-glow bg-glow-b"></span><span class="bg-grid"></span></div>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../../" aria-label="الصفحة الرئيسية">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7.5A2.5 2.5 0 0 1 6.5 5h4.2c.8 0 1.6.3 2.2.9l.6.6c.6.6 1.4.9 2.2.9h2.8A2.5 2.5 0 0 1 21 9.9v7.6A2.5 2.5 0 0 1 18.5 20h-12A2.5 2.5 0 0 1 4 17.5v-10Z"/><path d="M8.5 13.5h7M8.5 16h4"/></svg></span>
+      <span class="brand-name">برومبتي</span>
+    </a>
+    <nav class="top-nav" aria-label="أقسام الموقع">
+      <a href="../../">المكتبة</a>
+      <a href="../../tasks/">مهام جاهزة</a>
+      <a href="../../tools/">أدوات</a>
+      <a href="../../../ai-tools/">أدوات الذكاء الاصطناعي</a>
+      <a href="../../instinct/">برومبتات إنستكت</a>
+      <a href="../../youtube/">قناة يوتيوب</a>
+      <a href="../../courses/">كورسات مجانية</a>
+      <a href="../../content-guide/">دليل المحتوى</a>
+      <a href="../../courses/programming-security/">برمجة وأمن</a>
+      <a href="../../income/">إزاي تزود دخلك</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap page">
+  <nav class="crumbs" aria-label="مسار التنقل"><a href="../../">الرئيسية</a><span>/</span><a href="./">برومبتات تسويق وإعلانات</a><span>/</span><span>صفحة هبوط تبيع</span></nav>
+  <h1 class="page-title">برومبت صفحة هبوط تبيع بالعربي</h1>
+  <p class="page-lede">صفحة الهبوط مش كتالوج. البرومبت ده بيرتّب المحتوى بالترتيب اللي بياخد الزائر من أول سطر لحد الزرار، وبيجاوب الاعتراضات قبل ما الزائر يسأل.</p>
+  <div class="facts"><div><span>القسم</span><b>تسويق وإعلانات</b></div><div><span>المناسب لـ</span><b>منتج، خدمة، تسجيل، حجز مكالمة</b></div><div><span>الناتج</span><b>نص كامل لكل قسم بالترتيب، جاهز للنسخ في الصفحة</b></div></div>
+  <section class="step">
+    <div class="step-head"><span class="step-num ok">1</span><h2>البرومبت العربي كامل</h2></div>
+    <p class="step-why">انسخه زي ما هو والصقه في المحادثة. اقرأ اللي بين الأقواس المربعة واستبدله بحالتك.</p>
+    <div class="pblock">
+      <div class="pblock-head"><span>النسخة العربية</span><button class="copy-btn" type="button">نسخ</button></div>
+      <pre class="pblock-text">اكتب محتوى صفحة هبوط لـ[المنتج]، الجمهور [الجمهور]، والهدف [تسجيل / شراء / حجز مكالمة].
+اعطني الأقسام بالترتيب، ولكل قسم النص الفعلي الجاهز:
+1. أول شاشة: عنوان رئيسي، عنوان فرعي، وزر. (العنوان يقول النتيجة مش اسم المنتج)
+2. ثلاث فوائد، كل واحدة في سطر، مبنية على حاجة في المنتج.
+3. إزاي بيشتغل في ثلاث خطوات.
+4. قسم الاعتراضات: خمس اعتراضات حقيقية وإجابة قصيرة لكل واحد.
+5. الدليل: نوع الدليل المطلوب، ومكانه.
+6. الخاتمة: إعادة العرض والزر.
+الطول: كل قسم قصير ومقروء على الموبايل. ممنوع كلام تسويقي فاضي.</pre>
+    </div>
+    <details class="pen"><summary>النسخة الإنجليزية</summary>
+      <div class="pblock">
+        <div class="pblock-head"><span>English</span><button class="copy-btn" type="button">Copy</button></div>
+        <pre class="pblock-text" dir="ltr">Write landing page copy for [PRODUCT], audience [AUDIENCE], goal [signup / purchase / book a call].
+Give the sections in order, with the actual ready-to-use copy for each:
+1. Above the fold: headline, subheadline, button. (The headline states the outcome, not the product name.)
+2. Three benefits, one line each, each tied to something real in the product.
+3. How it works in three steps.
+4. Objections: five real objections with a short answer to each.
+5. Proof: the kind of proof needed and where it goes.
+6. Close: restate the offer and the button.
+Length: every section short and readable on a phone. No empty marketing language.</pre>
+      </div>
+    </details>
+  </section>
+  <section class="step">
+    <div class="step-head"><span class="step-num">2</span><h2>إزاي تستخدمه</h2></div>
+    <div class="hstep"><div class="step-head"><span class="step-num">1</span><h3>حدد الهدف الواحد</h3></div><p class="step-why">تسجيل ولا شراء ولا حجز مكالمة. صفحة بهدفين مش بتحقق ولا واحد منهم.</p></div><div class="hstep"><div class="step-head"><span class="step-num">2</span><h3>اكتب الوجع في سطر</h3></div><p class="step-why">العنوان الرئيسي لازم يقول النتيجة اللي الزائر عايزها، مش اسم المنتج. البرومبت بيسألك عن النتيجة دي.</p></div><div class="hstep"><div class="step-head"><span class="step-num">3</span><h3>راجع قسم الاعتراضات الأول</h3></div><p class="step-why">ده القسم اللي بيحدد إذا كانت الصفحة هتبيع ولا لأ. لو الاعتراضات اللي فيه مش اللي بتسمعه فعلًا، بدّلها.</p></div><div class="hstep"><div class="step-head"><span class="step-num">4</span><h3>اختبر الصفحة على الموبايل</h3></div><p class="step-why">أغلب الزيارات من الموبايل. راجع إن العنوان والزرار بيظهروا في أول شاشة بدون تمرير.</p></div>
+  </section>
+  <section class="step">
+    <div class="step-head"><span class="step-num">3</span><h2>أسئلة شائعة</h2></div>
+    <dl class="faq"><dt>البرومبت بيبني الصفحة؟</dt><dd>لأ، بيكتب المحتوى بالترتيب. البناء في أداة زي صفحات جوجل أو أي منشئ صفحات، والنسخ مباشر.</dd><dt>كام اعتراض أحط؟</dt><dd>خمسة كفاية: السعر، الثقة، الوقت، البديل، والتأجيل. البرومبت بيطلعهم بنفس الترتيب ده.</dd><dt>ينفع لصفحة تسجيل في كورس؟</dt><dd>أيوه، بس غيّر الهدف وقسم الدليل: بدل صور المنتج حط نتائج متعلمين سابقين.</dd><dt>محتاج صور؟</dt><dd>الصور بتزيد الثقة، بس النص هو اللي بيبيع. ابدأ بالنص وحدد بعد كده فين محتاج صورة أو فيديو.</dd></dl>
+  </section>
+  <section class="callout">
+    <h2>برومبتات قريبة</h2>
+    <ul class="related"><li><a href="./">كل برومبتات التسويق والإعلانات</a></li><li><a href="./#mkt-landing-sections">ترتيب أقسام صفحة هبوط</a></li><li><a href="mkt-objections">برومبت الرد على الاعتراضات</a></li><li><a href="mkt-campaign-plan">برومبت خطة حملة إعلانية</a></li></ul>
+  </section>
+  <p class="updated">آخر تحديث للصفحة: 10 ديسمبر 2026</p>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <span class="footer-brand">برومبتي</span>
+    <span class="footer-note">برومبتات عربية مجانية للنسخ</span>
+    <span class="footer-links">
+      <a class="footer-link" href="https://t.me/prompti_ar" target="_blank" rel="noopener">قناة تليجرام</a>
+      <a class="footer-link" href="https://t.me/prompti_ar_bot" target="_blank" rel="noopener">بوت تليجرام</a>
+      <a class="footer-link" href="../../instinct/">برومبتات إنستكت</a>
+      <a class="footer-link" href="../../youtube/">قناة يوتيوب</a>
+      <a class="footer-link" href="../../income/">إزاي تزود دخلك</a>
+      <a class="footer-link" href="../../privacy/">سياسة الخصوصية</a>
+      <a class="footer-link" href="../../terms/">شروط الاستخدام</a>
+    </span>
+  </div>
+  <div class="wrap footer-legal"><p class="footer-copy">© 2026 برومبتي — جميع الحقوق محفوظة. المحتوى ممنوع نقله أو إعادة نشره بدون إذن.</p></div>
+</footer>
+<script src="../../assets/pages.js" defer></script>
+</body>
+</html>

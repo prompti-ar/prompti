@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#16130F">
+<title>برومبت إعلان فيديو بأسلوب المستخدم الحقيقي | برومبتي</title>
+<meta name="description" content="برومبت عربي يكتب سكربت إعلان 30 ثانية بصوت شخص عادي بيحكي تجربته مع المنتج، مش بصوت معلّق إعلاني، مع اعتراض متوقع ورد عليه.">
+<link rel="canonical" href="https://prompti.pages.dev/prompts/video/video-ugc-ad">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="برومبتي">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:url" content="https://prompti.pages.dev/prompts/video/video-ugc-ad">
+<meta property="og:title" content="برومبت إعلان فيديو بأسلوب المستخدم الحقيقي | برومبتي">
+<meta property="og:description" content="برومبت عربي يكتب سكربت إعلان 30 ثانية بصوت شخص عادي بيحكي تجربته مع المنتج، مش بصوت معلّق إعلاني، مع اعتراض متوقع ورد عليه.">
+<meta property="og:image" content="https://prompti.pages.dev/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="برومبت إعلان فيديو بأسلوب المستخدم الحقيقي | برومبتي">
+<meta name="twitter:description" content="برومبت عربي يكتب سكربت إعلان 30 ثانية بصوت شخص عادي بيحكي تجربته مع المنتج، مش بصوت معلّق إعلاني، مع اعتراض متوقع ورد عليه.">
+<meta name="twitter:image" content="https://prompti.pages.dev/assets/og-image.png">
+<link rel="stylesheet" href="../../assets/fonts.css">
+<link rel="stylesheet" href="../../assets/styles.css">
+<link rel="stylesheet" href="../../assets/pages.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "برومبت إعلان فيديو بأسلوب المستخدم الحقيقي", "description": "برومبت عربي يكتب سكربت إعلان 30 ثانية بصوت شخص عادي بيحكي تجربته مع المنتج، مش بصوت معلّق إعلاني، مع اعتراض متوقع ورد عليه.", "inLanguage": "ar", "url": "https://prompti.pages.dev/prompts/video/video-ugc-ad", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://prompti.pages.dev/prompts/video/video-ugc-ad"}, "datePublished": "2026-12-10", "dateModified": "2026-12-10", "author": {"@type": "Organization", "name": "برومبتي", "url": "https://prompti.pages.dev/"}, "publisher": {"@type": "Organization", "name": "برومبتي", "url": "https://prompti.pages.dev/"}, "isPartOf": {"@type": "WebSite", "name": "برومبتي", "url": "https://prompti.pages.dev/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://prompti.pages.dev/"}, {"@type": "ListItem", "position": 2, "name": "برومبتات فيديو", "item": "https://prompti.pages.dev/prompts/video/"}, {"@type": "ListItem", "position": 3, "name": "برومبت إعلان فيديو بأسلوب المستخدم الحقيقي", "item": "https://prompti.pages.dev/prompts/video/video-ugc-ad"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "البرومبت بيكتب ولا بيصوّر؟", "acceptedAnswer": {"@type": "Answer", "text": "بيكتب السكربت والتوقيت. التصوير بالموبايل أو بأداة فيديو، والبساطة هنا مطلوبة."}}, {"@type": "Question", "name": "لازم أكون أنا اللي في الفيديو؟", "acceptedAnswer": {"@type": "Answer", "text": "الأفضل. ولو مش ممكن، استخدم شخص بيحكي بطبيعية مش ممثل. الهدف إنه يبان واحد زي المشاهد."}}, {"@type": "Question", "name": "مدة 30 ثانية كفاية؟", "acceptedAnswer": {"@type": "Answer", "text": "كفاية لمنتج بسيط. لو المنتج محتاج شرح أكتر، اعمل نسختين: 30 ثانية للبداية و60 ثانية للتفاصيل."}}, {"@type": "Question", "name": "ينفع لمنتج غالي؟", "acceptedAnswer": {"@type": "Answer", "text": "أيوه، بس غيّر التركيز من «جربته» لـ«ليه اخترته بعد مقارنة». نفس الأسلوب بمحتوى أقرب لصاحب قرار."}}]}</script>
+</head>
+<body>
+<div class="bg" aria-hidden="true"><span class="bg-glow bg-glow-a"></span><span class="bg-glow bg-glow-b"></span><span class="bg-grid"></span></div>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../../" aria-label="الصفحة الرئيسية">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7.5A2.5 2.5 0 0 1 6.5 5h4.2c.8 0 1.6.3 2.2.9l.6.6c.6.6 1.4.9 2.2.9h2.8A2.5 2.5 0 0 1 21 9.9v7.6A2.5 2.5 0 0 1 18.5 20h-12A2.5 2.5 0 0 1 4 17.5v-10Z"/><path d="M8.5 13.5h7M8.5 16h4"/></svg></span>
+      <span class="brand-name">برومبتي</span>
+    </a>
+    <nav class="top-nav" aria-label="أقسام الموقع">
+      <a href="../../">المكتبة</a>
+      <a href="../../tasks/">مهام جاهزة</a>
+      <a href="../../tools/">أدوات</a>
+      <a href="../../../ai-tools/">أدوات الذكاء الاصطناعي</a>
+      <a href="../../instinct/">برومبتات إنستكت</a>
+      <a href="../../youtube/">قناة يوتيوب</a>
+      <a href="../../courses/">كورسات مجانية</a>
+      <a href="../../content-guide/">دليل المحتوى</a>
+      <a href="../../courses/programming-security/">برمجة وأمن</a>
+      <a href="../../income/">إزاي تزود دخلك</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap page">
+  <nav class="crumbs" aria-label="مسار التنقل"><a href="../../">الرئيسية</a><span>/</span><a href="./">برومبتات فيديو</a><span>/</span><span>سكربت إعلان بأسلوب مستخدم حقيقي</span></nav>
+  <h1 class="page-title">برومبت إعلان فيديو بأسلوب المستخدم الحقيقي</h1>
+  <p class="page-lede">الإعلان اللي بيبان إعلان بيتخطى. البرومبت ده بيكتب سكربت بصوت واحد استخدم المنتج فعلًا: مشكلة، أول تجربة، نتيجة، واعتراض بيرد عليه قبل ما الزائر يفكر فيه.</p>
+  <div class="facts"><div><span>القسم</span><b>فيديو</b></div><div><span>المناسب لـ</span><b>إعلانات فيديو قصيرة، محتوى بأسلوب UGC، صفحات منتج</b></div><div><span>الناتج</span><b>سكربت 30 ثانية بتوقيت كل جزء، ونص على الشاشة</b></div></div>
+  <section class="step">
+    <div class="step-head"><span class="step-num ok">1</span><h2>البرومبت العربي كامل</h2></div>
+    <p class="step-why">انسخه زي ما هو والصقه في المحادثة. اقرأ اللي بين الأقواس المربعة واستبدله بحالتك.</p>
+    <div class="pblock">
+      <div class="pblock-head"><span>النسخة العربية</span><button class="copy-btn" type="button">نسخ</button></div>
+      <pre class="pblock-text">اكتب سكربت إعلان 30 ثانية لمنتج [اسم المنتج] بأسلوب محتوى المستخدمين.
+المتحدث: شخص عادي استخدم المنتج، مش ممثل. النبرة: كلام طبيعي زي ما بيحكي لصاحبه.
+الهيكل:
+- 0–3 ثانية: مشكلة أو موقف يومي محدد، بدون تعريف بالمنتج.
+- 3–10 ثانية: أول تجربة مع المنتج وإيه اللي لاحظه فوراً.
+- 10–20 ثانية: النتيجة بعد [مدة]، بتفصيل واحد ملموس.
+- 20–27 ثانية: اعتراض متوقع والرد عليه في جملة.
+- 27–30 ثانية: دعوة واحدة واضحة للخطوة الجاية.
+القواعد: كلام منطوق مش مكتوب، جمل قصيرة، بدون مبالغة ولا وعود مطلقة، وبدون كلمات إعلانية زي «الأفضل في السوق».
+الإخراج: السكربت بالعربي، مع نسخة إنجليزية، وعمود جانبي فيه إيه اللي بيتصوّر في كل جزء.</pre>
+    </div>
+    <details class="pen"><summary>النسخة الإنجليزية</summary>
+      <div class="pblock">
+        <div class="pblock-head"><span>English</span><button class="copy-btn" type="button">Copy</button></div>
+        <pre class="pblock-text" dir="ltr">Write a 30-second ad script for [PRODUCT] in a user-generated style.
+Speaker: a real person who used the product, not an actor. Tone: how you talk to a friend.
+Structure:
+- 0–3s: a specific everyday problem or moment, without introducing the product.
+- 3–10s: first experience with the product and what they noticed right away.
+- 10–20s: the result after [TIME], with one concrete detail.
+- 20–27s: one expected objection answered in a sentence.
+- 27–30s: one clear call to action.
+Rules: spoken language, not written prose; short sentences; no hype and no absolute promises; no ad words like best on the market.
+Output: the script in Arabic, an English version, and a side column showing what is on screen in each beat.</pre>
+      </div>
+    </details>
+  </section>
+  <section class="step">
+    <div class="step-head"><span class="step-num">2</span><h2>إزاي تستخدمه</h2></div>
+    <div class="hstep"><div class="step-head"><span class="step-num">1</span><h3>اكتب تجربة حقيقية</h3></div><p class="step-why">أقوى سكربتات UGC بتتبني على تفصيل واحد صادق: أول حاجة اتلاحظت، أو مشكلة قبل المنتج. لو مفيش تجربة، اطلب من عميل حقيقي يحكيها.</p></div><div class="hstep"><div class="step-head"><span class="step-num">2</span><h3>حدد الاعتراض</h3></div><p class="step-why">اكتب الاعتراض اللي بتسمعه فعلًا في التعليقات أو المكالمات. البرومبت بيرد عليه في جملة واحدة، والرد لازم يكون معلومة مش مجاملة.</p></div><div class="hstep"><div class="step-head"><span class="step-num">3</span><h3>سجّل بالموبايل</h3></div><p class="step-why">الكاميرا الأمامية وإضاءة شباك كفاية. الإنتاج العالي بيقتل الإحساس بالصدق اللي الأسلوب ده كله مبني عليه.</p></div><div class="hstep"><div class="step-head"><span class="step-num">4</span><h3>اقرأ السكربت بصوتك قبل التصوير</h3></div><p class="step-why">أي جملة مش هتقولها لصاحبك، شيلها. الكلام المكتوب بيبان تقيل لما بيتقال.</p></div>
+  </section>
+  <section class="step">
+    <div class="step-head"><span class="step-num">3</span><h2>أسئلة شائعة</h2></div>
+    <dl class="faq"><dt>البرومبت بيكتب ولا بيصوّر؟</dt><dd>بيكتب السكربت والتوقيت. التصوير بالموبايل أو بأداة فيديو، والبساطة هنا مطلوبة.</dd><dt>لازم أكون أنا اللي في الفيديو؟</dt><dd>الأفضل. ولو مش ممكن، استخدم شخص بيحكي بطبيعية مش ممثل. الهدف إنه يبان واحد زي المشاهد.</dd><dt>مدة 30 ثانية كفاية؟</dt><dd>كفاية لمنتج بسيط. لو المنتج محتاج شرح أكتر، اعمل نسختين: 30 ثانية للبداية و60 ثانية للتفاصيل.</dd><dt>ينفع لمنتج غالي؟</dt><dd>أيوه، بس غيّر التركيز من «جربته» لـ«ليه اخترته بعد مقارنة». نفس الأسلوب بمحتوى أقرب لصاحب قرار.</dd></dl>
+  </section>
+  <section class="callout">
+    <h2>برومبتات قريبة</h2>
+    <ul class="related"><li><a href="./">كل برومبتات الفيديو</a></li><li><a href="video-ugc-ad">سكربت إعلان بأسلوب مستخدم (المكتبة)</a></li><li><a href="../marketing/mkt-ad-copy">برومبت إعلان منتج احترافي</a></li><li><a href="../marketing/mkt-objections">برومبت الرد على الاعتراضات</a></li></ul>
+  </section>
+  <p class="updated">آخر تحديث للصفحة: 10 ديسمبر 2026</p>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <span class="footer-brand">برومبتي</span>
+    <span class="footer-note">برومبتات عربية مجانية للنسخ</span>
+    <span class="footer-links">
+      <a class="footer-link" href="https://t.me/prompti_ar" target="_blank" rel="noopener">قناة تليجرام</a>
+      <a class="footer-link" href="https://t.me/prompti_ar_bot" target="_blank" rel="noopener">بوت تليجرام</a>
+      <a class="footer-link" href="../../instinct/">برومبتات إنستكت</a>
+      <a class="footer-link" href="../../youtube/">قناة يوتيوب</a>
+      <a class="footer-link" href="../../income/">إزاي تزود دخلك</a>
+      <a class="footer-link" href="../../privacy/">سياسة الخصوصية</a>
+      <a class="footer-link" href="../../terms/">شروط الاستخدام</a>
+    </span>
+  </div>
+  <div class="wrap footer-legal"><p class="footer-copy">© 2026 برومبتي — جميع الحقوق محفوظة. المحتوى ممنوع نقله أو إعادة نشره بدون إذن.</p></div>
+</footer>
+<script src="../../assets/pages.js" defer></script>
+</body>
+</html>

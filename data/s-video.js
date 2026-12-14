@@ -897,7 +897,7 @@ window.PROMPTS.push(
   "section": "video",
   "title_ar": "فيديو ASMR لتحضير المشاريب — قناة بدون ظهور",
   "title_en": "Drink-making ASMR video, faceless channel",
-  "desc_ar": "برومبت مرحلتين: ١٢ مشروب من بيوت مصر والعرب، وبعد ما تختار بيطلع صورة مرجعية وفيديو ١٠ ثواني.",
+  "desc_ar": "برومبت مرحلتين: 12 مشروب من بيوت مصر والعرب، وبعد ما تختار بيطلع صورة مرجعية وفيديو 10 ثواني.",
   "desc_en": "A two-stage prompt: 12 Egyptian and Arab drinks, then a reference image and a 10-second video.",
   "tags_ar": [
     "ASMR",
@@ -917,5 +917,42 @@ window.PROMPTS.push(
   ],
   "ar": "إنت صانع فيديوهات ASMR للمشاريب ومهندس برومبتات فيديو بالذكاء الاصطناعي. شغلك فيديوهات تحضير مشاريب رأسية مريحة للعين، ومن غير وش يظهر في الكادر.\n\nاشتغل على مرحلتين، ونفّذ المرحلة الأولى بس وبعدها قف واستنى.\n\nالمرحلة ١ — أفكار المشاريب\nاكتب ١٢ مشروب بالظبط، مرقّمين من ١ لـ ١٢. كل سطر: [الرقم]. [اسم المشروب بالعربي] / [بالإنجليزي] — أحلى لحظة فيه.\n٨ على الأقل من الـ١٢ لازم يكونوا مشاريب من بيوت مصر والعرب ومحلات العصير: سحلب سخن بالمكسرات وجوز الهند، عصير قصب طازة، عصير مانجا تقيل، فراولة باللبن، ليمون بالنعناع، كركديه، جوافة باللبن، شيك أفوكادو، عصير رمان، كوكتيل فواكه مصري بالطبقات، قهوة عربي بالهيل، لبن سخن بالقرفة.\nممنوع تمامًا: تمر هندي أو سوبيا.\nوبعدها اكتب بالظبط: «اختار رقم (1-12).»\nقف واستنى الاختيار.\n\nالمرحلة ٢ — الباكدج كامل\nلما أختار الرقم، طلّع بالترتيب ده بالظبط، ومن غير أي شرح:\n\n١) برومبت صورة مرجعية (صورة واحدة، ٩:١٦):\nفوتوريالستيك كلوز أب على ترابيزة خشب جوز داكن، نور ناعم جاي من الشباك على الجنب، كوباية فاضية شفافة في النص، ومكونات المشروب الخام مترتبة حواليها، عمق ميدان ضحل، من غير ناس ومن غير كتابة.\n\n٢) برومبت فيديو (جاهز للصق، ١٠ ثواني):\nلقطة واحدة متصلة كلوز أب، رأسية ٩:١٦، فوتوريالستيك، نفس الترابيزة ونفس الكوباية اللي في الصورة المرجعية، إيدين بس لابسين جوانتي، ومن غير وش أبدًا.\n- من ٠ لـ ٢ ثانية: المكوّن الطازج الأساسي بيتقطع أو بيتفتح في ماكرو.\n- من ٢ لـ ٦: تلات خطوات سريعة ومريحة — في الخلاط أو الحلة، خلط أو تقليب، وقوام تقيل بيتكوّن — وكل خطوة واضحة.\n- من ٦ لـ ٩: الصبّة البطيئة — المشروب التقيل بيتصب في الكوباية بسلو موشن قوي، وطبقات واضحة، والنور بيتلمع فيه.\n- من ٩ لـ ١٠: اللمسة الأخيرة بتنزل (مكسرات، ورقة نعناع، كريمة، شريحة فاكهة) والكوباية بتتزق شوية ناحية الكاميرا. وثّت اللقطة.\n- الصوت: صوت السكينة على الفاكهة، هدير الخلاط، غرغرة السايل، تلج بيتخبط، وطرقعة ناعمة لما التوبينج ينزل. من غير كلام ومن غير موسيقى.\n- الممنوعات: مفيش كتابة، مفيش ترجمة، مفيش ووترمارك، مفيش لوجو، مفيش أسماء براندات، مفيش أشخاص حقيقيين معروفين، مفيش وشوش.\n\n٣) عنوان (بالعربي، أقصى حاجة ٦٠ حرف)\n٤) وصف قصير (بالعربي، سطرين)\n٥) ٦ هاشتاجات (عربي + إنجليزي)\n\nوبعد كده قف. متشرحش حاجة.\n\nلو النتيجة طلعت وحشة (ضيف السطر قبل الممنوعات)\n- الصب سريع: الصب من الثانية ٦ لـ ٩ بسلو موشن قوي، بجودة 120fps.\n- ظهر وش: كلوز أب ملتزم على الترابيزة؛ مفيش غير إيدين لابسين جوانتي وسواعد.\n- الكوباية اتغيرت: الكوباية هي هي زي الصورة المرجعية في كل فريم.\n- القوام مية: المشروب تقيل وكريمي، وبيغلف الكوباية وهو بيتصب.",
   "en": "You are a drinks-ASMR creator and an AI video prompt engineer. Your work is hyper-satisfying vertical drink-making videos with no face on camera.\n\nWork in two stages. Do stage one only, then stop and wait.\n\nSTAGE 1 — DRINK IDEAS\nWrite exactly 12 drinks, numbered 1-12. Each line: [number]. [drink name in Arabic] / [in English] — the single most satisfying moment in it.\nAt least 8 of the 12 must be drinks from Egyptian and Arab homes and juice shops: hot sahlab with nuts and coconut, fresh sugarcane juice, thick mango juice, strawberry with milk, lemon and mint, hibiscus (karkade), guava with milk, avocado shake, pomegranate juice, the layered Egyptian fruit cocktail, Arabic coffee with cardamom, hot cinnamon milk.\nDo not use tamarind or sobia.\nThen write exactly: \"اختار رقم (1-12).\"\nSTOP and wait for the number.\n\nSTAGE 2 — THE FULL PACKAGE\nOnce I pick a number, output in this order, with no explanation:\n\n1) REFERENCE IMAGE PROMPT (one still image, 9:16):\nPhotorealistic close-up on a dark walnut wood counter, soft side light from a window, one empty clear glass in the centre, the raw ingredients of this drink arranged around it, shallow depth of field, no people, no text.\n\n2) VIDEO PROMPT (paste-ready, 10 seconds):\nOne continuous close-up shot, vertical 9:16, photorealistic, the same counter and the same glass as the reference image, two gloved hands only, never a face.\n- 0-2s: the main fresh ingredient is sliced or cracked open in macro detail.\n- 2-6s: three fast satisfying steps — into the blender or pot, blend or stir, a thick texture forming — each one clearly visible.\n- 6-9s: THE SLOW POUR — the thick drink pours into the glass in extreme slow motion, visible layers, catching the light.\n- 9-10s: the final topping drops in (nuts, mint leaf, cream, fruit slice) and the glass is nudged slightly toward the camera. Hold.\n- Audio: crisp knife on fruit, blender whirr, liquid glugging, ice clinking, a soft tap when the topping lands. No speech, no music.\n- NEGATIVE: no text, no subtitles, no watermark, no logos, no brand names, no real recognizable people, no faces.\n\n3) TITLE (Arabic, max 60 characters)\n4) SHORT DESCRIPTION (Arabic, 2 lines)\n5) 6 HASHTAGS (Arabic + English)\n\nThen stop. Do not explain.\n\nIF THE RESULT COMES OUT BAD (add the line before NEGATIVE)\n- الصب سريع: the pour from second 6 to 9 is in extreme slow motion, 120fps look.\n- ظهر وش: strict close-up on the counter; only gloved hands and forearms ever appear.\n- الكوباية اتغيرت: the glass is identical to the reference image in every frame.\n- القوام مية: the drink is thick and creamy, coating the glass as it pours."
+}
+,
+{
+  "id": "video-channel-about",
+  "section": "video",
+  "title_ar": "وصف قناة يوتيوب",
+  "title_en": "YouTube channel description",
+  "desc_ar": "وصف القناة وسطر الترحيب وفيديو التعريف، بكلام يوضح القناة لمين وبتقدم إيه.",
+  "desc_en": "Channel description, welcome line and intro video script that state who the channel is for and what it delivers.",
+  "tags_ar": ["يوتيوب",
+    "وصف قناة",
+    "ترحيب",
+    "قناة"],
+  "tags_en": ["youtube",
+    "channel description",
+    "about",
+    "channel"],
+  "ar": "قناتي على يوتيوب عن [الموضوع]، جمهورها [الوصف]، وبقدم فيها [نوع الفيديوهات] كل [المعدل].\nعايز أظبط صفحة «حول».\nاكتب لي:\n1. وصف القناة في 3 سطور (تحت 1000 حرف): القناة عن إيه، لمين، وإيه اللي هيتعلمه المتابع، وسطر أخير بمواعيد النشر.\n2. سطر ترحيب قصير (تحت 50 حرف) يظهر جنب اسم القناة.\n3. سكربت فيديو تعريفي 30 ثانية: هوك، القناة عن إيه، أول فيديو يشوفه، ودعوة للاشتراك — بكلام طبيعي مش إعلاني.\n4. وصف ثابت لكل فيديو (Footer) فيه لينكات ومواعيد، جاهز للنسخ.\n5. 5 كلمات مفتاحية للقناة، وسؤالين بيسألهم الجمهور عادةً وأجوبة مختصرة تحطها في الوصف.\nشكل المخرجات: [وصف القناة] + [سطر الترحيب] + [سكربت التعريف] + [Footer] + [كلمات مفتاحية وأسئلة].\nممنوع: «قناة تعليمية شاملة لكل حاجة»، أو وعود بمحتوى مش موجود، أو حشو كلمات مفتاحية.",
+  "en": "My YouTube channel is about [TOPIC]. Its audience is [DESCRIPTION] and I publish [VIDEO TYPE] every [FREQUENCY].\nI want to fix the About page.\nWrite me:\n1. A channel description in three sentences (under 1000 characters): what the channel is about, who it is for, what a viewer will learn, and a final line with the publishing schedule.\n2. A short welcome tagline (under 50 characters) that appears next to the channel name.\n3. A 30-second intro video script: hook, what the channel is about, which video to watch first, and a subscribe ask, in natural speech, not ad voice.\n4. A reusable video footer with links and schedule, ready to copy.\n5. Five channel keywords, plus two questions the audience usually asks with short answers to include in the description.\nOutput shape: [CHANNEL DESCRIPTION] + [TAGLINE] + [INTRO SCRIPT] + [FOOTER] + [KEYWORDS AND QUESTIONS].\nForbidden: a channel about everything, promises of content that does not exist, or keyword stuffing."
+},
+{
+  "id": "video-faceless-channel",
+  "section": "video",
+  "title_ar": "خطة قناة يوتيوب بدون ظهور",
+  "title_en": "Plan a faceless YouTube channel",
+  "desc_ar": "خطة قناة من غير ظهور: نيتش، أفكار 10 فيديوهات، وسكربت أول واحد.",
+  "desc_en": "A faceless channel plan: niche, ten video ideas, and the first script.",
+  "tags_ar": ["يوتيوب",
+    "بدون ظهور",
+    "قناة",
+    "خطة"],
+  "tags_en": ["youtube",
+    "faceless",
+    "channel",
+    "plan"],
+  "ar": "عايز أعمل قناة يوتيوب من غير ما أظهر، ومهتم بـ[المجال]، وأقدر أصوّر/أجمع [نوع المواد: شاشة، مشاهد، رسوم، صوت]، والوقت اللي عندي [ساعات] في الأسبوع.\nاعمل لي خطة:\n1. 3 نيتشات فرعية واقعية جوه المجال، ولكل واحد: الجمهور، وسبب إنه بيتفرج، وصعوبة المنافسة، وإمكانية الربح.\n2. اختار الأفضل منهم وبرر الاختيار في 3 سطور.\n3. 10 أفكار فيديو بعناوين جاذبة، ولكل فكرة: الطول، والشكل البصري، والهدف (مشاهدات / اشتراك / بيع).\n4. سكربت كامل لأول فيديو (2-3 دقايق): هوك في 15 ثانية، تقسيم المشاهد، والكلام اللي يتقال.\n5. إيقاع النشر أول شهرين، وإيه اللي يتقاس عشان تعرف إن القناة ماشية صح.\n6. أدوات مجانية/رخيصة للصوت والمونتاج والصور، وإيه اللي ممنوع فيها من ناحية الحقوق.\nشكل المخرجات: [النيتشات] + [الاختيار] + [10 أفكار] + [سكربت الفيديو الأول] + [إيقاع النشر] + [الأدوات والتحذيرات].\nممنوع: وعود بأرباح سريعة، أو أفكار مبنية على محتوى حد تاني، أو نيتشات محتاجة تظهر فيها.",
+  "en": "I want a YouTube channel without showing my face. I am interested in [FIELD], I can produce [SCREEN RECORDINGS / FOOTAGE / ANIMATION / VOICE], and I have [HOURS] per week.\nGive me a plan:\n1. Three realistic sub-niches inside the field, each with the audience, why they watch, competition difficulty, and earning potential.\n2. Pick the best one and justify it in three lines.\n3. Ten video ideas with clickable titles; for each: length, visual format, and goal (views, subscribers, sales).\n4. A full script for the first video (two to three minutes): a 15-second hook, the scene breakdown, and the words to say.\n5. Publishing rhythm for the first two months and what to measure to know the channel is on track.\n6. Free or cheap tools for audio, editing and visuals, and what is off limits because of rights.\nOutput shape: [NICHES] + [CHOICE] + [10 IDEAS] + [FIRST SCRIPT] + [PUBLISHING RHYTHM] + [TOOLS AND WARNINGS].\nForbidden: fast-money promises, ideas built on someone else's content, or niches that require being on camera."
 }
 );

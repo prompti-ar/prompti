@@ -896,4 +896,23 @@ window.PROMPTS.push(
   "ar": "عندي تصميم رايح للطباعة: [نوع المطبوع].\nاعملي قائمة تحقق قبل التسليم للمطبعة:\n1. الهوامش ومنطقة القص.\n2. الألوان: CMYK وملف تعريف الأسود.\n3. الدقة (300 dpi) وحجم الملف.\n4. الخطوط: تحويلها لمسارات.\n5. الصور: الجودة والشفافية.\n6. علامات القص والتسجيل.\n7. صيغة التسليم (PDF/X).\n8. إيه اللي يطلبه المطبعة قبل التنفيذ.\n9. إزاي أراجع نسخة تجريبية.\nممنوع: افتراضات عن مقاس الورق.",
   "en": "I have a design going to print: [PRINT ITEM].\nGive me a pre-press checklist:\n1. Margins and bleed.\n2. Color: CMYK and rich black settings.\n3. Resolution (300 dpi) and file size.\n4. Fonts: convert to outlines.\n5. Images: quality and transparency.\n6. Crop and registration marks.\n7. Delivery format (PDF/X).\n8. What the printer will ask before running.\n9. How to review a proof.\nForbidden: assuming the paper size."
 }
+,
+{
+  "id": "design-wedding-card",
+  "section": "design",
+  "title_ar": "تصميم كارت فرح",
+  "title_en": "Wedding card design",
+  "desc_ar": "بريف تصميم كارت فرح: الستايل، الألوان، الخطوط، والمقاس، جاهز للمصمم أو الأداة.",
+  "desc_en": "A wedding card design brief: style, colours, fonts and size, ready for a designer or a tool.",
+  "tags_ar": ["كارت",
+    "فرح",
+    "تصميم",
+    "دعوة"],
+  "tags_en": ["card",
+    "wedding",
+    "design",
+    "invitation"],
+  "ar": "عايز كارت فرح لـ[الأسماء]، والفرح [التاريخ] في [المكان]، والأسلوب اللي بيعجبنا [كلاسيكي / حديث بسيط / شرقي / نباتي]، وألوان مفضلة [الألوان].\nالكارت هيتبعت [مطبوع / واتساب / الاتنين].\nاعمل لي بريف تصميم:\n1. وصف الستايل في 3 سطور: إحساس التصميم، العناصر الزخرفية المسموحة، وإيه اللي يفضل بعيد.\n2. لوحة ألوان: 3 ألوان بكوداتها ودور كل لون.\n3. اقتراح خط عربي وإنجليزي (خطوط متاحة مجانًا) وتوزيع الأحجام (الأسماء أكبر بقد إيه).\n4. تخطيط الكارت: إيه في النص، إيه فوق، إيه تحت، ومكان الـQR أو رقم التأكيد لو موجود.\n5. المقاسات: مقاس مطبوع مناسب + مقاس رقمي للواتساب، ومساحة الأمان حول النص.\n6. برومبت جاهز لو هيستخدم أداة تصميم بالذكاء الاصطناعي، ونسخة تانية لو هيتسلّم لمصمم بشري.\nشكل المخرجات: [الستايل] + [الألوان] + [الخطوط] + [التخطيط] + [المقاسات] + [برومبت الأداة] + [بريف المصمم].\nممنوع: زخارف زيادة بتخنق النص، أو ألوان صارخة، أو خطوط مش موثوقة في الطباعة.",
+  "en": "I want a wedding card for [NAMES], wedding on [DATE] at [VENUE]. Style we like: [CLASSIC / MODERN MINIMAL / ORIENTAL / BOTANICAL]. Preferred colours: [COLOURS].\nThe card will be sent [PRINTED / WHATSAPP / BOTH].\nGive me a design brief:\n1. The style in three lines: the feel, the decorative elements allowed, and what to avoid.\n2. A colour palette: three colours with codes and the role of each.\n3. A suggested Arabic and English typeface (freely available fonts) with the size hierarchy (how much bigger the names are).\n4. Card layout: what is centred, what is above and below, and where the QR code or RSVP line goes if there is one.\n5. Sizes: one for print and one for WhatsApp, plus the safe margin around the text.\n6. A ready prompt if an AI design tool will be used, and a second version to hand to a human designer.\nOutput shape: [STYLE] + [COLOURS] + [FONTS] + [LAYOUT] + [SIZES] + [TOOL PROMPT] + [DESIGNER BRIEF].\nForbidden: decoration that crowds the text, garish colours, or fonts that do not print reliably."
+}
 );

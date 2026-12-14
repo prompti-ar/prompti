@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#16130F">
+<title>برومبت قصص STAR للمقابلة بالعربي | برومبتي</title>
+<meta name="description" content="برومبت عربي يحوّل مواقفك في الشغل لخمس قصص STAR جاهزة للمقابلة: الموقف والمهمة والإجراء والنتيجة، بأفعال «أنا» مش «إحنا».">
+<link rel="canonical" href="https://prompti.pages.dev/prompts/career/career-star-stories">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="برومبتي">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:url" content="https://prompti.pages.dev/prompts/career/career-star-stories">
+<meta property="og:title" content="برومبت قصص STAR للمقابلة بالعربي | برومبتي">
+<meta property="og:description" content="برومبت عربي يحوّل مواقفك في الشغل لخمس قصص STAR جاهزة للمقابلة: الموقف والمهمة والإجراء والنتيجة، بأفعال «أنا» مش «إحنا».">
+<meta property="og:image" content="https://prompti.pages.dev/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="برومبت قصص STAR للمقابلة بالعربي | برومبتي">
+<meta name="twitter:description" content="برومبت عربي يحوّل مواقفك في الشغل لخمس قصص STAR جاهزة للمقابلة: الموقف والمهمة والإجراء والنتيجة، بأفعال «أنا» مش «إحنا».">
+<meta name="twitter:image" content="https://prompti.pages.dev/assets/og-image.png">
+<link rel="stylesheet" href="../../assets/fonts.css">
+<link rel="stylesheet" href="../../assets/styles.css">
+<link rel="stylesheet" href="../../assets/pages.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "برومبت قصص STAR للمقابلة", "description": "برومبت عربي يحوّل مواقفك في الشغل لخمس قصص STAR جاهزة للمقابلة: الموقف والمهمة والإجراء والنتيجة، بأفعال «أنا» مش «إحنا».", "inLanguage": "ar", "url": "https://prompti.pages.dev/prompts/career/career-star-stories", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://prompti.pages.dev/prompts/career/career-star-stories"}, "datePublished": "2026-12-10", "dateModified": "2026-12-10", "author": {"@type": "Organization", "name": "برومبتي", "url": "https://prompti.pages.dev/"}, "publisher": {"@type": "Organization", "name": "برومبتي", "url": "https://prompti.pages.dev/"}, "isPartOf": {"@type": "WebSite", "name": "برومبتي", "url": "https://prompti.pages.dev/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://prompti.pages.dev/"}, {"@type": "ListItem", "position": 2, "name": "برومبتات سيرة ومقابلات", "item": "https://prompti.pages.dev/prompts/career/"}, {"@type": "ListItem", "position": 3, "name": "برومبت قصص STAR للمقابلة", "item": "https://prompti.pages.dev/prompts/career/career-star-stories"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "لازم النتيجة تكون رقم؟", "acceptedAnswer": {"@type": "Answer", "text": "الأفضل. لو مفيش رقم، أثر واضح بيشتغل: قرار اتاخد، مشكلة اتوقفت، عميل رجع. البرومبت بيرفض اختراع أرقام."}}, {"@type": "Question", "name": "المواقف اللي فشلت فيها تنفع؟", "acceptedAnswer": {"@type": "Answer", "text": "أيوه، لو فيها إجراء وتعلّم. سؤال الفشل بيتسأل فعلًا، والجاهز بيه بيكسب."}}, {"@type": "Question", "name": "أستخدم نفس القصص لكل المقابلات؟", "acceptedAnswer": {"@type": "Answer", "text": "خد نفس القصص وغيّر الترتيب حسب الوظيفة. الكفاءة المطلوبة الأول بتتغير من وظيفة للتانية."}}, {"@type": "Question", "name": "ينفع لسؤال «حدثني عن نفسك»؟", "acceptedAnswer": {"@type": "Answer", "text": "لأ، ده سؤال مختلف. ده ملخص السيرة. قصص STAR للأسئلة السلوكية."}}]}</script>
+</head>
+<body>
+<div class="bg" aria-hidden="true"><span class="bg-glow bg-glow-a"></span><span class="bg-glow bg-glow-b"></span><span class="bg-grid"></span></div>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../../" aria-label="الصفحة الرئيسية">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7.5A2.5 2.5 0 0 1 6.5 5h4.2c.8 0 1.6.3 2.2.9l.6.6c.6.6 1.4.9 2.2.9h2.8A2.5 2.5 0 0 1 21 9.9v7.6A2.5 2.5 0 0 1 18.5 20h-12A2.5 2.5 0 0 1 4 17.5v-10Z"/><path d="M8.5 13.5h7M8.5 16h4"/></svg></span>
+      <span class="brand-name">برومبتي</span>
+    </a>
+    <nav class="top-nav" aria-label="أقسام الموقع">
+      <a href="../../">المكتبة</a>
+      <a href="../../tasks/">مهام جاهزة</a>
+      <a href="../../tools/">أدوات</a>
+      <a href="../../../ai-tools/">أدوات الذكاء الاصطناعي</a>
+      <a href="../../instinct/">برومبتات إنستكت</a>
+      <a href="../../youtube/">قناة يوتيوب</a>
+      <a href="../../courses/">كورسات مجانية</a>
+      <a href="../../content-guide/">دليل المحتوى</a>
+      <a href="../../courses/programming-security/">برمجة وأمن</a>
+      <a href="../../income/">إزاي تزود دخلك</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap page">
+  <nav class="crumbs" aria-label="مسار التنقل"><a href="../../">الرئيسية</a><span>/</span><a href="./">برومبتات سيرة ومقابلات</a><span>/</span><span>قصص STAR من إنجازاتك</span></nav>
+  <h1 class="page-title">برومبت قصص STAR للمقابلة</h1>
+  <p class="page-lede">في المقابلة هتتحكي مش هتتقرأ. البرومبت ده بياخد مواقفك ويحوّلها لقصص قصيرة بنفس الترتيب اللي بيسمعه المسؤول: موقف، مهمة، إجراء، نتيجة برقم.</p>
+  <div class="facts"><div><span>القسم</span><b>سيرة ومقابلات</b></div><div><span>المناسب لـ</span><b>التحضير للمقابلات، أسئلة «احكيلي عن موقف»</b></div><div><span>الناتج</span><b>5 قصص STAR تغطي أهم الكفاءات، والكفاءة الناقصة اللي محتاجة موقف</b></div></div>
+  <section class="step">
+    <div class="step-head"><span class="step-num ok">1</span><h2>البرومبت العربي كامل</h2></div>
+    <p class="step-why">انسخه زي ما هو والصقه في المحادثة. اقرأ اللي بين الأقواس المربعة واستبدله بحالتك.</p>
+    <div class="pblock">
+      <div class="pblock-head"><span>النسخة العربية</span><button class="copy-btn" type="button">نسخ</button></div>
+      <pre class="pblock-text">دي إنجازاتي ومواقفي في الشغل:
+[اكتب 5–8 مواقف، كل واحد في 3–4 سطور].
+1. صنّف كل موقف على الكفاءة اللي بيظهرها (قيادة، حل مشكلة، تعامل مع عميل، ضغط وقت، خلاف في فريق، تعلم سريع).
+2. اختر 5 قصص تغطي أكتر كفاءات مطلوبة في [الوظيفة المستهدفة]، وقولي أنهي كفاءة ناقصة ومحتاج موقف ليها.
+3. لكل قصة اكتب STAR كامل: الموقف (سطرين)، المهمة (سطر)، الإجراء (3 أسطر بأفعال أنا مش «إحنا»)، النتيجة (رقم أو أثر واضح).
+4. الطول: كل قصة تتقال في 90 ثانية، وكل قصة لها نسخة 30 ثانية لو الوقت ضيق.
+5. الأسئلة: لكل قصة، 3 أسئلة متابعة ممكنة وإجابتها.
+6. التحقق: أي جزء في القصة مش دقيق أو فيه مبالغة، واقترح الصياغة الصادقة.
+الإخراج: القصص الخمسة + جدول الكفاءات + نسخة مختصرة تحفظها + قائمة الموقف الناقص.</pre>
+    </div>
+    <details class="pen"><summary>النسخة الإنجليزية</summary>
+      <div class="pblock">
+        <div class="pblock-head"><span>English</span><button class="copy-btn" type="button">Copy</button></div>
+        <pre class="pblock-text" dir="ltr">Here are my achievements and moments at work:
+[WRITE 5–8 SITUATIONS, THREE OR FOUR LINES EACH].
+1. Tag each with the competency it shows (leadership, problem solving, client handling, time pressure, team conflict, fast learning).
+2. Pick five stories covering the competencies most required for [TARGET ROLE], and say which competency is missing a story.
+3. Write the full STAR for each: situation (two lines), task (one line), action (three lines with I, not we), result (a number or clear effect).
+4. Length: each story tells in 90 seconds, with a 30-second version for tight time.
+5. Questions: per story, three likely follow-ups with answers.
+6. Accuracy: flag any part that is not precise or is exaggerated, and give honest wording.
+Output: the five stories, the competency table, a short memorizable version, and the missing situation.</pre>
+      </div>
+    </details>
+  </section>
+  <section class="step">
+    <div class="step-head"><span class="step-num">2</span><h2>إزاي تستخدمه</h2></div>
+    <div class="hstep"><div class="step-head"><span class="step-num">1</span><h3>اكتب 5 لـ8 مواقف بخشونة</h3></div><p class="step-why">مش لازم يكونوا مصقولين. البرومبت بيسأل عن موقف ومسؤوليتك وإيه اللي عملته والنتيجة.</p></div><div class="hstep"><div class="step-head"><span class="step-num">2</span><h3>خلّي الأفعال بصيغة أنا</h3></div><p class="step-why">«أنا عملت» مش «إحنا عملنا». المسؤول بيدوّر على دورك أنت في وسط الفريق.</p></div><div class="hstep"><div class="step-head"><span class="step-num">3</span><h3>غطّي الكفاءات المطلوبة</h3></div><p class="step-why">قارن قصصك بالكفاءات في إعلان الوظيفة. البرومبت بيقولك أنهي كفاءة مفيش لها قصة، ودول اللي هتتسأل فيهم.</p></div><div class="hstep"><div class="step-head"><span class="step-num">4</span><h3>اتمرّن على 90 ثانية للقصة</h3></div><p class="step-why">القصة الطويلة بتضيّع المقابلة. البرومبت بيحدد الطول، واتمرّن بصوت عالي بمؤقت.</p></div>
+  </section>
+  <section class="step">
+    <div class="step-head"><span class="step-num">3</span><h2>أسئلة شائعة</h2></div>
+    <dl class="faq"><dt>لازم النتيجة تكون رقم؟</dt><dd>الأفضل. لو مفيش رقم، أثر واضح بيشتغل: قرار اتاخد، مشكلة اتوقفت، عميل رجع. البرومبت بيرفض اختراع أرقام.</dd><dt>المواقف اللي فشلت فيها تنفع؟</dt><dd>أيوه، لو فيها إجراء وتعلّم. سؤال الفشل بيتسأل فعلًا، والجاهز بيه بيكسب.</dd><dt>أستخدم نفس القصص لكل المقابلات؟</dt><dd>خد نفس القصص وغيّر الترتيب حسب الوظيفة. الكفاءة المطلوبة الأول بتتغير من وظيفة للتانية.</dd><dt>ينفع لسؤال «حدثني عن نفسك»؟</dt><dd>لأ، ده سؤال مختلف. ده ملخص السيرة. قصص STAR للأسئلة السلوكية.</dd></dl>
+  </section>
+  <section class="callout">
+    <h2>برومبتات قريبة</h2>
+    <ul class="related"><li><a href="./">كل برومبتات السيرة والمقابلات</a></li><li><a href="career-cv-summary">برومبت ملخص السيرة الذاتية</a></li><li><a href="career-questions-to-ask">برومبت أسئلة تسألها في المقابلة</a></li><li><a href="./#career-interview-presentation">تحضير عرض تقديمي في مقابلة</a></li></ul>
+  </section>
+  <p class="updated">آخر تحديث للصفحة: 10 ديسمبر 2026</p>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <span class="footer-brand">برومبتي</span>
+    <span class="footer-note">برومبتات عربية مجانية للنسخ</span>
+    <span class="footer-links">
+      <a class="footer-link" href="https://t.me/prompti_ar" target="_blank" rel="noopener">قناة تليجرام</a>
+      <a class="footer-link" href="https://t.me/prompti_ar_bot" target="_blank" rel="noopener">بوت تليجرام</a>
+      <a class="footer-link" href="../../instinct/">برومبتات إنستكت</a>
+      <a class="footer-link" href="../../youtube/">قناة يوتيوب</a>
+      <a class="footer-link" href="../../income/">إزاي تزود دخلك</a>
+      <a class="footer-link" href="../../privacy/">سياسة الخصوصية</a>
+      <a class="footer-link" href="../../terms/">شروط الاستخدام</a>
+    </span>
+  </div>
+  <div class="wrap footer-legal"><p class="footer-copy">© 2026 برومبتي — جميع الحقوق محفوظة. المحتوى ممنوع نقله أو إعادة نشره بدون إذن.</p></div>
+</footer>
+<script src="../../assets/pages.js" defer></script>
+</body>
+</html>

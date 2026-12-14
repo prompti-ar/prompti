@@ -978,4 +978,23 @@ window.PROMPTS.push(
   "ar": "عايز أطلب من عميل يصوّر محتوى عن [المنتج].\nاكتب بريف قصير يتبعتله في رسالة:\n1. المطلوب بالظبط (عدد المقاطع، المدة).\n2. 3 مشاهد محددة (قبل الاستخدام، أثناء، النتيجة).\n3. إضاءة ومكان بسيط.\n4. 3 أسئلة أطرحها عليه يجاوب عليها بصوته.\n5. إيه اللي يتجنبه (موسيقى محمية، أرقام، وعود).\n6. شكل التسليم (واتساب، عمودي).\n7. شكر وحاجة بسيطة مقابله.\nممنوع: بريف طويل أو مصطلحات تصوير.",
   "en": "I want to ask a customer to film content about [PRODUCT].\nWrite a short brief to send as a message:\n1. Exactly what's needed (how many clips, length).\n2. Three specific moments (before, during, the result).\n3. Simple lighting and location.\n4. Three questions for them to answer on camera.\n5. What to avoid (copyrighted music, numbers, promises).\n6. Delivery format (WhatsApp, vertical).\n7. A thank-you and something small in return.\nForbidden: a long brief or photography jargon."
 }
+,
+{
+  "id": "social-facebook-page-setup",
+  "section": "social",
+  "title_ar": "تجهيز صفحة فيسبوك لبيزنس",
+  "title_en": "Set up a Facebook page for a business",
+  "desc_ar": "كل اللي محتاجه صفحة فيسبوك جديدة: الاسم، النبذة، الأقسام، وأول بوست.",
+  "desc_en": "Everything a new Facebook page needs: name, bio, sections and the first post.",
+  "tags_ar": ["فيسبوك",
+    "صفحة",
+    "بيزنس",
+    "تجهيز"],
+  "tags_en": ["facebook",
+    "page",
+    "business",
+    "setup"],
+  "ar": "عندي [نوع البيزنس] اسمه [الاسم] في [المنطقة]، وبعمل [المنتجات / الخدمات].\nعايز أجهّز صفحة فيسبوك من الأول.\nاكتب لي:\n1. اسم الصفحة (مقترح 3 أسماء) واسم المستخدم (3 مقترحات قصيرة من غير أرقام زيادة).\n2. نبذة قصيرة 100 حرف، ونبذة أطول 250 حرف، الاتنين بيقولوا إيه اللي بتقدمه ولمين.\n3. وصف «حول» كامل: النشاط، المنطقة، مواعيد العمل، طريقة الطلب، وأرقام تواصل.\n4. 5 بوستات أول أسبوع: تعريف بالبيزنس، منتج/خدمة أساسية، سعر وطريقة طلب، رأي عميل أو صورة شغل حقيقي، وسؤال للجمهور.\n5. 3 صور مقترحة للغلاف/البروفايل ومقاساتها، وإيه اللي لازم يبان في الصورة الأولى.\n6. قائمة إعدادات لازم تتظبط: زر الإجراء، الرد التلقائي، والرسائل.\nشكل المخرجات: [الأسماء] + [النبذات] + [حول] + [5 بوستات] + [الصور ومقاساتها] + [الإعدادات].\nممنوع: أسماء فيهم كلمات زيادة للبحث، أو وصف بخدمات مش بتقدمها، أو أسعار مش ثابتة.",
+  "en": "I run [BUSINESS TYPE] called [NAME] in [AREA], offering [PRODUCTS / SERVICES].\nI want to set up a Facebook page from scratch.\nWrite me:\n1. Page names (three options) and usernames (three short options with no filler numbers).\n2. A 100-character short bio and a 250-character longer bio, both stating what I offer and for whom.\n3. A full About section: what the business does, the area, opening hours, how to order, and contact details.\n4. Five posts for the first week: an introduction, the main product or service, price and how to order, a customer quote or real work photo, and a question to the audience.\n5. Three cover and profile photo ideas with sizes, and what must be visible in the first image.\n6. Settings to configure: action button, automatic reply, and messaging.\nOutput shape: [NAMES] + [BIOS] + [ABOUT] + [5 POSTS] + [IMAGES AND SIZES] + [SETTINGS].\nForbidden: names stuffed with search keywords, listing services I do not offer, or prices that are not fixed."
+}
 );

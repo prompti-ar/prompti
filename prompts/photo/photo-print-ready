@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#16130F">
+<title>برومبت تجهيز الصور للطباعة بالعربي — جاهز للنسخ | برومبتي</title>
+<meta name="description" content="برومبت عربي يجهّز ملفك للطباعة: دقة 300 DPI، هامش قص 3 مم، منطقة أمان، وتحويل ألوان CMYK مع تحذير من الألوان اللي هتتغير.">
+<link rel="canonical" href="https://prompti.pages.dev/prompts/photo/photo-print-ready">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="برومبتي">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:url" content="https://prompti.pages.dev/prompts/photo/photo-print-ready">
+<meta property="og:title" content="برومبت تجهيز الصور للطباعة بالعربي — جاهز للنسخ | برومبتي">
+<meta property="og:description" content="برومبت عربي يجهّز ملفك للطباعة: دقة 300 DPI، هامش قص 3 مم، منطقة أمان، وتحويل ألوان CMYK مع تحذير من الألوان اللي هتتغير.">
+<meta property="og:image" content="https://prompti.pages.dev/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="برومبت تجهيز الصور للطباعة بالعربي — جاهز للنسخ | برومبتي">
+<meta name="twitter:description" content="برومبت عربي يجهّز ملفك للطباعة: دقة 300 DPI، هامش قص 3 مم، منطقة أمان، وتحويل ألوان CMYK مع تحذير من الألوان اللي هتتغير.">
+<meta name="twitter:image" content="https://prompti.pages.dev/assets/og-image.png">
+<link rel="stylesheet" href="../../assets/fonts.css">
+<link rel="stylesheet" href="../../assets/styles.css">
+<link rel="stylesheet" href="../../assets/pages.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "برومبت تجهيز الصور للطباعة بالعربي", "description": "برومبت عربي يجهّز ملفك للطباعة: دقة 300 DPI، هامش قص 3 مم، منطقة أمان، وتحويل ألوان CMYK مع تحذير من الألوان اللي هتتغير.", "inLanguage": "ar", "url": "https://prompti.pages.dev/prompts/photo/photo-print-ready", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://prompti.pages.dev/prompts/photo/photo-print-ready"}, "datePublished": "2026-12-10", "dateModified": "2026-12-10", "author": {"@type": "Organization", "name": "برومبتي", "url": "https://prompti.pages.dev/"}, "publisher": {"@type": "Organization", "name": "برومبتي", "url": "https://prompti.pages.dev/"}, "isPartOf": {"@type": "WebSite", "name": "برومبتي", "url": "https://prompti.pages.dev/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://prompti.pages.dev/"}, {"@type": "ListItem", "position": 2, "name": "برومبتات تصوير وصور", "item": "https://prompti.pages.dev/prompts/photo/"}, {"@type": "ListItem", "position": 3, "name": "برومبت تجهيز الصور للطباعة بالعربي", "item": "https://prompti.pages.dev/prompts/photo/photo-print-ready"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "البرومبت بيحول الملف بنفسه؟", "acceptedAnswer": {"@type": "Answer", "text": "لأ، بيطلع لك قائمة الإعدادات والأرقام، والتحويل في برنامج التصميم أو عند المطبعة."}}, {"@type": "Question", "name": "ينفع للطباعة على تيشيرت؟", "acceptedAnswer": {"@type": "Answer", "text": "أيوه، بس بدّل الألوان لطباعة على قماش واسأل عن عدد الألوان المدعوم، لأن القماش مش بياخد تدرجات زي الورق."}}, {"@type": "Question", "name": "ليه 300 DPI بالتحديد؟", "acceptedAnswer": {"@type": "Answer", "text": "دي دقة الطباعة القياسية اللي العين مش بتشوف بكسلاتها من مسافة القراءة. أقل من كده بيبان في الصور والنص الرفيع."}}, {"@type": "Question", "name": "الأسود بتاعي بيطلع رمادي؟", "acceptedAnswer": {"@type": "Answer", "text": "ده أسود RGB مش أسود طباعة. البرومبت بيطلب أسود غني للنص وأسود بسيط للمساحات، وده بيمنع المشكلة دي."}}]}</script>
+</head>
+<body>
+<div class="bg" aria-hidden="true"><span class="bg-glow bg-glow-a"></span><span class="bg-glow bg-glow-b"></span><span class="bg-grid"></span></div>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../../" aria-label="الصفحة الرئيسية">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7.5A2.5 2.5 0 0 1 6.5 5h4.2c.8 0 1.6.3 2.2.9l.6.6c.6.6 1.4.9 2.2.9h2.8A2.5 2.5 0 0 1 21 9.9v7.6A2.5 2.5 0 0 1 18.5 20h-12A2.5 2.5 0 0 1 4 17.5v-10Z"/><path d="M8.5 13.5h7M8.5 16h4"/></svg></span>
+      <span class="brand-name">برومبتي</span>
+    </a>
+    <nav class="top-nav" aria-label="أقسام الموقع">
+      <a href="../../">المكتبة</a>
+      <a href="../../tasks/">مهام جاهزة</a>
+      <a href="../../tools/">أدوات</a>
+      <a href="../../../ai-tools/">أدوات الذكاء الاصطناعي</a>
+      <a href="../../instinct/">برومبتات إنستكت</a>
+      <a href="../../youtube/">قناة يوتيوب</a>
+      <a href="../../courses/">كورسات مجانية</a>
+      <a href="../../content-guide/">دليل المحتوى</a>
+      <a href="../../courses/programming-security/">برمجة وأمن</a>
+      <a href="../../income/">إزاي تزود دخلك</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap page">
+  <nav class="crumbs" aria-label="مسار التنقل"><a href="../../">الرئيسية</a><span>/</span><a href="./">برومبتات تصوير وصور</a><span>/</span><span>تجهيز صورة للطباعة</span></nav>
+  <h1 class="page-title">برومبت تجهيز الصور للطباعة بالعربي</h1>
+  <p class="page-lede">أغلب مشاكل الطباعة مش في المطبعة، في الملف: دقة قليلة، هامش ناقص، أو لون طلع مختلف. البرومبت ده بيراجع الملف قبل ما تبعته.</p>
+  <div class="facts"><div><span>القسم</span><b>تصوير وصور</b></div><div><span>المناسب لـ</span><b>بوسترات، كروت، بروشورات، صور للطباعة المنزلية</b></div><div><span>الناتج</span><b>قائمة فحص للمقاس والدقة والهوامش والألوان، وأقصى مقاس آمن</b></div></div>
+  <section class="step">
+    <div class="step-head"><span class="step-num ok">1</span><h2>البرومبت العربي كامل</h2></div>
+    <p class="step-why">انسخه زي ما هو والصقه في المحادثة. اقرأ اللي بين الأقواس المربعة واستبدله بحالتك.</p>
+    <div class="pblock">
+      <div class="pblock-head"><span>النسخة العربية</span><button class="copy-btn" type="button">نسخ</button></div>
+      <pre class="pblock-text">جهّز [الملف / التصميم] للطباعة عند مطبعة، والمقاس النهائي [العرض × الطول] سم.
+1. الدقة: 300 DPI على المقاس الحقيقي، وقولي لو الصورة الأصلية أقل من كده وإيه أقصى مقاس آمن.
+2. الهامش (bleed): زود 3 مم من كل ناحية بلون الخلفية نفسه، وسيب منطقة أمان 5 مم من الحواف للنص المهم.
+3. الألوان: حوّل لـCMYK وقولي أي لون في التصميم هيتغير شكله في الطباعة (الأخضر الفاتح والأزرق الفاتح والبرتقالي الفسفوري).
+4. الأسود: خلي النص الأسود 100K مش أربعة ألوان، عشان ما يطلعش رمادي أو فيه هالة.
+5. الخطوط: حوّل النصوص لمسارات أو سلّم الملف مع الخطوط، وقولي لو فيه نص أقل من 6 نقط.
+6. الإخراج: PDF للطباعة + نسخة JPG للمعاينة، وقائمة تشيك نهائية قبل التسليم.</pre>
+    </div>
+    <details class="pen"><summary>النسخة الإنجليزية</summary>
+      <div class="pblock">
+        <div class="pblock-head"><span>English</span><button class="copy-btn" type="button">Copy</button></div>
+        <pre class="pblock-text" dir="ltr">Prep [FILE OR DESIGN] for printing at a print shop, final size [WIDTH x HEIGHT] cm.
+1. Resolution: 300 DPI at true size, and tell me if the source is lower and what the largest safe print size is.
+2. Bleed: add 3 mm on every side in the background color, and keep a 5 mm safety margin from the edges for important text.
+3. Color: convert to CMYK and tell me which colors will shift in print (light green, light blue, fluorescent orange).
+4. Black: set body text to 100K rather than four-color black, so it does not print gray or with fringing.
+5. Fonts: convert text to outlines or supply the fonts, and flag any text smaller than 6 pt.
+6. Output: a print PDF plus a JPG proof, and a final pre-press checklist.</pre>
+      </div>
+    </details>
+  </section>
+  <section class="step">
+    <div class="step-head"><span class="step-num">2</span><h2>إزاي تستخدمه</h2></div>
+    <div class="hstep"><div class="step-head"><span class="step-num">1</span><h3>اكتب المقاس النهائي بالسنتيمتر</h3></div><p class="step-why">مش بالبكسل. البرومبت بيحسب الدقة على المقاس الحقيقي، ولو كتبت بكسل بس هيقولك إن المعلومة ناقصة.</p></div><div class="hstep"><div class="step-head"><span class="step-num">2</span><h3>اسأله عن أقصى مقاس آمن</h3></div><p class="step-why">قبل ما تصمم أو تطبع، اعرف أقصى مقاس تتحمله الصورة. ده بيوفر فلوس طبعة كاملة بايظة.</p></div><div class="hstep"><div class="step-head"><span class="step-num">3</span><h3>اطلب تحذير الألوان</h3></div><p class="step-why">الأخضر الفاتح والأزرق الفاتح والبرتقالي الفسفوري بتتغير في CMYK. البرومبت بيسمّي الألوان اللي في تصميمك بالتحديد.</p></div><div class="hstep"><div class="step-head"><span class="step-num">4</span><h3>راجع الهامش والمنطقة الآمنة</h3></div><p class="step-why">3 مم هامش قص و5 مم مسافة أمان للنص. النص القريب من الحافة بيتقطع في القص.</p></div>
+  </section>
+  <section class="step">
+    <div class="step-head"><span class="step-num">3</span><h2>أسئلة شائعة</h2></div>
+    <dl class="faq"><dt>البرومبت بيحول الملف بنفسه؟</dt><dd>لأ، بيطلع لك قائمة الإعدادات والأرقام، والتحويل في برنامج التصميم أو عند المطبعة.</dd><dt>ينفع للطباعة على تيشيرت؟</dt><dd>أيوه، بس بدّل الألوان لطباعة على قماش واسأل عن عدد الألوان المدعوم، لأن القماش مش بياخد تدرجات زي الورق.</dd><dt>ليه 300 DPI بالتحديد؟</dt><dd>دي دقة الطباعة القياسية اللي العين مش بتشوف بكسلاتها من مسافة القراءة. أقل من كده بيبان في الصور والنص الرفيع.</dd><dt>الأسود بتاعي بيطلع رمادي؟</dt><dd>ده أسود RGB مش أسود طباعة. البرومبت بيطلب أسود غني للنص وأسود بسيط للمساحات، وده بيمنع المشكلة دي.</dd></dl>
+  </section>
+  <section class="callout">
+    <h2>برومبتات قريبة</h2>
+    <ul class="related"><li><a href="./">كل برومبتات تصوير وصور</a></li><li><a href="photo-upscale">برومبت تحسين جودة الصور 4K</a></li><li><a href="../design/#design-print-checklist">قائمة تحقق قبل الطباعة</a></li><li><a href="../design/design-poster">تصميم بوست لحدث</a></li></ul>
+  </section>
+  <p class="updated">آخر تحديث للصفحة: 10 ديسمبر 2026</p>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <span class="footer-brand">برومبتي</span>
+    <span class="footer-note">برومبتات عربية مجانية للنسخ</span>
+    <span class="footer-links">
+      <a class="footer-link" href="https://t.me/prompti_ar" target="_blank" rel="noopener">قناة تليجرام</a>
+      <a class="footer-link" href="https://t.me/prompti_ar_bot" target="_blank" rel="noopener">بوت تليجرام</a>
+      <a class="footer-link" href="../../instinct/">برومبتات إنستكت</a>
+      <a class="footer-link" href="../../youtube/">قناة يوتيوب</a>
+      <a class="footer-link" href="../../income/">إزاي تزود دخلك</a>
+      <a class="footer-link" href="../../privacy/">سياسة الخصوصية</a>
+      <a class="footer-link" href="../../terms/">شروط الاستخدام</a>
+    </span>
+  </div>
+  <div class="wrap footer-legal"><p class="footer-copy">© 2026 برومبتي — جميع الحقوق محفوظة. المحتوى ممنوع نقله أو إعادة نشره بدون إذن.</p></div>
+</footer>
+<script src="../../assets/pages.js" defer></script>
+</body>
+</html>

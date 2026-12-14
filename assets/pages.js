@@ -25,3 +25,36 @@
     document.body.removeChild(ta);
   }
 })();
+
+/* خلّي رابط الصفحة الحالية ظاهر في شريط التنقل على الموبايل */
+(function scrollActiveNav() {
+  try {
+    var nav = document.querySelector(".top-nav");
+    var active = nav && nav.querySelector("a.is-active");
+    if (!nav || !active) return;
+    if (nav.scrollWidth <= nav.clientWidth + 4) return;
+    var target = active.offsetLeft - (nav.clientWidth - active.offsetWidth) / 2;
+    nav.scrollLeft = target;
+  } catch (e) {}
+})();
+
+/* ---------- عدّاد الزيارات لكل قسم وكل صفحة ---------- */
+(function pageCounter() {
+  "use strict";
+  try {
+    if (location.search.indexOf("nocount") !== -1) return;
+    var path = location.pathname.replace(/\/+$/, "");
+    var key = "";
+    var m = path.match(/^\/prompts\/([a-z0-9-]+)$/);
+    if (m) {
+      key = "sec-" + m[1];
+    } else {
+      m = path.match(/^\/prompts\/([a-z0-9-]+)\/([a-z0-9-]+)$/);
+      if (m) key = "sec-" + m[1] + "-p";
+    }
+    if (!key && path === "/image-tools") key = "image-tools";
+    if (!key && path === "/ai-tools") key = "ai-tools";
+    if (!key) return;
+    fetch("https://abacus.jasoncameron.dev/hit/prompti-ahmad/" + key, { cache: "no-store" }).catch(function () {});
+  } catch (e) {}
+})();

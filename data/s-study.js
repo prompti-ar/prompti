@@ -952,4 +952,23 @@ window.PROMPTS.push(
   "ar": "امتحاني في [المادة] بكرة ونوعه [اختيار متعدد/مقالي/عملي].\nاعملي خطة آخر 24 ساعة:\n1. جدول بالساعات: مراجعة، راحة، نوم.\n2. إيه اللي يستاهل مراجعة أخيرة (أعلى قيمة بأقل وقت).\n3. إيه اللي أسيبه تمامًا.\n4. استراتيجية الإجابة: ترتيب الأسئلة وإدارة الوقت.\n5. إزاي أتعامل مع سؤال مش فاهمه.\n6. 3 أشياء آخدها معايا.\nممنوع: مراجعة كل حاجة، أو سهر الليل.",
   "en": "My [SUBJECT] exam is tomorrow, type [MULTIPLE CHOICE / ESSAY / PRACTICAL].\nPlan my last 24 hours:\n1. An hour-by-hour schedule: review, breaks, sleep.\n2. What's worth a final review (highest value, least time).\n3. What to drop entirely.\n4. Answering strategy: question order and time management.\n5. What to do with a question I don't understand.\n6. Three things to bring.\nForbidden: reviewing everything, or staying up all night."
 }
+,
+{
+  "id": "study-thanaweya-plan",
+  "section": "study",
+  "title_ar": "خطة مذاكرة ثانوية عامة",
+  "title_en": "Thanaweya Amma study plan",
+  "desc_ar": "جدول مذاكرة واقعي للثانوية العامة بالمواد والامتحانات والدروس.",
+  "desc_en": "A realistic Thanaweya Amma study schedule across subjects, exams and lessons.",
+  "tags_ar": ["ثانوية عامة",
+    "مذاكرة",
+    "جدول",
+    "امتحانات"],
+  "tags_en": ["thanaweya amma",
+    "study",
+    "schedule",
+    "exams"],
+  "ar": "أنا في [الصف / الشعبة: علمي علوم / علمي رياضة / أدبي]، وامتحاناتي تبدأ [التاريخ].\nالمواد: [المواد]، وأضعف مادة عندي [المادة]، وأقوى واحدة [المادة].\nعندي [عدد ساعات] مذاكرة في اليوم، وعندي دروس [الأيام والمواعيد]، والامتحان النهائي في [المادة] يوم [التاريخ].\nاعمل لي خطة:\n1. جدول أسبوعي واقعي: مذاكرة، دروس، مراجعة، وراحة — من غير ساعات وهمية.\n2. توزيع المواد على الأسبوع حسب الوزن والضعف، مش بالتساوي.\n3. لكل مادة: طريقة مذاكرة مناسبة لنوعها (حفظ / مسائل / فهم)، وإيه اللي يتذاكر أول بأول.\n4. خطة مراجعة آخر 4 أسابيع: مراجعة سريعة، حل امتحانات سنين سابقة، والأخطاء المتكررة.\n5. إزاي تعرف إنك فعلاً مذاكرت (اختبار قصير بعد كل باب) وإيه اللي تعمله لو اتأخرت يومين.\n6. نصايح نوم وأكل ومذاكرة في رمضان أو الحر، لو الشهر واقع في الفترة دي.\nشكل المخرجات: [الجدول الأسبوعي] + [توزيع المواد] + [طريقة كل مادة] + [خطة المراجعة] + [قياس التقدم] + [نصايح].\nممنوع: جداول 12 ساعة، أو «ذاكر كل حاجة كل يوم»، أو تعتمد على الحفظ بس في المواد اللي فيها مسائل.",
+  "en": "I am in [GRADE / TRACK: science, maths, arts] and my exams start [DATE].\nSubjects: [SUBJECTS]. My weakest subject is [SUBJECT] and my strongest is [SUBJECT].\nI can study [HOURS] per day, I have lessons on [DAYS AND TIMES], and the final exam for [SUBJECT] is on [DATE].\nBuild me a plan:\n1. A realistic weekly schedule: study, lessons, revision and rest, with no fantasy hours.\n2. Subject allocation across the week by weight and weakness, not equally.\n3. For each subject: a method that fits its type (memorisation, problem solving, understanding) and what to study first.\n4. A revision plan for the last four weeks: quick revision, past exam papers, and recurring mistakes.\n5. How to know I actually studied (a short self-test after each chapter) and what to do if I fall two days behind.\n6. Sleep, food and study advice for Ramadan or hot weather if it falls in this period.\nOutput shape: [WEEKLY SCHEDULE] + [SUBJECT ALLOCATION] + [METHOD PER SUBJECT] + [REVISION PLAN] + [PROGRESS CHECK] + [ADVICE].\nForbidden: 12-hour timetables, study everything every day, or relying on memorisation for problem-based subjects."
+}
 );

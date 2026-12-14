@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تسعير خدمة أو منتج من غير ما تخسر — مهام جاهزة | برومبتي</title>
+<meta name="description" content="سعر أرضية مبني على تكلفتك، و3 باقات مرتبة، ورسالة زيادة سعر للعملاء الحاليين.">
+<link rel="canonical" href="https://prompti.pages.dev/tasks/service-pricing">
+<meta property="og:type" content="article">
+<meta property="og:title" content="تسعير خدمة أو منتج من غير ما تخسر — مهام جاهزة | برومبتي">
+<meta property="og:description" content="سعر أرضية مبني على تكلفتك، و3 باقات مرتبة، ورسالة زيادة سعر للعملاء الحاليين.">
+<meta property="og:url" content="https://prompti.pages.dev/tasks/service-pricing">
+<meta property="og:image" content="https://prompti.pages.dev/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="تسعير خدمة أو منتج من غير ما تخسر — مهام جاهزة | برومبتي">
+<meta name="twitter:description" content="سعر أرضية مبني على تكلفتك، و3 باقات مرتبة، ورسالة زيادة سعر للعملاء الحاليين.">
+<meta name="twitter:image" content="https://prompti.pages.dev/assets/og-image.png">
+<link rel="stylesheet" href="../assets/fonts.css">
+<link rel="stylesheet" href="../assets/styles.css">
+<link rel="stylesheet" href="../assets/pages.css">
+</head>
+<body>
+<div class="bg"><div class="bg-glow bg-glow-a"></div><div class="bg-glow bg-glow-b"></div><div class="bg-grid"></div></div>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../" aria-label="برومبتي — الصفحة الرئيسية">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7.5A2.5 2.5 0 0 1 6.5 5h4.2c.8 0 1.6.3 2.2.9l.6.6c.6.6 1.4.9 2.2.9h2.8A2.5 2.5 0 0 1 21 9.9v7.6A2.5 2.5 0 0 1 18.5 20h-12A2.5 2.5 0 0 1 4 17.5v-10Z"/><path d="M8.5 13.5h7M8.5 16h4"/></svg></span>
+      <span class="brand-name">برومبتي</span>
+    </a>
+    <nav class="top-nav" aria-label="أقسام الموقع">
+      <a href=".././">المكتبة</a>
+      <a href="../tasks/">مهام جاهزة</a>
+      <a href="../tools/">أدوات</a>
+      <a href="../../ai-tools/">أدوات الذكاء الاصطناعي</a>
+      <a href="../instinct/">برومبتات إنستكت</a>
+      <a href="../youtube/">قناة يوتيوب</a>
+      <a href="../courses/">كورسات مجانية</a>
+      <a href="../content-guide/">دليل المحتوى</a>
+      <a href="../courses/programming-security/">برمجة وأمن</a>
+      <a href="../income/">إزاي تزود دخلك</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap page">
+  <nav class="crumbs"><a href="../">الرئيسية</a> <span>/</span> <a href="./">مهام جاهزة</a></nav>
+  <h1 class="page-title">تسعير خدمة أو منتج من غير ما تخسر</h1>
+  <p class="page-lede">سعر مبني على رقم مش على إحساس: تكلفتك الحقيقية، أرضية ما تنزلش تحتها، و3 باقات تبيع.</p>
+  <div class="facts">
+    <div><span>الهدف</span><b>سعر أرضية واضح، 3 باقات مرتبة، ورسالة زيادة سعر للعملاء الحاليين.</b></div>
+    <div><span>الوقت المتوقع</span><b>40–50 دقيقة</b></div>
+    <div><span>اللي محتاجه</span><b><ul class="inline-list"><li>مصاريفك الشهرية الشخصية والشغل</li><li>ساعات شغلك الفعلية</li><li>سعرك الحالي وأسعار 3 منافسين</li></ul></b></div>
+  </div>
+  <section class="step">
+  <div class="step-head"><span class="step-num">1</span><h2>احسب تكلفتك الحقيقية</h2></div>
+  <p class="step-why">أغلب الناس بتحسب ساعات الشغل اللي بتتقاضى عليها بس. الوقت اللي بيروح في الاجتماعات والتعديلات والتسويق هو اللي بياكل الربح.</p>
+  <div class="pblock">
+  <div class="pblock-head"><span>البرومبت</span><button class="copy-btn" type="button">نسخ</button></div>
+  <pre class="pblock-text">ساعدني أحسب تكلفتي الحقيقية. عندي:
+- مصاريف شخصية في الشهر: [رقم]
+- مصاريف شغل في الشهر (أدوات، اشتراكات، إنترنت، مواصلات، ضرائب): [رقم]
+- ساعات بقعدها على الشغل في الأسبوع: [رقم]
+- من الساعات دي: كام ساعة شغل مدفوع، وكام ساعة اجتماعات وإيميلات وتعديلات وتسويق: [أرقام أو تقدير]
+- أيام الأجازة والمرض في السنة: [رقم]
+طلعلي: سعر الساعة الحقيقي، عدد الساعات القابلة للفوترة في الشهر، والفرق بين سعر الساعة اللي بحسبه دلوقتي والسعر اللي المفروض. لو فيه رقم مش منطقي قوللي وإيه اللي أظبطه.</pre>
+</div>
+</section>
+<section class="step">
+  <div class="step-head"><span class="step-num">2</span><h2>حدد أرضية ما تنزلش تحتها</h2></div>
+  <p class="step-why">الأرضية بتحميك من صفقة بتشغلك شهر وتخليك تخسر. لما تعرفها، «لأ» بتبقى أسهل.</p>
+  <div class="pblock">
+  <div class="pblock-head"><span>البرومبت</span><button class="copy-btn" type="button">نسخ</button></div>
+  <pre class="pblock-text">بناءً على التكلفة اللي حسبناها، حددلي:
+1. سعر الأرضية لساعة الشغل، وسعر الأرضية لمشروع صغير / متوسط / كبير.
+2. هامش الأمان اللي أضيفه: كام % ولية (شهور هادية، تعديلات، عمولة الدفع، التحصيل المتأخر).
+3. لو شغال على منصة بتاخد عمولة [النسبة]، السعر يبقى كام قبل العمولة عشان أوصل لرقمي.
+4. السعر اللي أقل منه المفروض أقول «لأ»، وجملة أقولها بدل ما أنزل في السعر.
+5. إمتى أقبل بسعر أقل: 3 حالات بس، وكل حالة لازم يكون فيها مقابل واضح.</pre>
+</div>
+</section>
+<section class="step">
+  <div class="step-head"><span class="step-num">3</span><h2>قارن بالسوق من غير ما تجري على الأرخص</h2></div>
+  <p class="step-why">المقارنة مش عشان تنزل لسعر المنافس. عشان تعرف إنت فين، وإيه اللي بيبرر فرق السعر.</p>
+  <div class="pblock">
+  <div class="pblock-head"><span>البرومبت</span><button class="copy-btn" type="button">نسخ</button></div>
+  <pre class="pblock-text">خدمتي: [وصف الخدمة]، وسعري الحالي: [رقم]. أسعار 3 منافسين شفتهم: [اكتب الأسعار واللي بيقدموه].
+حلّلي:
+1. إحنا كلنا في نفس الشريحة السعرية ولا لأ؟
+2. إيه الفرق الحقيقي بيني وبين الأرخص (مش كلام تسويقي، حاجات العميل بيحس بيها).
+3. أنهي 3 حاجات أقدر أضيفها تبرر سعر أعلى 20%، وتكلفتها عليّا قليلة.
+4. أنهي حاجات في شغلي ممكن أشيلها عشان السعر يبقى أقل من غير ما الجودة تنزل.
+5. جملة واحدة أشرح بيها سعري لو العميل قال «فيه أرخص».
+ماتقولليش «الأسعار في السوق بتتراوح»: اديني قرار.</pre>
+</div>
+</section>
+<section class="step">
+  <div class="step-head"><span class="step-num">4</span><h2>صمّم 3 باقات</h2></div>
+  <p class="step-why">باقة واحدة بتخلي العميل يقارن سعرك بسعر غيره. 3 باقات بتخلي يقارن بين اختياراتك إنت.</p>
+  <div class="pblock">
+  <div class="pblock-head"><span>البرومبت</span><button class="copy-btn" type="button">نسخ</button></div>
+  <pre class="pblock-text">صمّملي 3 باقات لخدمتي:
+- الأساسية: أقل حاجة مفيدة، بسعر [رقم].
+- الوسطى: اللي عايز أغلب العملاء يختاروها، بسعر [رقم].
+- الكبيرة: للعميل اللي عايز كل حاجة، بسعر [رقم].
+لكل باقة: اللي فيها بالظبط، اللي مش فيها، مدة التسليم، عدد المراجعات.
+القواعد: فرق السعر بين الوسطى والكبيرة يكون أكبر من الفرق بين الأساسية والوسطى، والوسطى تبقى أوضح قيمة من الاتنين. وقوللي إيه اللي يخلي العميل يطلع للكبيرة بدل الوسطى من غير ما يحس إنه اتدفع أكتر.</pre>
+</div>
+</section>
+<section class="step">
+  <div class="step-head"><span class="step-num">5</span><h2>ارفع السعر من غير ما تخسر العميل</h2></div>
+  <p class="step-why">زيادة السعر على العملاء الحاليين أصعب من جلب عميل جديد. ليها صيغة بتقلل الزعل.</p>
+  <div class="pblock">
+  <div class="pblock-head"><span>البرومبت</span><button class="copy-btn" type="button">نسخ</button></div>
+  <pre class="pblock-text">عايز أرفع سعري من [السعر القديم] لـ[السعر الجديد] بداية [الشهر]. اكتبلي:
+1. رسالة للعملاء الحاليين: إشعار قبل [عدد] أيام، بتشرح اللي اتغير من غير اعتذار طويل.
+2. نسخة استثناء للعميل القديم اللي شغال معايا من سنين: إزاي أقدمها من غير ما تبقى سابقة للكل.
+3. رد على «ليه دلوقتي؟» ورد على «هسيب الشغل مع حد تاني».
+4. نص في صفحة الأسعار يوضح السعر الجديد وشروطه.
+5. خطة لو خسرت [نسبة]% من العملاء: إيه اللي معناه إن السعر عالي فعلًا، وإيه اللي معناه إنه كان قرار صح.</pre>
+</div>
+</section>
+
+  <section class="step">
+    <div class="step-head"><span class="step-num ok">✓</span><h2>النتيجة المتوقعة</h2></div>
+    <p class="step-why">سعر أرضية برقم، 3 باقات مرتبة، جملة توضح قيمتك، ورسالة زيادة سعر جاهزة. قرار التسعير بقى بيتبني على حساب، مش على مقارنة بخوف.</p>
+  </section>
+  <section class="callout">
+    <h2>أخطاء تخلي المهمة تفشل</h2>
+    <ul><li>حساب الساعة من الدخل اللي نفسك فيه، مش من مصاريفك الحقيقية.</li><li>تجاهل الساعات اللي مش بتتقاضى عليها.</li><li>باقة واحدة: العميل بيقارنك بغيرك على السعر بس.</li><li>زيادة سعر بلا إشعار مسبق: بتفقد العميل القديم.</li></ul>
+  </section>
+  <section class="callout">
+    <h2>برومبتات من المكتبة تساعدك</h2>
+    <ul class="related"><li><a href="../?q=تسعير بثلاث باقات">تسعير بثلاث باقات</a></li><li><a href="../?q=بناء باقة عرض">بناء باقة عرض</a></li><li><a href="../?q=صفحة أسعار واضحة">صفحة أسعار واضحة</a></li><li><a href="../?q=رفض الطلبات بلطف ووضوح">رفض الطلبات بلطف ووضوح</a></li></ul>
+  </section>
+  <div class="pager"><a class="btn-load" href="./">كل المهام الجاهزة</a></div>
+</main></main><footer class="site-footer">
+  <div class="wrap footer-inner">
+    <span class="footer-brand">برومبتي</span>
+    <span class="footer-note">برومبتات عربية مجانية للنسخ</span>
+    <span class="footer-links">
+      <a class="footer-link" href="https://t.me/prompti_ar" target="_blank" rel="noopener">قناة تليجرام</a>
+      <a class="footer-link" href="https://t.me/prompti_ar_bot" target="_blank" rel="noopener">بوت تليجرام</a>
+      <a class="footer-link" href="../instinct/">برومبتات إنستكت</a>
+      <a class="footer-link" href="../youtube/">قناة يوتيوب</a>
+      <a class="footer-link" href="../income/">إزاي تزود دخلك</a>
+      <a class="footer-link" href="../privacy/">سياسة الخصوصية</a>
+      <a class="footer-link" href="../terms/">شروط الاستخدام</a>
+    </span>
+  </div>
+  <div class="wrap footer-legal"><p class="footer-copy">© 2026 برومبتي — جميع الحقوق محفوظة. المحتوى ممنوع نقله أو إعادة نشره بدون إذن.</p></div>
+</footer>
+<script src="../assets/pages.js" defer></script>
+</body>
+</html>

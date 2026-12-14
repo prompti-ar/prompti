@@ -27,6 +27,7 @@
   <url><loc>https://prompti.pages.dev/tasks/service-pricing</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/tasks/interview-prep</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/tools/</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://prompti.pages.dev/ai-tools/</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://prompti.pages.dev/courses/</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://prompti.pages.dev/content-guide/</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://prompti.pages.dev/courses/programming-security/</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -69,4 +70,8 @@
   <url><loc>https://prompti.pages.dev/income/data-entry</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/income/khamsat-first-service</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/income/pricing-mistakes</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://prompti.pages.dev/instinct/</loc><priority>0.8</priority></url>
+  <url><loc>https://prompti.pages.dev/youtube/</loc><priority>0.8</priority></url>
+  <url><loc>https://prompti.pages.dev/image-tools/</loc><priority>0.8</priority></url>
+  <url><loc>https://prompti.pages.dev/packs/job/</loc></url>
 </urlset>

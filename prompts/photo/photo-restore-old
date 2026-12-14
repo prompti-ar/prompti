@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#16130F">
+<title>برومبت ترميم الصور القديمة بالعربي — جاهز للنسخ | برومبتي</title>
+<meta name="description" content="برومبت عربي يرمّم الصورة القديمة اللي فيها خدوش وبقع وبهتان، بخطوات مرتبة وبحدود واضحة: إيه اللي يترمّم وإيه اللي لازم يفضل زي ما هو.">
+<link rel="canonical" href="https://prompti.pages.dev/prompts/photo/photo-restore-old">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="برومبتي">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:url" content="https://prompti.pages.dev/prompts/photo/photo-restore-old">
+<meta property="og:title" content="برومبت ترميم الصور القديمة بالعربي — جاهز للنسخ | برومبتي">
+<meta property="og:description" content="برومبت عربي يرمّم الصورة القديمة اللي فيها خدوش وبقع وبهتان، بخطوات مرتبة وبحدود واضحة: إيه اللي يترمّم وإيه اللي لازم يفضل زي ما هو.">
+<meta property="og:image" content="https://prompti.pages.dev/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="برومبت ترميم الصور القديمة بالعربي — جاهز للنسخ | برومبتي">
+<meta name="twitter:description" content="برومبت عربي يرمّم الصورة القديمة اللي فيها خدوش وبقع وبهتان، بخطوات مرتبة وبحدود واضحة: إيه اللي يترمّم وإيه اللي لازم يفضل زي ما هو.">
+<meta name="twitter:image" content="https://prompti.pages.dev/assets/og-image.png">
+<link rel="stylesheet" href="../../assets/fonts.css">
+<link rel="stylesheet" href="../../assets/styles.css">
+<link rel="stylesheet" href="../../assets/pages.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "برومبت ترميم الصور القديمة بالعربي", "description": "برومبت عربي يرمّم الصورة القديمة اللي فيها خدوش وبقع وبهتان، بخطوات مرتبة وبحدود واضحة: إيه اللي يترمّم وإيه اللي لازم يفضل زي ما هو.", "inLanguage": "ar", "url": "https://prompti.pages.dev/prompts/photo/photo-restore-old", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://prompti.pages.dev/prompts/photo/photo-restore-old"}, "datePublished": "2026-12-10", "dateModified": "2026-12-10", "author": {"@type": "Organization", "name": "برومبتي", "url": "https://prompti.pages.dev/"}, "publisher": {"@type": "Organization", "name": "برومبتي", "url": "https://prompti.pages.dev/"}, "isPartOf": {"@type": "WebSite", "name": "برومبتي", "url": "https://prompti.pages.dev/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://prompti.pages.dev/"}, {"@type": "ListItem", "position": 2, "name": "برومبتات تصوير وصور", "item": "https://prompti.pages.dev/prompts/photo/"}, {"@type": "ListItem", "position": 3, "name": "برومبت ترميم الصور القديمة بالعربي", "item": "https://prompti.pages.dev/prompts/photo/photo-restore-old"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "البرومبت بيرجّع الأجزاء المقطوعة من الصورة؟", "acceptedAnswer": {"@type": "Answer", "text": "لأ، ومفيش أداة تقدر تعمل ده بأمان. البرومبت بيمنع اختراع أجزاء مش موجودة، وبينضّف اللي موجود بس."}}, {"@type": "Question", "name": "ينفع لصورة أبيض وأسود قديمة؟", "acceptedAnswer": {"@type": "Answer", "text": "أيوه. اطلب الترميم من غير تلوين الأول، وبعد ما تقتنع بالنتيجة اعمل التلوين في خطوة منفصلة."}}, {"@type": "Question", "name": "الصورة فيها انعكاس من الكاميرا؟", "acceptedAnswer": {"@type": "Answer", "text": "ده مش ترميم، ده تصوير. أعِد تصوير الأصل من زاوية تانية، لأن إزالة انعكاس من صورة مصوّرة بتشوّه المنطقة اللي تحته."}}, {"@type": "Question", "name": "أكبر مقاس أطبعه بعد الترميم؟", "acceptedAnswer": {"@type": "Answer", "text": "الترميم مش بيرفع الدقة. اسأل البرومبت عن أقصى مقاس آمن للطباعة، ولو أكبر من كده استخدم برومبت التكبير بعد الترميم."}}]}</script>
+</head>
+<body>
+<div class="bg" aria-hidden="true"><span class="bg-glow bg-glow-a"></span><span class="bg-glow bg-glow-b"></span><span class="bg-grid"></span></div>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../../" aria-label="الصفحة الرئيسية">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7.5A2.5 2.5 0 0 1 6.5 5h4.2c.8 0 1.6.3 2.2.9l.6.6c.6.6 1.4.9 2.2.9h2.8A2.5 2.5 0 0 1 21 9.9v7.6A2.5 2.5 0 0 1 18.5 20h-12A2.5 2.5 0 0 1 4 17.5v-10Z"/><path d="M8.5 13.5h7M8.5 16h4"/></svg></span>
+      <span class="brand-name">برومبتي</span>
+    </a>
+    <nav class="top-nav" aria-label="أقسام الموقع">
+      <a href="../../">المكتبة</a>
+      <a href="../../tasks/">مهام جاهزة</a>
+      <a href="../../tools/">أدوات</a>
+      <a href="../../../ai-tools/">أدوات الذكاء الاصطناعي</a>
+      <a href="../../instinct/">برومبتات إنستكت</a>
+      <a href="../../youtube/">قناة يوتيوب</a>
+      <a href="../../courses/">كورسات مجانية</a>
+      <a href="../../content-guide/">دليل المحتوى</a>
+      <a href="../../courses/programming-security/">برمجة وأمن</a>
+      <a href="../../income/">إزاي تزود دخلك</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap page">
+  <nav class="crumbs" aria-label="مسار التنقل"><a href="../../">الرئيسية</a><span>/</span><a href="./">برومبتات تصوير وصور</a><span>/</span><span>ترميم صورة قديمة</span></nav>
+  <h1 class="page-title">برومبت ترميم الصور القديمة بالعربي</h1>
+  <p class="page-lede">الصورة القديمة اللي فيها خدش أو بقعة بتبان تالفة، لكن أغلبها بيتصلح. البرومبت ده بيرتّب شغل الترميم: خدوش الأول، وبعدها ألوان، وبعدها تفاصيل، مع سطر واضح بيقول إيه اللي ممنوع يتلمس.</p>
+  <div class="facts"><div><span>القسم</span><b>تصوير وصور</b></div><div><span>بيشتغل على</span><b>صور ورقية مصوّرة بالموبايل، صور سكانر، صور من ألبومات قديمة</b></div><div><span>الناتج</span><b>خطة ترميم مرتّبة بحدود واضحة، وقائمة اللي يفضل زي ما هو</b></div></div>
+  <section class="step">
+    <div class="step-head"><span class="step-num ok">1</span><h2>البرومبت العربي كامل</h2></div>
+    <p class="step-why">انسخه زي ما هو والصقه في المحادثة. اقرأ اللي بين الأقواس المربعة واستبدله بحالتك.</p>
+    <div class="pblock">
+      <div class="pblock-head"><span>النسخة العربية</span><button class="copy-btn" type="button">نسخ</button></div>
+      <pre class="pblock-text">رمّم الصورة القديمة المرفقة، والقاعدة الأساسية: متغيّرش هوية أي شخص فيها.
+1. الخدوش والبقع: شيلها واحدة واحدة، واملأ الفراغات من المناطق المجاورة بنفس الملمس، من غير تنعيم صناعي.
+2. التمزقات والقطع الناقص: لو فيه جزء ضايع من الوش أو الإيد، متخمّنش؛ علّمه وقولي إيه الناقص بالظبط.
+3. التلاشي والاصفرار: رجّع التباين والألوان بشكل معقول، ومتخليش الصورة تبان حديثة جداً.
+4. الحبيبات: حافظ على حبيبات الفيلم الأصلية، ومتمسحهاش بالكامل.
+5. الألوان: لو الصورة أبيض وأسود، سيبها أبيض وأسود؛ ولو عايز نسخة ملونة، اعملها كنسخة تانية منفصلة ووضّح إنها تخمين.
+الإخراج: نسخة مرمّمة بنفس المقاس، وقائمة بأهم 5 حاجات صلّحتها، وأي حاجة محتاجة قرار مني.</pre>
+    </div>
+    <details class="pen"><summary>النسخة الإنجليزية</summary>
+      <div class="pblock">
+        <div class="pblock-head"><span>English</span><button class="copy-btn" type="button">Copy</button></div>
+        <pre class="pblock-text" dir="ltr">Restore the attached old photo. The main rule: do not change anyone&#x27;s identity.
+1. Scratches and stains: remove them one by one and fill from the surrounding area with matching texture, without plastic smoothing.
+2. Tears and missing pieces: if part of a face or hand is gone, do not guess; mark it and tell me exactly what is missing.
+3. Fading and yellowing: bring back contrast and color sensibly, without making the photo look brand new.
+4. Grain: keep the original film grain, do not wipe it out entirely.
+5. Color: if the photo is black and white, leave it that way; if I want a color version, make it a separate copy and label it as a guess.
+Output: a restored copy at the original size, the five most important repairs, and anything that needs my decision.</pre>
+      </div>
+    </details>
+  </section>
+  <section class="step">
+    <div class="step-head"><span class="step-num">2</span><h2>إزاي تستخدمه</h2></div>
+    <div class="hstep"><div class="step-head"><span class="step-num">1</span><h3>صوّر الأصل بإضاءة مستوية</h3></div><p class="step-why">حط الصورة على سطح مستوي وصوّرها من فوق مباشرة، بدون فلاش وبدون ظل إيدك. الصورة المايلة بتصعّب الترميم أكتر من الخدش نفسه.</p></div><div class="hstep"><div class="step-head"><span class="step-num">2</span><h3>ابدأ بالخدوش والبقع بس</h3></div><p class="step-why">اطلب من البرومبت خطوة تنضيف لوحدها الأول، وشوف النتيجة قبل أي حاجة تانية. التنضيف مع التلوين في نفس الخطوة بيخليك مش عارف إيه اللي بوّظ الصورة.</p></div><div class="hstep"><div class="step-head"><span class="step-num">3</span><h3>سيب الوش لآخر خطوة</h3></div><p class="step-why">أي تعديل على الملامح بيتعمل في الآخر وبأقل قدر. لو الوش اتغيّر، ابدأ من نسخة التنضيف تاني.</p></div><div class="hstep"><div class="step-head"><span class="step-num">4</span><h3>احفظ نسختين</h3></div><p class="step-why">نسخة محسّنة ونسخة محافظة على الحبيبات. الأولى للعرض والتكبير، والتانية للأرشيف لأنها أقرب للأصل.</p></div>
+  </section>
+  <section class="step">
+    <div class="step-head"><span class="step-num">3</span><h2>أسئلة شائعة</h2></div>
+    <dl class="faq"><dt>البرومبت بيرجّع الأجزاء المقطوعة من الصورة؟</dt><dd>لأ، ومفيش أداة تقدر تعمل ده بأمان. البرومبت بيمنع اختراع أجزاء مش موجودة، وبينضّف اللي موجود بس.</dd><dt>ينفع لصورة أبيض وأسود قديمة؟</dt><dd>أيوه. اطلب الترميم من غير تلوين الأول، وبعد ما تقتنع بالنتيجة اعمل التلوين في خطوة منفصلة.</dd><dt>الصورة فيها انعكاس من الكاميرا؟</dt><dd>ده مش ترميم، ده تصوير. أعِد تصوير الأصل من زاوية تانية، لأن إزالة انعكاس من صورة مصوّرة بتشوّه المنطقة اللي تحته.</dd><dt>أكبر مقاس أطبعه بعد الترميم؟</dt><dd>الترميم مش بيرفع الدقة. اسأل البرومبت عن أقصى مقاس آمن للطباعة، ولو أكبر من كده استخدم برومبت التكبير بعد الترميم.</dd></dl>
+  </section>
+  <section class="callout">
+    <h2>برومبتات قريبة</h2>
+    <ul class="related"><li><a href="./">كل برومبتات تصوير وصور</a></li><li><a href="photo-upscale">برومبت تحسين جودة الصور 4K</a></li><li><a href="photo-id-photo">صورة هوية مطابقة للمواصفات</a></li><li><a href="photo-print-ready">تجهيز صورة للطباعة</a></li></ul>
+  </section>
+  <p class="updated">آخر تحديث للصفحة: 10 ديسمبر 2026</p>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <span class="footer-brand">برومبتي</span>
+    <span class="footer-note">برومبتات عربية مجانية للنسخ</span>
+    <span class="footer-links">
+      <a class="footer-link" href="https://t.me/prompti_ar" target="_blank" rel="noopener">قناة تليجرام</a>
+      <a class="footer-link" href="https://t.me/prompti_ar_bot" target="_blank" rel="noopener">بوت تليجرام</a>
+      <a class="footer-link" href="../../instinct/">برومبتات إنستكت</a>
+      <a class="footer-link" href="../../youtube/">قناة يوتيوب</a>
+      <a class="footer-link" href="../../income/">إزاي تزود دخلك</a>
+      <a class="footer-link" href="../../privacy/">سياسة الخصوصية</a>
+      <a class="footer-link" href="../../terms/">شروط الاستخدام</a>
+    </span>
+  </div>
+  <div class="wrap footer-legal"><p class="footer-copy">© 2026 برومبتي — جميع الحقوق محفوظة. المحتوى ممنوع نقله أو إعادة نشره بدون إذن.</p></div>
+</footer>
+<script src="../../assets/pages.js" defer></script>
+</body>
+</html>
