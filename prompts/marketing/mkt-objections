@@ -7,7 +7,7 @@
 <title>برومبت الرد على اعتراضات العملاء بالعربي | برومبتي</title>
 <meta name="description" content="برومبت عربي يبني جدول اعتراضات: اللي العميل بيقوله، اللي تحته فعلًا، إجابة بتبدأ باعتراف وتنتهي بسؤال، والدليل اللي يثبت كلامك.">
 <link rel="canonical" href="https://prompti.pages.dev/prompts/marketing/mkt-objections">
-<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="برومبتي">
 <meta property="og:locale" content="ar_EG">
@@ -19,9 +19,9 @@
 <meta name="twitter:title" content="برومبت الرد على اعتراضات العملاء بالعربي | برومبتي">
 <meta name="twitter:description" content="برومبت عربي يبني جدول اعتراضات: اللي العميل بيقوله، اللي تحته فعلًا، إجابة بتبدأ باعتراف وتنتهي بسؤال، والدليل اللي يثبت كلامك.">
 <meta name="twitter:image" content="https://prompti.pages.dev/assets/og-image.png">
-<link rel="stylesheet" href="../../assets/fonts.css">
-<link rel="stylesheet" href="../../assets/styles.css">
-<link rel="stylesheet" href="../../assets/pages.css">
+<link rel="stylesheet" href="/assets/fonts.css">
+<link rel="stylesheet" href="/assets/styles.css">
+<link rel="stylesheet" href="/assets/pages.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "برومبت الرد على اعتراضات العملاء", "description": "برومبت عربي يبني جدول اعتراضات: اللي العميل بيقوله، اللي تحته فعلًا، إجابة بتبدأ باعتراف وتنتهي بسؤال، والدليل اللي يثبت كلامك.", "inLanguage": "ar", "url": "https://prompti.pages.dev/prompts/marketing/mkt-objections", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://prompti.pages.dev/prompts/marketing/mkt-objections"}, "datePublished": "2026-12-10", "dateModified": "2026-12-10", "author": {"@type": "Organization", "name": "برومبتي", "url": "https://prompti.pages.dev/"}, "publisher": {"@type": "Organization", "name": "برومبتي", "url": "https://prompti.pages.dev/"}, "isPartOf": {"@type": "WebSite", "name": "برومبتي", "url": "https://prompti.pages.dev/"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://prompti.pages.dev/"}, {"@type": "ListItem", "position": 2, "name": "برومبتات تسويق وإعلانات", "item": "https://prompti.pages.dev/prompts/marketing/"}, {"@type": "ListItem", "position": 3, "name": "برومبت الرد على اعتراضات العملاء", "item": "https://prompti.pages.dev/prompts/marketing/mkt-objections"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "ينفع أستخدمه في الشات؟", "acceptedAnswer": {"@type": "Answer", "text": "أيوه. الرد اللي بيبدأ باعتراف وينتهي بسؤال بيشتغل في المكالمة وفي الرسائل، بس قصّره في الشات."}}, {"@type": "Question", "name": "الاعتراض على السعر أرد عليه إزاي؟", "acceptedAnswer": {"@type": "Answer", "text": "بالقيمة مش بالخصم. البرومبت بيطلب دليل على النتيجة، ولو القيمة مش واضحة المشكلة في العرض مش في السعر."}}, {"@type": "Question", "name": "لازم ألزم البرومبت بالردود؟", "acceptedAnswer": {"@type": "Answer", "text": "لأ، دي مسودة. عدّل الصياغة بلغتك عشان تطلع طبيعية، خصوصًا لو الفريق هو اللي هيتكلم."}}, {"@type": "Question", "name": "ينفع لخدمة مش منتج؟", "acceptedAnswer": {"@type": "Answer", "text": "أيوه، والاعتراضات بتختلف: الثقة والوقت بيبقوا أهم من السعر في الخدمات."}}]}</script>
@@ -30,26 +30,26 @@
 <div class="bg" aria-hidden="true"><span class="bg-glow bg-glow-a"></span><span class="bg-glow bg-glow-b"></span><span class="bg-grid"></span></div>
 <header class="site-header">
   <div class="wrap header-inner">
-    <a class="brand" href="../../" aria-label="الصفحة الرئيسية">
+    <a class="brand" href="/" aria-label="الصفحة الرئيسية">
       <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7.5A2.5 2.5 0 0 1 6.5 5h4.2c.8 0 1.6.3 2.2.9l.6.6c.6.6 1.4.9 2.2.9h2.8A2.5 2.5 0 0 1 21 9.9v7.6A2.5 2.5 0 0 1 18.5 20h-12A2.5 2.5 0 0 1 4 17.5v-10Z"/><path d="M8.5 13.5h7M8.5 16h4"/></svg></span>
       <span class="brand-name">برومبتي</span>
     </a>
     <nav class="top-nav" aria-label="أقسام الموقع">
-      <a href="../../">المكتبة</a>
-      <a href="../../tasks/">مهام جاهزة</a>
-      <a href="../../tools/">أدوات</a>
-      <a href="../../../ai-tools/">أدوات الذكاء الاصطناعي</a>
-      <a href="../../instinct/">برومبتات إنستكت</a>
-      <a href="../../youtube/">قناة يوتيوب</a>
-      <a href="../../courses/">كورسات مجانية</a>
-      <a href="../../content-guide/">دليل المحتوى</a>
-      <a href="../../courses/programming-security/">برمجة وأمن</a>
-      <a href="../../income/">إزاي تزود دخلك</a>
+      <a href="/">المكتبة</a>
+      <a href="/tasks/">مهام جاهزة</a>
+      <a href="/tools/">أدوات</a>
+      <a href="/ai-tools/">أدوات الذكاء الاصطناعي</a>
+      <a href="/instinct/">برومبتات إنستكت</a>
+      <a href="/youtube/">قناة يوتيوب</a>
+      <a href="/courses/">كورسات مجانية</a>
+      <a href="/content-guide/">دليل المحتوى</a>
+      <a href="/courses/programming-security/">برمجة وأمن</a>
+      <a href="/income/">إزاي تزود دخلك</a>
     </nav>
   </div>
 </header>
 <main class="wrap page">
-  <nav class="crumbs" aria-label="مسار التنقل"><a href="../../">الرئيسية</a><span>/</span><a href="./">برومبتات تسويق وإعلانات</a><span>/</span><span>الرد على الاعتراضات</span></nav>
+  <nav class="crumbs" aria-label="مسار التنقل"><a href="/">الرئيسية</a><span>/</span><a href="/prompts/marketing/">برومبتات تسويق وإعلانات</a><span>/</span><span>الرد على الاعتراضات</span></nav>
   <h1 class="page-title">برومبت الرد على اعتراضات العملاء</h1>
   <p class="page-lede">الاعتراض مش رفض، ده سؤال متأخر. البرومبت ده بيفكّ الاعتراض لسببه الحقيقي وبيجهّز رد بيبدأ باعتراف وينتهي بسؤال يفتح الحوار.</p>
   <div class="facts"><div><span>القسم</span><b>تسويق وإعلانات</b></div><div><span>المناسب لـ</span><b>مكالمات بيع، رسائل واتساب، صفحة أسعار، تدريب فريق</b></div><div><span>الناتج</span><b>جدول اعتراضات بسببها الحقيقي وردّها ودليلها</b></div></div>
@@ -93,7 +93,7 @@ Output: the table, three likely objections missing from the list, and a short ve
   </section>
   <section class="callout">
     <h2>برومبتات قريبة</h2>
-    <ul class="related"><li><a href="./">كل برومبتات التسويق والإعلانات</a></li><li><a href="mkt-landing-page">برومبت صفحة هبوط تبيع</a></li><li><a href="mkt-objections">الرد على الاعتراضات (المكتبة)</a></li><li><a href="./#mkt-cold-call-script">سكربت مكالمة أولى</a></li></ul>
+    <ul class="related"><li><a href="/prompts/marketing/">كل برومبتات التسويق والإعلانات</a></li><li><a href="/prompts/marketing/mkt-landing-page">برومبت صفحة هبوط تبيع</a></li><li><a href="/prompts/marketing/mkt-objections">الرد على الاعتراضات (المكتبة)</a></li><li><a href="/prompts/marketing/#mkt-cold-call-script">سكربت مكالمة أولى</a></li></ul>
   </section>
   <p class="updated">آخر تحديث للصفحة: 10 ديسمبر 2026</p>
 </main>
@@ -104,15 +104,15 @@ Output: the table, three likely objections missing from the list, and a short ve
     <span class="footer-links">
       <a class="footer-link" href="https://t.me/prompti_ar" target="_blank" rel="noopener">قناة تليجرام</a>
       <a class="footer-link" href="https://t.me/prompti_ar_bot" target="_blank" rel="noopener">بوت تليجرام</a>
-      <a class="footer-link" href="../../instinct/">برومبتات إنستكت</a>
-      <a class="footer-link" href="../../youtube/">قناة يوتيوب</a>
-      <a class="footer-link" href="../../income/">إزاي تزود دخلك</a>
-      <a class="footer-link" href="../../privacy/">سياسة الخصوصية</a>
-      <a class="footer-link" href="../../terms/">شروط الاستخدام</a>
+      <a class="footer-link" href="/instinct/">برومبتات إنستكت</a>
+      <a class="footer-link" href="/youtube/">قناة يوتيوب</a>
+      <a class="footer-link" href="/income/">إزاي تزود دخلك</a>
+      <a class="footer-link" href="/privacy/">سياسة الخصوصية</a>
+      <a class="footer-link" href="/terms/">شروط الاستخدام</a>
     </span>
   </div>
   <div class="wrap footer-legal"><p class="footer-copy">© 2026 برومبتي — جميع الحقوق محفوظة. المحتوى ممنوع نقله أو إعادة نشره بدون إذن.</p></div>
 </footer>
-<script src="../../assets/pages.js" defer></script>
+<script src="/assets/pages.js" defer></script>
 </body>
 </html>

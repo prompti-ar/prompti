@@ -7,7 +7,7 @@
 <title>برومبت تصوير المنتجات بجودة استوديو بالعربي | برومبتي</title>
 <meta name="description" content="برومبت عربي لتصوير المنتجات بإضاءة تجارية وخلفية نظيفة، بزوايا وإعدادات مكتوبة، من غير استوديو ولا معدات.">
 <link rel="canonical" href="https://prompti.pages.dev/prompts/photo/photo-product-studio">
-<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="برومبتي">
 <meta property="og:locale" content="ar_EG">
@@ -19,9 +19,9 @@
 <meta name="twitter:title" content="برومبت تصوير المنتجات بجودة استوديو بالعربي | برومبتي">
 <meta name="twitter:description" content="برومبت عربي لتصوير المنتجات بإضاءة تجارية وخلفية نظيفة، بزوايا وإعدادات مكتوبة، من غير استوديو ولا معدات.">
 <meta name="twitter:image" content="https://prompti.pages.dev/assets/og-image.png">
-<link rel="stylesheet" href="../../assets/fonts.css">
-<link rel="stylesheet" href="../../assets/styles.css">
-<link rel="stylesheet" href="../../assets/pages.css">
+<link rel="stylesheet" href="/assets/fonts.css">
+<link rel="stylesheet" href="/assets/styles.css">
+<link rel="stylesheet" href="/assets/pages.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "برومبت تصوير المنتجات بجودة استوديو", "description": "برومبت عربي لتصوير المنتجات بإضاءة تجارية وخلفية نظيفة، بزوايا وإعدادات مكتوبة، من غير استوديو ولا معدات.", "inLanguage": "ar", "url": "https://prompti.pages.dev/prompts/photo/photo-product-studio", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://prompti.pages.dev/prompts/photo/photo-product-studio"}, "datePublished": "2026-12-10", "dateModified": "2026-12-10", "author": {"@type": "Organization", "name": "برومبتي", "url": "https://prompti.pages.dev/"}, "publisher": {"@type": "Organization", "name": "برومبتي", "url": "https://prompti.pages.dev/"}, "isPartOf": {"@type": "WebSite", "name": "برومبتي", "url": "https://prompti.pages.dev/"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://prompti.pages.dev/"}, {"@type": "ListItem", "position": 2, "name": "برومبتات تصوير وصور", "item": "https://prompti.pages.dev/prompts/photo/"}, {"@type": "ListItem", "position": 3, "name": "برومبت تصوير المنتجات بجودة استوديو", "item": "https://prompti.pages.dev/prompts/photo/photo-product-studio"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "المنتج لازم يكون مصوّر قبل كده؟", "acceptedAnswer": {"@type": "Answer", "text": "أيوه، صورة مرجعية واضحة. البرومبت بيعيد تصوير المنتج مش بيخترعه من الصفر."}}, {"@type": "Question", "name": "ينفع لمنتج شفاف أو لامع؟", "acceptedAnswer": {"@type": "Answer", "text": "ينفع، بس اطلب خلفية غامقة وحدد نوع الانعكاس اللي عايزه، وإلا الأداة بتعمل انعكاس عشوائي بيشوّه الشكل."}}, {"@type": "Question", "name": "الصورة تصلح للطباعة في كتالوج؟", "acceptedAnswer": {"@type": "Answer", "text": "لو هتطبع، اطلب دقة 300 DPI ومقاس الطباعة. للعرض على المتجر 2000 بكسل على الضلع الأكبر كفاية."}}, {"@type": "Question", "name": "ليه ممنوع ظلّين في الصورة؟", "acceptedAnswer": {"@type": "Answer", "text": "ظلّين بيدّي إحساس إن فيه مصدرين إضاءة، وده بيكسر إحساس الاستوديو. البرومبت بيمنع ده صريح."}}]}</script>
@@ -30,26 +30,26 @@
 <div class="bg" aria-hidden="true"><span class="bg-glow bg-glow-a"></span><span class="bg-glow bg-glow-b"></span><span class="bg-grid"></span></div>
 <header class="site-header">
   <div class="wrap header-inner">
-    <a class="brand" href="../../" aria-label="الصفحة الرئيسية">
+    <a class="brand" href="/" aria-label="الصفحة الرئيسية">
       <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7.5A2.5 2.5 0 0 1 6.5 5h4.2c.8 0 1.6.3 2.2.9l.6.6c.6.6 1.4.9 2.2.9h2.8A2.5 2.5 0 0 1 21 9.9v7.6A2.5 2.5 0 0 1 18.5 20h-12A2.5 2.5 0 0 1 4 17.5v-10Z"/><path d="M8.5 13.5h7M8.5 16h4"/></svg></span>
       <span class="brand-name">برومبتي</span>
     </a>
     <nav class="top-nav" aria-label="أقسام الموقع">
-      <a href="../../">المكتبة</a>
-      <a href="../../tasks/">مهام جاهزة</a>
-      <a href="../../tools/">أدوات</a>
-      <a href="../../../ai-tools/">أدوات الذكاء الاصطناعي</a>
-      <a href="../../instinct/">برومبتات إنستكت</a>
-      <a href="../../youtube/">قناة يوتيوب</a>
-      <a href="../../courses/">كورسات مجانية</a>
-      <a href="../../content-guide/">دليل المحتوى</a>
-      <a href="../../courses/programming-security/">برمجة وأمن</a>
-      <a href="../../income/">إزاي تزود دخلك</a>
+      <a href="/">المكتبة</a>
+      <a href="/tasks/">مهام جاهزة</a>
+      <a href="/tools/">أدوات</a>
+      <a href="/ai-tools/">أدوات الذكاء الاصطناعي</a>
+      <a href="/instinct/">برومبتات إنستكت</a>
+      <a href="/youtube/">قناة يوتيوب</a>
+      <a href="/courses/">كورسات مجانية</a>
+      <a href="/content-guide/">دليل المحتوى</a>
+      <a href="/courses/programming-security/">برمجة وأمن</a>
+      <a href="/income/">إزاي تزود دخلك</a>
     </nav>
   </div>
 </header>
 <main class="wrap page">
-  <nav class="crumbs" aria-label="مسار التنقل"><a href="../../">الرئيسية</a><span>/</span><a href="./">برومبتات تصوير وصور</a><span>/</span><span>صورة منتج بجودة استوديو</span></nav>
+  <nav class="crumbs" aria-label="مسار التنقل"><a href="/">الرئيسية</a><span>/</span><a href="/prompts/photo/">برومبتات تصوير وصور</a><span>/</span><span>صورة منتج بجودة استوديو</span></nav>
   <h1 class="page-title">برومبت تصوير المنتجات بجودة استوديو</h1>
   <p class="page-lede">صورة المنتج هي البائع الأول في أي متجر. البرومبت ده بيوصف الإضاءة والعدسة والزاوية والخلفية بالتفصيل، عشان تطلع صورة تصلح لصفحة منتج مش لمجرد بوست.</p>
   <div class="facts"><div><span>القسم</span><b>تصوير وصور</b></div><div><span>المناسب لـ</span><b>متاجر إلكترونية، صفحات منتجات، كتالوجات، إعلانات</b></div><div><span>الناتج</span><b>صورة منتج مربعة بخلفية محايدة وظل طبيعي وإضاءة تجارية</b></div></div>
@@ -87,7 +87,7 @@ Avoid: harsh reflections, multiple shadows, oversaturated color, patterned backd
   </section>
   <section class="callout">
     <h2>برومبتات قريبة</h2>
-    <ul class="related"><li><a href="./">كل برومبتات تصوير وصور</a></li><li><a href="./#photo-clothing-flatlay">صور ملابس من غير موديل</a></li><li><a href="./#photo-mockup">موك أب المنتج في اليد</a></li><li><a href="../marketing/mkt-ad-copy">برومبت إعلان منتج احترافي</a></li></ul>
+    <ul class="related"><li><a href="/prompts/photo/">كل برومبتات تصوير وصور</a></li><li><a href="/prompts/photo/#photo-clothing-flatlay">صور ملابس من غير موديل</a></li><li><a href="/prompts/photo/#photo-mockup">موك أب المنتج في اليد</a></li><li><a href="/prompts/marketing/mkt-ad-copy">برومبت إعلان منتج احترافي</a></li></ul>
   </section>
   <p class="updated">آخر تحديث للصفحة: 10 ديسمبر 2026</p>
 </main>
@@ -98,15 +98,15 @@ Avoid: harsh reflections, multiple shadows, oversaturated color, patterned backd
     <span class="footer-links">
       <a class="footer-link" href="https://t.me/prompti_ar" target="_blank" rel="noopener">قناة تليجرام</a>
       <a class="footer-link" href="https://t.me/prompti_ar_bot" target="_blank" rel="noopener">بوت تليجرام</a>
-      <a class="footer-link" href="../../instinct/">برومبتات إنستكت</a>
-      <a class="footer-link" href="../../youtube/">قناة يوتيوب</a>
-      <a class="footer-link" href="../../income/">إزاي تزود دخلك</a>
-      <a class="footer-link" href="../../privacy/">سياسة الخصوصية</a>
-      <a class="footer-link" href="../../terms/">شروط الاستخدام</a>
+      <a class="footer-link" href="/instinct/">برومبتات إنستكت</a>
+      <a class="footer-link" href="/youtube/">قناة يوتيوب</a>
+      <a class="footer-link" href="/income/">إزاي تزود دخلك</a>
+      <a class="footer-link" href="/privacy/">سياسة الخصوصية</a>
+      <a class="footer-link" href="/terms/">شروط الاستخدام</a>
     </span>
   </div>
   <div class="wrap footer-legal"><p class="footer-copy">© 2026 برومبتي — جميع الحقوق محفوظة. المحتوى ممنوع نقله أو إعادة نشره بدون إذن.</p></div>
 </footer>
-<script src="../../assets/pages.js" defer></script>
+<script src="/assets/pages.js" defer></script>
 </body>
 </html>

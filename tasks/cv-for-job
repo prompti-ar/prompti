@@ -15,34 +15,34 @@
 <meta name="twitter:title" content="سيرة ذاتية لوظيفة معينة — مهام جاهزة | برومبتي">
 <meta name="twitter:description" content="تجهّز سيرة ذاتية مخصصة لإعلان وظيفة واحد، بنفس كلمات الإعلان، في أقل من ساعة.">
 <meta name="twitter:image" content="https://prompti.pages.dev/assets/og-image.png">
-<link rel="stylesheet" href="../assets/fonts.css">
-<link rel="stylesheet" href="../assets/styles.css">
-<link rel="stylesheet" href="../assets/pages.css">
+<link rel="stylesheet" href="/assets/fonts.css">
+<link rel="stylesheet" href="/assets/styles.css">
+<link rel="stylesheet" href="/assets/pages.css">
 </head>
 <body>
 <div class="bg"><div class="bg-glow bg-glow-a"></div><div class="bg-glow bg-glow-b"></div><div class="bg-grid"></div></div>
 <header class="site-header">
   <div class="wrap header-inner">
-    <a class="brand" href="../" aria-label="برومبتي — الصفحة الرئيسية">
+    <a class="brand" href="/" aria-label="برومبتي — الصفحة الرئيسية">
       <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7.5A2.5 2.5 0 0 1 6.5 5h4.2c.8 0 1.6.3 2.2.9l.6.6c.6.6 1.4.9 2.2.9h2.8A2.5 2.5 0 0 1 21 9.9v7.6A2.5 2.5 0 0 1 18.5 20h-12A2.5 2.5 0 0 1 4 17.5v-10Z"/><path d="M8.5 13.5h7M8.5 16h4"/></svg></span>
       <span class="brand-name">برومبتي</span>
     </a>
     <nav class="top-nav" aria-label="أقسام الموقع">
-      <a href=".././">المكتبة</a>
-      <a href="../tasks/">مهام جاهزة</a>
-      <a href="../tools/">أدوات</a>
-      <a href="../../ai-tools/">أدوات الذكاء الاصطناعي</a>
-      <a href="../instinct/">برومبتات إنستكت</a>
-      <a href="../youtube/">قناة يوتيوب</a>
-      <a href="../courses/">كورسات مجانية</a>
-      <a href="../content-guide/">دليل المحتوى</a>
-      <a href="../courses/programming-security/">برمجة وأمن</a>
-      <a href="../income/">إزاي تزود دخلك</a>
+      <a href="/">المكتبة</a>
+      <a href="/tasks/">مهام جاهزة</a>
+      <a href="/tools/">أدوات</a>
+      <a href="/ai-tools/">أدوات الذكاء الاصطناعي</a>
+      <a href="/instinct/">برومبتات إنستكت</a>
+      <a href="/youtube/">قناة يوتيوب</a>
+      <a href="/courses/">كورسات مجانية</a>
+      <a href="/content-guide/">دليل المحتوى</a>
+      <a href="/courses/programming-security/">برمجة وأمن</a>
+      <a href="/income/">إزاي تزود دخلك</a>
     </nav>
   </div>
 </header>
 <main class="wrap page">
-  <nav class="crumbs"><a href="../">الرئيسية</a> <span>/</span> <a href="./">مهام جاهزة</a></nav>
+  <nav class="crumbs"><a href="/">الرئيسية</a> <span>/</span> <a href="/tasks/">مهام جاهزة</a></nav>
   <h1 class="page-title">سيرة ذاتية لوظيفة معينة</h1>
   <p class="page-lede">تجهّز سيرة ذاتية مخصصة لإعلان وظيفة واحد، بنفس كلمات الإعلان، في أقل من ساعة.</p>
   <div class="facts">
@@ -93,9 +93,9 @@
   </section>
   <section class="callout">
     <h2>برومبتات من المكتبة تساعدك</h2>
-    <ul class="related"><li><a href="../?q=سيرة ذاتية من خبرتك">سيرة ذاتية من خبرتك</a></li><li><a href="../?q=تخصيص السيرة للوظيفة">تخصيص السيرة للوظيفة</a></li><li><a href="../?q=فحص السيرة لأنظمة التوظيف">فحص السيرة لأنظمة التوظيف</a></li><li><a href="../?q=رسالة تغطية قصيرة">رسالة تغطية قصيرة</a></li></ul>
+    <ul class="related"><li><a href="/?q=سيرة ذاتية من خبرتك">سيرة ذاتية من خبرتك</a></li><li><a href="/?q=تخصيص السيرة للوظيفة">تخصيص السيرة للوظيفة</a></li><li><a href="/?q=فحص السيرة لأنظمة التوظيف">فحص السيرة لأنظمة التوظيف</a></li><li><a href="/?q=رسالة تغطية قصيرة">رسالة تغطية قصيرة</a></li></ul>
   </section>
-  <div class="pager"><a class="btn-load" href="./">كل المهام الجاهزة</a></div>
+  <div class="pager"><a class="btn-load" href="/tasks/">كل المهام الجاهزة</a></div>
 </main><footer class="site-footer">
   <div class="wrap footer-inner">
     <span class="footer-brand">برومبتي</span>
@@ -103,15 +103,15 @@
     <span class="footer-links">
       <a class="footer-link" href="https://t.me/prompti_ar" target="_blank" rel="noopener">قناة تليجرام</a>
       <a class="footer-link" href="https://t.me/prompti_ar_bot" target="_blank" rel="noopener">بوت تليجرام</a>
-      <a class="footer-link" href="../instinct/">برومبتات إنستكت</a>
-      <a class="footer-link" href="../youtube/">قناة يوتيوب</a>
-      <a class="footer-link" href="../income/">إزاي تزود دخلك</a>
-      <a class="footer-link" href="../privacy/">سياسة الخصوصية</a>
-      <a class="footer-link" href="../terms/">شروط الاستخدام</a>
+      <a class="footer-link" href="/instinct/">برومبتات إنستكت</a>
+      <a class="footer-link" href="/youtube/">قناة يوتيوب</a>
+      <a class="footer-link" href="/income/">إزاي تزود دخلك</a>
+      <a class="footer-link" href="/privacy/">سياسة الخصوصية</a>
+      <a class="footer-link" href="/terms/">شروط الاستخدام</a>
     </span>
   </div>
   <div class="wrap footer-legal"><p class="footer-copy">© 2026 برومبتي — جميع الحقوق محفوظة. المحتوى ممنوع نقله أو إعادة نشره بدون إذن.</p></div>
 </footer>
-<script src="../assets/pages.js" defer></script>
+<script src="/assets/pages.js" defer></script>
 </body>
 </html>

@@ -7,8 +7,8 @@
 <title>مساعد إداري ودعم عملاء كشغل من البيت | برومبتي</title>
 <meta name="description" content="مسار المساعد الإداري ودعم العملاء: لمين ينفع، إيه اللي هتسلّمه، إزاي تسعّره، الأخطاء اللي بتخسّرك العميل، و3 برومبتات من المكتبة.">
 <link rel="canonical" href="https://prompti.pages.dev/income/admin-support">
-<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-<link rel="sitemap" type="application/xml" title="sitemap" href="../sitemap.xml">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="sitemap" type="application/xml" title="sitemap" href="/sitemap.xml">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="برومبتي">
 <meta property="og:locale" content="ar_EG">
@@ -25,9 +25,9 @@
 <meta name="twitter:title" content="مساعد إداري ودعم عملاء كشغل من البيت | برومبتي">
 <meta name="twitter:description" content="مسار المساعد الإداري ودعم العملاء: لمين ينفع، إيه اللي هتسلّمه، إزاي تسعّره، الأخطاء اللي بتخسّرك العميل، و3 برومبتات من المكتبة.">
 <meta name="twitter:image" content="https://prompti.pages.dev/assets/og-image.png">
-<link rel="stylesheet" href="../assets/fonts.css">
-<link rel="stylesheet" href="../assets/styles.css">
-<link rel="stylesheet" href="../assets/pages.css">
+<link rel="stylesheet" href="/assets/fonts.css">
+<link rel="stylesheet" href="/assets/styles.css">
+<link rel="stylesheet" href="/assets/pages.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "مساعد إداري ودعم عملاء كشغل من البيت | برومبتي", "description": "مسار المساعد الإداري ودعم العملاء: لمين ينفع، إيه اللي هتسلّمه، إزاي تسعّره، الأخطاء اللي بتخسّرك العميل، و3 برومبتات من المكتبة.", "inLanguage": "ar", "url": "https://prompti.pages.dev/income/admin-support", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://prompti.pages.dev/income/admin-support"}, "datePublished": "2026-12-10", "dateModified": "2026-12-10", "author": {"@type": "Organization", "name": "برومبتي", "url": "https://prompti.pages.dev/"}, "publisher": {"@type": "Organization", "name": "برومبتي", "url": "https://prompti.pages.dev/"}, "isPartOf": {"@type": "WebSite", "name": "برومبتي", "url": "https://prompti.pages.dev/"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://prompti.pages.dev/"}, {"@type": "ListItem", "position": 2, "name": "إزاي تزود دخلك", "item": "https://prompti.pages.dev/income/"}, {"@type": "ListItem", "position": 3, "name": "مساعد إداري ودعم عملاء", "item": "https://prompti.pages.dev/income/admin-support"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "محتاج شهادة أو خبرة سابقة؟", "acceptedAnswer": {"@type": "Answer", "text": "في الأول لأ. العميل بيشتري تنظيم ورد سريع. لو عندك شغل سابق في خدمة عملاء أو إدارة، قوله، لكنه مش شرط للبداية."}}, {"@type": "Question", "name": "الشغل ده أونلاين ولا من المكتب؟", "acceptedAnswer": {"@type": "Answer", "text": "الاتنين موجودين، والأونلاين أسهل في البداية. بس اعرف إن العميل هيسلّمك إيميلات وأرقام عملاء، والثقة هنا أهم من السعر."}}, {"@type": "Question", "name": "أشتغل كام ساعة في الأسبوع؟", "acceptedAnswer": {"@type": "Answer", "text": "حدد من الأول عدد الساعات اللي تقدر عليها فعلًا، واكتبها في العرض. الوعد بساعات كبيرة والتأخير بيكسّر الثقة أسرع من أي حاجة."}}, {"@type": "Question", "name": "إيه اللي يخليني أختلف عن غيري؟", "acceptedAnswer": {"@type": "Answer", "text": "إنك تسجّل كل حاجة. اللي بيقول «هتابع» وميسجّلش هو اللي بيضيّع شغل العملاء، والعميل بيلاحظ ده في أول أسبوع."}}]}</script>
@@ -35,26 +35,26 @@
 <div class="bg" aria-hidden="true"><span class="bg-glow bg-glow-a"></span><span class="bg-glow bg-glow-b"></span><span class="bg-grid"></span></div>
 <header class="site-header">
   <div class="wrap header-inner">
-    <a class="brand" href="../" aria-label="برومبتي — الصفحة الرئيسية">
+    <a class="brand" href="/" aria-label="برومبتي — الصفحة الرئيسية">
       <span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7.5A2.5 2.5 0 0 1 6.5 5h4.2c.8 0 1.6.3 2.2.9l.6.6c.6.6 1.4.9 2.2.9h2.8A2.5 2.5 0 0 1 21 9.9v7.6A2.5 2.5 0 0 1 18.5 20h-12A2.5 2.5 0 0 1 4 17.5v-10Z"/><path d="M8.5 13.5h7M8.5 16h4"/></svg></span>
       <span class="brand-name">برومبتي</span>
     </a>
     <nav class="top-nav" aria-label="أقسام الموقع">
-      <a href=".././">المكتبة</a>
-      <a href="../tasks/">مهام جاهزة</a>
-      <a href="../tools/">أدوات</a>
-      <a href="../../ai-tools/">أدوات الذكاء الاصطناعي</a>
-      <a href="../instinct/">برومبتات إنستكت</a>
-      <a href="../youtube/">قناة يوتيوب</a>
-      <a href="../courses/">كورسات مجانية</a>
-      <a href="../content-guide/">دليل المحتوى</a>
-      <a href="../courses/programming-security/">برمجة وأمن</a>
-      <a href="../income/">إزاي تزود دخلك</a>
+      <a href="/">المكتبة</a>
+      <a href="/tasks/">مهام جاهزة</a>
+      <a href="/tools/">أدوات</a>
+      <a href="/ai-tools/">أدوات الذكاء الاصطناعي</a>
+      <a href="/instinct/">برومبتات إنستكت</a>
+      <a href="/youtube/">قناة يوتيوب</a>
+      <a href="/courses/">كورسات مجانية</a>
+      <a href="/content-guide/">دليل المحتوى</a>
+      <a href="/courses/programming-security/">برمجة وأمن</a>
+      <a href="/income/">إزاي تزود دخلك</a>
     </nav>
   </div>
 </header>
 <main class="wrap page">
-  <nav class="crumbs" aria-label="مسار التنقل"><a href="../">الرئيسية</a><span>/</span><a href="./">إزاي تزود دخلك</a><span>/</span><span>مساعد إداري ودعم عملاء</span></nav>
+  <nav class="crumbs" aria-label="مسار التنقل"><a href="/">الرئيسية</a><span>/</span><a href="/income/">إزاي تزود دخلك</a><span>/</span><span>مساعد إداري ودعم عملاء</span></nav>
   <h1 class="page-title">مساعد إداري ودعم عملاء</h1>
   <p class="page-lede">الشغل ده مش كتابة ولا تصميم، ده تنظيم. صاحب شركة صغيرة عنده إيميلات ومواعيد وردود متأخرة، ومحتاج حد يمسك الجزء ده عنه. واللي بيشتريه مش مهارة تقنية، الثقة.</p>
   <div class="facts"><div><span>القسم</span><b>شغل وإنتاجية</b></div><div><span>إيه اللي هتسلّمه</span><b>فرز إيميلات، بنك ردود جاهزة، وجدول متابعة محدّث</b></div><div><span>أول خطوة النهارده</span><b>اكتب في 5 سطور إيه اللي هتعمله في أول أسبوع لأي شركة صغيرة</b></div></div>
@@ -101,7 +101,7 @@
 
   <section class="callout">
     <h2>3 برومبتات من المكتبة تساعدك في الشغل ده</h2>
-    <ul><li><a href="../prompts/work/#work-inbox-triage">فرز صندوق الوارد</a>. بيعطيك قاعدة فرز ثابتة بدل ما تفتح الإيميلات وتضيع فيها.</li><li><a href="../prompts/work/#work-sop">من ملاحظات لإجراء تشغيلي</a>. لما العميل يسأل «إنت بتعمل إيه بالظبط؟»، الإجراء المكتوب هو الجواب.</li><li><a href="../prompts/writing/#writing-client-update">تحديث للعميل عن تقدم الشغل</a>. التحديث الأسبوعي القصير هو اللي بيخلي العميل يجدد، مش الشغل نفسه.</li></ul>
+    <ul><li><a href="/prompts/work/#work-inbox-triage">فرز صندوق الوارد</a>. بيعطيك قاعدة فرز ثابتة بدل ما تفتح الإيميلات وتضيع فيها.</li><li><a href="/prompts/work/#work-sop">من ملاحظات لإجراء تشغيلي</a>. لما العميل يسأل «إنت بتعمل إيه بالظبط؟»، الإجراء المكتوب هو الجواب.</li><li><a href="/prompts/writing/#writing-client-update">تحديث للعميل عن تقدم الشغل</a>. التحديث الأسبوعي القصير هو اللي بيخلي العميل يجدد، مش الشغل نفسه.</li></ul>
   </section>
 
   <section class="step">
@@ -116,7 +116,7 @@
 
   <section class="callout">
     <h2>مسارات تانية</h2>
-    <ul class="related"><li><a href="teaching">تدريس أو تدريب</a></li><li><a href="data-entry">إدخال وتنظيم بيانات وإكسل</a></li><li><a href="./">كل القسم: إزاي تزود دخلك</a></li><li><a href="../prompts/work/">قسم برومبتات الشغل والإنتاجية</a></li></ul>
+    <ul class="related"><li><a href="/income/teaching">تدريس أو تدريب</a></li><li><a href="/income/data-entry">إدخال وتنظيم بيانات وإكسل</a></li><li><a href="/income/">كل القسم: إزاي تزود دخلك</a></li><li><a href="/prompts/work/">قسم برومبتات الشغل والإنتاجية</a></li></ul>
   </section>
   <p class="updated">آخر تحديث للصفحة: 10 ديسمبر 2026</p>
 </main>
@@ -127,15 +127,15 @@
     <span class="footer-links">
       <a class="footer-link" href="https://t.me/prompti_ar" target="_blank" rel="noopener">قناة تليجرام</a>
       <a class="footer-link" href="https://t.me/prompti_ar_bot" target="_blank" rel="noopener">بوت تليجرام</a>
-      <a class="footer-link" href="../instinct/">برومبتات إنستكت</a>
-      <a class="footer-link" href="../youtube/">قناة يوتيوب</a>
-      <a class="footer-link" href="../income/">إزاي تزود دخلك</a>
-      <a class="footer-link" href="../privacy/">سياسة الخصوصية</a>
-      <a class="footer-link" href="../terms/">شروط الاستخدام</a>
+      <a class="footer-link" href="/instinct/">برومبتات إنستكت</a>
+      <a class="footer-link" href="/youtube/">قناة يوتيوب</a>
+      <a class="footer-link" href="/income/">إزاي تزود دخلك</a>
+      <a class="footer-link" href="/privacy/">سياسة الخصوصية</a>
+      <a class="footer-link" href="/terms/">شروط الاستخدام</a>
     </span>
   </div>
   <div class="wrap footer-legal"><p class="footer-copy">© 2026 برومبتي — جميع الحقوق محفوظة. المحتوى ممنوع نقله أو إعادة نشره بدون إذن.</p></div>
 </footer>
-<script src="../assets/pages.js" defer></script>
+<script src="/assets/pages.js" defer></script>
 </body>
 </html>

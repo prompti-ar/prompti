@@ -7,7 +7,7 @@
 <title>برومبت فيديو منتج 60 ثانية بالعربي | برومبتي</title>
 <meta name="description" content="برومبت عربي يكتب سكربت دقيقة كاملة لمنتجك، الثانية بالثانية: خطاف، مشكلة، حل، دليل، اعتراض، ودعوة واحدة، مع اللقطة والنص على الشاشة.">
 <link rel="canonical" href="https://prompti.pages.dev/prompts/video/video-60s-product">
-<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="برومبتي">
 <meta property="og:locale" content="ar_EG">
@@ -19,9 +19,9 @@
 <meta name="twitter:title" content="برومبت فيديو منتج 60 ثانية بالعربي | برومبتي">
 <meta name="twitter:description" content="برومبت عربي يكتب سكربت دقيقة كاملة لمنتجك، الثانية بالثانية: خطاف، مشكلة، حل، دليل، اعتراض، ودعوة واحدة، مع اللقطة والنص على الشاشة.">
 <meta name="twitter:image" content="https://prompti.pages.dev/assets/og-image.png">
-<link rel="stylesheet" href="../../assets/fonts.css">
-<link rel="stylesheet" href="../../assets/styles.css">
-<link rel="stylesheet" href="../../assets/pages.css">
+<link rel="stylesheet" href="/assets/fonts.css">
+<link rel="stylesheet" href="/assets/styles.css">
+<link rel="stylesheet" href="/assets/pages.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "برومبت فيديو منتج 60 ثانية بالعربي", "description": "برومبت عربي يكتب سكربت دقيقة كاملة لمنتجك، الثانية بالثانية: خطاف، مشكلة، حل، دليل، اعتراض، ودعوة واحدة، مع اللقطة والنص على الشاشة.", "inLanguage": "ar", "url": "https://prompti.pages.dev/prompts/video/video-60s-product", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://prompti.pages.dev/prompts/video/video-60s-product"}, "datePublished": "2026-12-10", "dateModified": "2026-12-10", "author": {"@type": "Organization", "name": "برومبتي", "url": "https://prompti.pages.dev/"}, "publisher": {"@type": "Organization", "name": "برومبتي", "url": "https://prompti.pages.dev/"}, "isPartOf": {"@type": "WebSite", "name": "برومبتي", "url": "https://prompti.pages.dev/"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://prompti.pages.dev/"}, {"@type": "ListItem", "position": 2, "name": "برومبتات فيديو", "item": "https://prompti.pages.dev/prompts/video/"}, {"@type": "ListItem", "position": 3, "name": "برومبت فيديو منتج 60 ثانية بالعربي", "item": "https://prompti.pages.dev/prompts/video/video-60s-product"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "ليه دعوة واحدة بس؟", "acceptedAnswer": {"@type": "Answer", "text": "لأن دعوتين بيخلّوا المشاهد يعمل ولا واحدة. البرومبت بيمنع أكتر من دعوة عشان القرار يبقى واضح."}}, {"@type": "Question", "name": "ينفع للفيديو اللي على صفحة المنتج؟", "acceptedAnswer": {"@type": "Answer", "text": "أيوه، وده أنسب استخدام ليه. صفحة المنتج بتسمح بدقيقة كاملة، وترتيب الأجزاء ده بيجاوب على الاعتراضات قبل الشات."}}, {"@type": "Question", "name": "أحتاج ممثل؟", "acceptedAnswer": {"@type": "Answer", "text": "لأ. صوت صاحب المنتج أو شخص بيستخدمه طبيعي أفضل. اللقطات البسيطة كفاية."}}, {"@type": "Question", "name": "أقدر أستخدمه لمنتج رقمي؟", "acceptedAnswer": {"@type": "Answer", "text": "أيوه، بس بدّل «اللقطة» بشاشة تسجيل للاستخدام الفعلي. الدليل في المنتج الرقمي هو الشاشة مش المنتج في اليد."}}]}</script>
@@ -30,26 +30,26 @@
 <div class="bg" aria-hidden="true"><span class="bg-glow bg-glow-a"></span><span class="bg-glow bg-glow-b"></span><span class="bg-grid"></span></div>
 <header class="site-header">
   <div class="wrap header-inner">
-    <a class="brand" href="../../" aria-label="الصفحة الرئيسية">
+    <a class="brand" href="/" aria-label="الصفحة الرئيسية">
       <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7.5A2.5 2.5 0 0 1 6.5 5h4.2c.8 0 1.6.3 2.2.9l.6.6c.6.6 1.4.9 2.2.9h2.8A2.5 2.5 0 0 1 21 9.9v7.6A2.5 2.5 0 0 1 18.5 20h-12A2.5 2.5 0 0 1 4 17.5v-10Z"/><path d="M8.5 13.5h7M8.5 16h4"/></svg></span>
       <span class="brand-name">برومبتي</span>
     </a>
     <nav class="top-nav" aria-label="أقسام الموقع">
-      <a href="../../">المكتبة</a>
-      <a href="../../tasks/">مهام جاهزة</a>
-      <a href="../../tools/">أدوات</a>
-      <a href="../../../ai-tools/">أدوات الذكاء الاصطناعي</a>
-      <a href="../../instinct/">برومبتات إنستكت</a>
-      <a href="../../youtube/">قناة يوتيوب</a>
-      <a href="../../courses/">كورسات مجانية</a>
-      <a href="../../content-guide/">دليل المحتوى</a>
-      <a href="../../courses/programming-security/">برمجة وأمن</a>
-      <a href="../../income/">إزاي تزود دخلك</a>
+      <a href="/">المكتبة</a>
+      <a href="/tasks/">مهام جاهزة</a>
+      <a href="/tools/">أدوات</a>
+      <a href="/ai-tools/">أدوات الذكاء الاصطناعي</a>
+      <a href="/instinct/">برومبتات إنستكت</a>
+      <a href="/youtube/">قناة يوتيوب</a>
+      <a href="/courses/">كورسات مجانية</a>
+      <a href="/content-guide/">دليل المحتوى</a>
+      <a href="/courses/programming-security/">برمجة وأمن</a>
+      <a href="/income/">إزاي تزود دخلك</a>
     </nav>
   </div>
 </header>
 <main class="wrap page">
-  <nav class="crumbs" aria-label="مسار التنقل"><a href="../../">الرئيسية</a><span>/</span><a href="./">برومبتات فيديو</a><span>/</span><span>سكربت فيديو منتج 60 ثانية</span></nav>
+  <nav class="crumbs" aria-label="مسار التنقل"><a href="/">الرئيسية</a><span>/</span><a href="/prompts/video/">برومبتات فيديو</a><span>/</span><span>سكربت فيديو منتج 60 ثانية</span></nav>
   <h1 class="page-title">برومبت فيديو منتج 60 ثانية بالعربي</h1>
   <p class="page-lede">الدقيقة الواحدة بتاخد سكربت مكتوب، مش كلام مرتجل. البرومبت ده بيقسّم الستين ثانية بالثانية، وبيحدد لكل جزء النص واللقطة والنص على الشاشة.</p>
   <div class="facts"><div><span>القسم</span><b>فيديو</b></div><div><span>المناسب لـ</span><b>صفحة منتج، إعلان طويل، فيديو مثبّت على السوشيال</b></div><div><span>الناتج</span><b>سكربت 60 ثانية بستة أجزاء، لكل جزء نص ولقطة ونص شاشة</b></div></div>
@@ -95,7 +95,7 @@ Forbidden: exaggeration, absolute promises, or more than one ask.</pre>
   </section>
   <section class="callout">
     <h2>برومبتات قريبة</h2>
-    <ul class="related"><li><a href="./">كل برومبتات الفيديو</a></li><li><a href="video-reel-script">برومبت سكربت ريل 30 ثانية</a></li><li><a href="../marketing/mkt-landing-page">برومبت صفحة هبوط تبيع</a></li><li><a href="video-ugc-ad">برومبت إعلان فيديو بأسلوب مستخدم</a></li></ul>
+    <ul class="related"><li><a href="/prompts/video/">كل برومبتات الفيديو</a></li><li><a href="/prompts/video/video-reel-script">برومبت سكربت ريل 30 ثانية</a></li><li><a href="/prompts/marketing/mkt-landing-page">برومبت صفحة هبوط تبيع</a></li><li><a href="/prompts/video/video-ugc-ad">برومبت إعلان فيديو بأسلوب مستخدم</a></li></ul>
   </section>
   <p class="updated">آخر تحديث للصفحة: 10 ديسمبر 2026</p>
 </main>
@@ -106,15 +106,15 @@ Forbidden: exaggeration, absolute promises, or more than one ask.</pre>
     <span class="footer-links">
       <a class="footer-link" href="https://t.me/prompti_ar" target="_blank" rel="noopener">قناة تليجرام</a>
       <a class="footer-link" href="https://t.me/prompti_ar_bot" target="_blank" rel="noopener">بوت تليجرام</a>
-      <a class="footer-link" href="../../instinct/">برومبتات إنستكت</a>
-      <a class="footer-link" href="../../youtube/">قناة يوتيوب</a>
-      <a class="footer-link" href="../../income/">إزاي تزود دخلك</a>
-      <a class="footer-link" href="../../privacy/">سياسة الخصوصية</a>
-      <a class="footer-link" href="../../terms/">شروط الاستخدام</a>
+      <a class="footer-link" href="/instinct/">برومبتات إنستكت</a>
+      <a class="footer-link" href="/youtube/">قناة يوتيوب</a>
+      <a class="footer-link" href="/income/">إزاي تزود دخلك</a>
+      <a class="footer-link" href="/privacy/">سياسة الخصوصية</a>
+      <a class="footer-link" href="/terms/">شروط الاستخدام</a>
     </span>
   </div>
   <div class="wrap footer-legal"><p class="footer-copy">© 2026 برومبتي — جميع الحقوق محفوظة. المحتوى ممنوع نقله أو إعادة نشره بدون إذن.</p></div>
 </footer>
-<script src="../../assets/pages.js" defer></script>
+<script src="/assets/pages.js" defer></script>
 </body>
 </html>

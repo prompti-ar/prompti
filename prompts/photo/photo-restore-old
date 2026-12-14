@@ -7,7 +7,7 @@
 <title>برومبت ترميم الصور القديمة بالعربي — جاهز للنسخ | برومبتي</title>
 <meta name="description" content="برومبت عربي يرمّم الصورة القديمة اللي فيها خدوش وبقع وبهتان، بخطوات مرتبة وبحدود واضحة: إيه اللي يترمّم وإيه اللي لازم يفضل زي ما هو.">
 <link rel="canonical" href="https://prompti.pages.dev/prompts/photo/photo-restore-old">
-<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="برومبتي">
 <meta property="og:locale" content="ar_EG">
@@ -19,9 +19,9 @@
 <meta name="twitter:title" content="برومبت ترميم الصور القديمة بالعربي — جاهز للنسخ | برومبتي">
 <meta name="twitter:description" content="برومبت عربي يرمّم الصورة القديمة اللي فيها خدوش وبقع وبهتان، بخطوات مرتبة وبحدود واضحة: إيه اللي يترمّم وإيه اللي لازم يفضل زي ما هو.">
 <meta name="twitter:image" content="https://prompti.pages.dev/assets/og-image.png">
-<link rel="stylesheet" href="../../assets/fonts.css">
-<link rel="stylesheet" href="../../assets/styles.css">
-<link rel="stylesheet" href="../../assets/pages.css">
+<link rel="stylesheet" href="/assets/fonts.css">
+<link rel="stylesheet" href="/assets/styles.css">
+<link rel="stylesheet" href="/assets/pages.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "برومبت ترميم الصور القديمة بالعربي", "description": "برومبت عربي يرمّم الصورة القديمة اللي فيها خدوش وبقع وبهتان، بخطوات مرتبة وبحدود واضحة: إيه اللي يترمّم وإيه اللي لازم يفضل زي ما هو.", "inLanguage": "ar", "url": "https://prompti.pages.dev/prompts/photo/photo-restore-old", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://prompti.pages.dev/prompts/photo/photo-restore-old"}, "datePublished": "2026-12-10", "dateModified": "2026-12-10", "author": {"@type": "Organization", "name": "برومبتي", "url": "https://prompti.pages.dev/"}, "publisher": {"@type": "Organization", "name": "برومبتي", "url": "https://prompti.pages.dev/"}, "isPartOf": {"@type": "WebSite", "name": "برومبتي", "url": "https://prompti.pages.dev/"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://prompti.pages.dev/"}, {"@type": "ListItem", "position": 2, "name": "برومبتات تصوير وصور", "item": "https://prompti.pages.dev/prompts/photo/"}, {"@type": "ListItem", "position": 3, "name": "برومبت ترميم الصور القديمة بالعربي", "item": "https://prompti.pages.dev/prompts/photo/photo-restore-old"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "البرومبت بيرجّع الأجزاء المقطوعة من الصورة؟", "acceptedAnswer": {"@type": "Answer", "text": "لأ، ومفيش أداة تقدر تعمل ده بأمان. البرومبت بيمنع اختراع أجزاء مش موجودة، وبينضّف اللي موجود بس."}}, {"@type": "Question", "name": "ينفع لصورة أبيض وأسود قديمة؟", "acceptedAnswer": {"@type": "Answer", "text": "أيوه. اطلب الترميم من غير تلوين الأول، وبعد ما تقتنع بالنتيجة اعمل التلوين في خطوة منفصلة."}}, {"@type": "Question", "name": "الصورة فيها انعكاس من الكاميرا؟", "acceptedAnswer": {"@type": "Answer", "text": "ده مش ترميم، ده تصوير. أعِد تصوير الأصل من زاوية تانية، لأن إزالة انعكاس من صورة مصوّرة بتشوّه المنطقة اللي تحته."}}, {"@type": "Question", "name": "أكبر مقاس أطبعه بعد الترميم؟", "acceptedAnswer": {"@type": "Answer", "text": "الترميم مش بيرفع الدقة. اسأل البرومبت عن أقصى مقاس آمن للطباعة، ولو أكبر من كده استخدم برومبت التكبير بعد الترميم."}}]}</script>
@@ -30,26 +30,26 @@
 <div class="bg" aria-hidden="true"><span class="bg-glow bg-glow-a"></span><span class="bg-glow bg-glow-b"></span><span class="bg-grid"></span></div>
 <header class="site-header">
   <div class="wrap header-inner">
-    <a class="brand" href="../../" aria-label="الصفحة الرئيسية">
+    <a class="brand" href="/" aria-label="الصفحة الرئيسية">
       <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7.5A2.5 2.5 0 0 1 6.5 5h4.2c.8 0 1.6.3 2.2.9l.6.6c.6.6 1.4.9 2.2.9h2.8A2.5 2.5 0 0 1 21 9.9v7.6A2.5 2.5 0 0 1 18.5 20h-12A2.5 2.5 0 0 1 4 17.5v-10Z"/><path d="M8.5 13.5h7M8.5 16h4"/></svg></span>
       <span class="brand-name">برومبتي</span>
     </a>
     <nav class="top-nav" aria-label="أقسام الموقع">
-      <a href="../../">المكتبة</a>
-      <a href="../../tasks/">مهام جاهزة</a>
-      <a href="../../tools/">أدوات</a>
-      <a href="../../../ai-tools/">أدوات الذكاء الاصطناعي</a>
-      <a href="../../instinct/">برومبتات إنستكت</a>
-      <a href="../../youtube/">قناة يوتيوب</a>
-      <a href="../../courses/">كورسات مجانية</a>
-      <a href="../../content-guide/">دليل المحتوى</a>
-      <a href="../../courses/programming-security/">برمجة وأمن</a>
-      <a href="../../income/">إزاي تزود دخلك</a>
+      <a href="/">المكتبة</a>
+      <a href="/tasks/">مهام جاهزة</a>
+      <a href="/tools/">أدوات</a>
+      <a href="/ai-tools/">أدوات الذكاء الاصطناعي</a>
+      <a href="/instinct/">برومبتات إنستكت</a>
+      <a href="/youtube/">قناة يوتيوب</a>
+      <a href="/courses/">كورسات مجانية</a>
+      <a href="/content-guide/">دليل المحتوى</a>
+      <a href="/courses/programming-security/">برمجة وأمن</a>
+      <a href="/income/">إزاي تزود دخلك</a>
     </nav>
   </div>
 </header>
 <main class="wrap page">
-  <nav class="crumbs" aria-label="مسار التنقل"><a href="../../">الرئيسية</a><span>/</span><a href="./">برومبتات تصوير وصور</a><span>/</span><span>ترميم صورة قديمة</span></nav>
+  <nav class="crumbs" aria-label="مسار التنقل"><a href="/">الرئيسية</a><span>/</span><a href="/prompts/photo/">برومبتات تصوير وصور</a><span>/</span><span>ترميم صورة قديمة</span></nav>
   <h1 class="page-title">برومبت ترميم الصور القديمة بالعربي</h1>
   <p class="page-lede">الصورة القديمة اللي فيها خدش أو بقعة بتبان تالفة، لكن أغلبها بيتصلح. البرومبت ده بيرتّب شغل الترميم: خدوش الأول، وبعدها ألوان، وبعدها تفاصيل، مع سطر واضح بيقول إيه اللي ممنوع يتلمس.</p>
   <div class="facts"><div><span>القسم</span><b>تصوير وصور</b></div><div><span>بيشتغل على</span><b>صور ورقية مصوّرة بالموبايل، صور سكانر، صور من ألبومات قديمة</b></div><div><span>الناتج</span><b>خطة ترميم مرتّبة بحدود واضحة، وقائمة اللي يفضل زي ما هو</b></div></div>
@@ -89,7 +89,7 @@ Output: a restored copy at the original size, the five most important repairs, a
   </section>
   <section class="callout">
     <h2>برومبتات قريبة</h2>
-    <ul class="related"><li><a href="./">كل برومبتات تصوير وصور</a></li><li><a href="photo-upscale">برومبت تحسين جودة الصور 4K</a></li><li><a href="photo-id-photo">صورة هوية مطابقة للمواصفات</a></li><li><a href="photo-print-ready">تجهيز صورة للطباعة</a></li></ul>
+    <ul class="related"><li><a href="/prompts/photo/">كل برومبتات تصوير وصور</a></li><li><a href="/prompts/photo/photo-upscale">برومبت تحسين جودة الصور 4K</a></li><li><a href="/prompts/photo/photo-id-photo">صورة هوية مطابقة للمواصفات</a></li><li><a href="/prompts/photo/photo-print-ready">تجهيز صورة للطباعة</a></li></ul>
   </section>
   <p class="updated">آخر تحديث للصفحة: 10 ديسمبر 2026</p>
 </main>
@@ -100,15 +100,15 @@ Output: a restored copy at the original size, the five most important repairs, a
     <span class="footer-links">
       <a class="footer-link" href="https://t.me/prompti_ar" target="_blank" rel="noopener">قناة تليجرام</a>
       <a class="footer-link" href="https://t.me/prompti_ar_bot" target="_blank" rel="noopener">بوت تليجرام</a>
-      <a class="footer-link" href="../../instinct/">برومبتات إنستكت</a>
-      <a class="footer-link" href="../../youtube/">قناة يوتيوب</a>
-      <a class="footer-link" href="../../income/">إزاي تزود دخلك</a>
-      <a class="footer-link" href="../../privacy/">سياسة الخصوصية</a>
-      <a class="footer-link" href="../../terms/">شروط الاستخدام</a>
+      <a class="footer-link" href="/instinct/">برومبتات إنستكت</a>
+      <a class="footer-link" href="/youtube/">قناة يوتيوب</a>
+      <a class="footer-link" href="/income/">إزاي تزود دخلك</a>
+      <a class="footer-link" href="/privacy/">سياسة الخصوصية</a>
+      <a class="footer-link" href="/terms/">شروط الاستخدام</a>
     </span>
   </div>
   <div class="wrap footer-legal"><p class="footer-copy">© 2026 برومبتي — جميع الحقوق محفوظة. المحتوى ممنوع نقله أو إعادة نشره بدون إذن.</p></div>
 </footer>
-<script src="../../assets/pages.js" defer></script>
+<script src="/assets/pages.js" defer></script>
 </body>
 </html>

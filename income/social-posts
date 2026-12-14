@@ -7,8 +7,8 @@
 <title>تصميم بوستات سوشيال ميديا لمشاريع صغيرة | برومبتي</title>
 <meta name="description" content="مسار تصميم بوستات سوشيال ميديا: لمين ينفع، إيه اللي هتسلّمه، إزاي تسعّره، الأخطاء اللي بتخسّرك العميل، و3 برومبتات من المكتبة.">
 <link rel="canonical" href="https://prompti.pages.dev/income/social-posts">
-<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-<link rel="sitemap" type="application/xml" title="sitemap" href="../sitemap.xml">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="sitemap" type="application/xml" title="sitemap" href="/sitemap.xml">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="برومبتي">
 <meta property="og:locale" content="ar_EG">
@@ -25,9 +25,9 @@
 <meta name="twitter:title" content="تصميم بوستات سوشيال ميديا لمشاريع صغيرة | برومبتي">
 <meta name="twitter:description" content="مسار تصميم بوستات سوشيال ميديا: لمين ينفع، إيه اللي هتسلّمه، إزاي تسعّره، الأخطاء اللي بتخسّرك العميل، و3 برومبتات من المكتبة.">
 <meta name="twitter:image" content="https://prompti.pages.dev/assets/og-image.png">
-<link rel="stylesheet" href="../assets/fonts.css">
-<link rel="stylesheet" href="../assets/styles.css">
-<link rel="stylesheet" href="../assets/pages.css">
+<link rel="stylesheet" href="/assets/fonts.css">
+<link rel="stylesheet" href="/assets/styles.css">
+<link rel="stylesheet" href="/assets/pages.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "تصميم بوستات سوشيال ميديا لمشاريع صغيرة | برومبتي", "description": "مسار تصميم بوستات سوشيال ميديا: لمين ينفع، إيه اللي هتسلّمه، إزاي تسعّره، الأخطاء اللي بتخسّرك العميل، و3 برومبتات من المكتبة.", "inLanguage": "ar", "url": "https://prompti.pages.dev/income/social-posts", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://prompti.pages.dev/income/social-posts"}, "datePublished": "2026-12-10", "dateModified": "2026-12-10", "author": {"@type": "Organization", "name": "برومبتي", "url": "https://prompti.pages.dev/"}, "publisher": {"@type": "Organization", "name": "برومبتي", "url": "https://prompti.pages.dev/"}, "isPartOf": {"@type": "WebSite", "name": "برومبتي", "url": "https://prompti.pages.dev/"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://prompti.pages.dev/"}, {"@type": "ListItem", "position": 2, "name": "إزاي تزود دخلك", "item": "https://prompti.pages.dev/income/"}, {"@type": "ListItem", "position": 3, "name": "تصميم بوستات سوشيال ميديا", "item": "https://prompti.pages.dev/income/social-posts"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "محتاج فوتوشوب؟", "acceptedAnswer": {"@type": "Answer", "text": "لأ. فيه أدوات تصميم مجانية على المتصفح، وأدوات ذكاء اصطناعي للصور. المهم إن المقاس والخط والألوان يبقوا ثابتين في الستة بوستات، مش الأداة اللي تستخدمها."}}, {"@type": "Question", "name": "أشتغل لمشروع بعيد عني؟", "acceptedAnswer": {"@type": "Answer", "text": "أيوه، بس أول 3 مشاريع خليهم قريبين منك، عشان تقدر تدخل وتشوف المكان وتصوّر منتج بنفسك لو احتجت. القرب ده ميزة تنافسية حقيقية."}}, {"@type": "Question", "name": "أعمل كام بوست في الشهر؟", "acceptedAnswer": {"@type": "Answer", "text": "ابدأ بـ6. الباقة الصغيرة اللي تسلمها في وقتها أحسن من 20 بوست متأخرة، وأول تقييم بييجي من التسليم في الميعاد."}}, {"@type": "Question", "name": "هل ده بيكفي كدخل؟", "acceptedAnswer": {"@type": "Answer", "text": "لوحده في الأول لأ. ده مسار واحد، وممكن تفضل شهرين على 3 عروض مجانية. لو محتاج مبلغ الشهر ده، المسار ده مش هو اللي يجيبه."}}]}</script>
@@ -35,26 +35,26 @@
 <div class="bg" aria-hidden="true"><span class="bg-glow bg-glow-a"></span><span class="bg-glow bg-glow-b"></span><span class="bg-grid"></span></div>
 <header class="site-header">
   <div class="wrap header-inner">
-    <a class="brand" href="../" aria-label="برومبتي — الصفحة الرئيسية">
+    <a class="brand" href="/" aria-label="برومبتي — الصفحة الرئيسية">
       <span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7.5A2.5 2.5 0 0 1 6.5 5h4.2c.8 0 1.6.3 2.2.9l.6.6c.6.6 1.4.9 2.2.9h2.8A2.5 2.5 0 0 1 21 9.9v7.6A2.5 2.5 0 0 1 18.5 20h-12A2.5 2.5 0 0 1 4 17.5v-10Z"/><path d="M8.5 13.5h7M8.5 16h4"/></svg></span>
       <span class="brand-name">برومبتي</span>
     </a>
     <nav class="top-nav" aria-label="أقسام الموقع">
-      <a href=".././">المكتبة</a>
-      <a href="../tasks/">مهام جاهزة</a>
-      <a href="../tools/">أدوات</a>
-      <a href="../../ai-tools/">أدوات الذكاء الاصطناعي</a>
-      <a href="../instinct/">برومبتات إنستكت</a>
-      <a href="../youtube/">قناة يوتيوب</a>
-      <a href="../courses/">كورسات مجانية</a>
-      <a href="../content-guide/">دليل المحتوى</a>
-      <a href="../courses/programming-security/">برمجة وأمن</a>
-      <a href="../income/">إزاي تزود دخلك</a>
+      <a href="/">المكتبة</a>
+      <a href="/tasks/">مهام جاهزة</a>
+      <a href="/tools/">أدوات</a>
+      <a href="/ai-tools/">أدوات الذكاء الاصطناعي</a>
+      <a href="/instinct/">برومبتات إنستكت</a>
+      <a href="/youtube/">قناة يوتيوب</a>
+      <a href="/courses/">كورسات مجانية</a>
+      <a href="/content-guide/">دليل المحتوى</a>
+      <a href="/courses/programming-security/">برمجة وأمن</a>
+      <a href="/income/">إزاي تزود دخلك</a>
     </nav>
   </div>
 </header>
 <main class="wrap page">
-  <nav class="crumbs" aria-label="مسار التنقل"><a href="../">الرئيسية</a><span>/</span><a href="./">إزاي تزود دخلك</a><span>/</span><span>تصميم بوستات سوشيال ميديا</span></nav>
+  <nav class="crumbs" aria-label="مسار التنقل"><a href="/">الرئيسية</a><span>/</span><a href="/income/">إزاي تزود دخلك</a><span>/</span><span>تصميم بوستات سوشيال ميديا</span></nav>
   <h1 class="page-title">تصميم بوستات سوشيال ميديا لمشاريع صغيرة</h1>
   <p class="page-lede">كافيه أو مطعم أو محل قريب منك محتاج 6 بوستات الشهر ومش عنده مصمم. ده الشغل. وأول خطوة مش إنك تتعلم برنامج تصميم، أول خطوة إنك تعمل 6 بوستات لحد وتوريه.</p>
   <div class="facts"><div><span>القسم</span><b>تصميم</b></div><div><span>إيه اللي هتسلّمه</span><b>6 تصميمات بمقاس واحد، ونص كل بوست، وجدول نشر بسيط</b></div><div><span>أول خطوة النهارده</span><b>6 بوستات لكوفي أو مطعم قريب، تبعتها من غير ما تطلب حاجة</b></div></div>
@@ -101,7 +101,7 @@
 
   <section class="callout">
     <h2>3 برومبتات من المكتبة تساعدك في الشغل ده</h2>
-    <ul><li><a href="../prompts/design/#design-social-post">تصميم بوست سوشيال واضح</a>. بيعطيك ترتيب العناصر والنص في البوست، وده اللي بيخلي الستة يبانوا من نفس الحساب.</li><li><a href="../prompts/design/#design-carousel-visual">تصميم كاروسيل تعليمي</a>. الكاروسيل بيفتح لك شغل أكبر من البوست الواحد، وبيعرض إنك بتفكر مش بس بتلوّن.</li><li><a href="../prompts/social/#social-caption">كابشن بيحرّك تفاعل</a>. البوست مش صورة بس. النص هو اللي بيخلي حد يقف ويكتب تعليق.</li></ul>
+    <ul><li><a href="/prompts/design/#design-social-post">تصميم بوست سوشيال واضح</a>. بيعطيك ترتيب العناصر والنص في البوست، وده اللي بيخلي الستة يبانوا من نفس الحساب.</li><li><a href="/prompts/design/#design-carousel-visual">تصميم كاروسيل تعليمي</a>. الكاروسيل بيفتح لك شغل أكبر من البوست الواحد، وبيعرض إنك بتفكر مش بس بتلوّن.</li><li><a href="/prompts/social/#social-caption">كابشن بيحرّك تفاعل</a>. البوست مش صورة بس. النص هو اللي بيخلي حد يقف ويكتب تعليق.</li></ul>
   </section>
 
   <section class="step">
@@ -116,7 +116,7 @@
 
   <section class="callout">
     <h2>مسارات تانية</h2>
-    <ul class="related"><li><a href="product-photos">تحسين صور المنتجات</a></li><li><a href="short-video">مونتاج فيديوهات قصيرة</a></li><li><a href="./">كل القسم: إزاي تزود دخلك</a></li><li><a href="../prompts/design/">قسم برومبتات التصميم في المكتبة</a></li></ul>
+    <ul class="related"><li><a href="/income/product-photos">تحسين صور المنتجات</a></li><li><a href="/income/short-video">مونتاج فيديوهات قصيرة</a></li><li><a href="/income/">كل القسم: إزاي تزود دخلك</a></li><li><a href="/prompts/design/">قسم برومبتات التصميم في المكتبة</a></li></ul>
   </section>
   <p class="updated">آخر تحديث للصفحة: 10 ديسمبر 2026</p>
 </main>
@@ -127,15 +127,15 @@
     <span class="footer-links">
       <a class="footer-link" href="https://t.me/prompti_ar" target="_blank" rel="noopener">قناة تليجرام</a>
       <a class="footer-link" href="https://t.me/prompti_ar_bot" target="_blank" rel="noopener">بوت تليجرام</a>
-      <a class="footer-link" href="../instinct/">برومبتات إنستكت</a>
-      <a class="footer-link" href="../youtube/">قناة يوتيوب</a>
-      <a class="footer-link" href="../income/">إزاي تزود دخلك</a>
-      <a class="footer-link" href="../privacy/">سياسة الخصوصية</a>
-      <a class="footer-link" href="../terms/">شروط الاستخدام</a>
+      <a class="footer-link" href="/instinct/">برومبتات إنستكت</a>
+      <a class="footer-link" href="/youtube/">قناة يوتيوب</a>
+      <a class="footer-link" href="/income/">إزاي تزود دخلك</a>
+      <a class="footer-link" href="/privacy/">سياسة الخصوصية</a>
+      <a class="footer-link" href="/terms/">شروط الاستخدام</a>
     </span>
   </div>
   <div class="wrap footer-legal"><p class="footer-copy">© 2026 برومبتي — جميع الحقوق محفوظة. المحتوى ممنوع نقله أو إعادة نشره بدون إذن.</p></div>
 </footer>
-<script src="../assets/pages.js" defer></script>
+<script src="/assets/pages.js" defer></script>
 </body>
 </html>

@@ -7,7 +7,7 @@
 <title>برومبت هوك الفيديو: خمس بدايات لأول 3 ثواني | برومبتي</title>
 <meta name="description" content="برومبت عربي يكتب خمس بدايات مختلفة لأول 3 ثواني من نفس الفيديو، كل واحدة بأسلوب مختلف، عشان تختبر أنهي واحدة بتوقف الناس.">
 <link rel="canonical" href="https://prompti.pages.dev/prompts/video/video-hook-variants">
-<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="برومبتي">
 <meta property="og:locale" content="ar_EG">
@@ -19,9 +19,9 @@
 <meta name="twitter:title" content="برومبت هوك الفيديو: خمس بدايات لأول 3 ثواني | برومبتي">
 <meta name="twitter:description" content="برومبت عربي يكتب خمس بدايات مختلفة لأول 3 ثواني من نفس الفيديو، كل واحدة بأسلوب مختلف، عشان تختبر أنهي واحدة بتوقف الناس.">
 <meta name="twitter:image" content="https://prompti.pages.dev/assets/og-image.png">
-<link rel="stylesheet" href="../../assets/fonts.css">
-<link rel="stylesheet" href="../../assets/styles.css">
-<link rel="stylesheet" href="../../assets/pages.css">
+<link rel="stylesheet" href="/assets/fonts.css">
+<link rel="stylesheet" href="/assets/styles.css">
+<link rel="stylesheet" href="/assets/pages.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "برومبت هوك الفيديو بالعربي", "description": "برومبت عربي يكتب خمس بدايات مختلفة لأول 3 ثواني من نفس الفيديو، كل واحدة بأسلوب مختلف، عشان تختبر أنهي واحدة بتوقف الناس.", "inLanguage": "ar", "url": "https://prompti.pages.dev/prompts/video/video-hook-variants", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://prompti.pages.dev/prompts/video/video-hook-variants"}, "datePublished": "2026-12-10", "dateModified": "2026-12-10", "author": {"@type": "Organization", "name": "برومبتي", "url": "https://prompti.pages.dev/"}, "publisher": {"@type": "Organization", "name": "برومبتي", "url": "https://prompti.pages.dev/"}, "isPartOf": {"@type": "WebSite", "name": "برومبتي", "url": "https://prompti.pages.dev/"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://prompti.pages.dev/"}, {"@type": "ListItem", "position": 2, "name": "برومبتات فيديو", "item": "https://prompti.pages.dev/prompts/video/"}, {"@type": "ListItem", "position": 3, "name": "برومبت هوك الفيديو بالعربي", "item": "https://prompti.pages.dev/prompts/video/video-hook-variants"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "ليه 8 كلمات بالكتير؟", "acceptedAnswer": {"@type": "Answer", "text": "لأن الثلاث ثواني بتاخد 8 لـ12 كلمة بالكتير. أي زيادة معناها إن الجملة هتتقطع."}}, {"@type": "Question", "name": "ينفع استخدمه في إعلان مدفوع؟", "acceptedAnswer": {"@type": "Answer", "text": "أيوه، والهوك هنا أهم من الإعلان العادي لأن التخطي أسرع. جرّب الخمسة بميزانية صغيرة لكل واحد."}}, {"@type": "Question", "name": "البداية اللي فيها رقم دايماً أحسن؟", "acceptedAnswer": {"@type": "Answer", "text": "مش دايماً. الرقم بيشتغل لما يكون مفاجئ وصادق. لو الرقم عادي، بداية السؤال أو الاعتراف بتغلب."}}, {"@type": "Question", "name": "لازم أصوّر الخمسة؟", "acceptedAnswer": {"@type": "Answer", "text": "مش لازم. جرّبهم كتعليق صوتي على نفس اللقطة، وشوف أنهي واحدة خلت الناس تكمل للمشاهدة."}}]}</script>
@@ -30,26 +30,26 @@
 <div class="bg" aria-hidden="true"><span class="bg-glow bg-glow-a"></span><span class="bg-glow bg-glow-b"></span><span class="bg-grid"></span></div>
 <header class="site-header">
   <div class="wrap header-inner">
-    <a class="brand" href="../../" aria-label="الصفحة الرئيسية">
+    <a class="brand" href="/" aria-label="الصفحة الرئيسية">
       <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7.5A2.5 2.5 0 0 1 6.5 5h4.2c.8 0 1.6.3 2.2.9l.6.6c.6.6 1.4.9 2.2.9h2.8A2.5 2.5 0 0 1 21 9.9v7.6A2.5 2.5 0 0 1 18.5 20h-12A2.5 2.5 0 0 1 4 17.5v-10Z"/><path d="M8.5 13.5h7M8.5 16h4"/></svg></span>
       <span class="brand-name">برومبتي</span>
     </a>
     <nav class="top-nav" aria-label="أقسام الموقع">
-      <a href="../../">المكتبة</a>
-      <a href="../../tasks/">مهام جاهزة</a>
-      <a href="../../tools/">أدوات</a>
-      <a href="../../../ai-tools/">أدوات الذكاء الاصطناعي</a>
-      <a href="../../instinct/">برومبتات إنستكت</a>
-      <a href="../../youtube/">قناة يوتيوب</a>
-      <a href="../../courses/">كورسات مجانية</a>
-      <a href="../../content-guide/">دليل المحتوى</a>
-      <a href="../../courses/programming-security/">برمجة وأمن</a>
-      <a href="../../income/">إزاي تزود دخلك</a>
+      <a href="/">المكتبة</a>
+      <a href="/tasks/">مهام جاهزة</a>
+      <a href="/tools/">أدوات</a>
+      <a href="/ai-tools/">أدوات الذكاء الاصطناعي</a>
+      <a href="/instinct/">برومبتات إنستكت</a>
+      <a href="/youtube/">قناة يوتيوب</a>
+      <a href="/courses/">كورسات مجانية</a>
+      <a href="/content-guide/">دليل المحتوى</a>
+      <a href="/courses/programming-security/">برمجة وأمن</a>
+      <a href="/income/">إزاي تزود دخلك</a>
     </nav>
   </div>
 </header>
 <main class="wrap page">
-  <nav class="crumbs" aria-label="مسار التنقل"><a href="../../">الرئيسية</a><span>/</span><a href="./">برومبتات فيديو</a><span>/</span><span>خمس بدايات لنفس الفيديو</span></nav>
+  <nav class="crumbs" aria-label="مسار التنقل"><a href="/">الرئيسية</a><span>/</span><a href="/prompts/video/">برومبتات فيديو</a><span>/</span><span>خمس بدايات لنفس الفيديو</span></nav>
   <h1 class="page-title">برومبت هوك الفيديو بالعربي</h1>
   <p class="page-lede">أول 3 ثواني هي اللي بتحدد إذا كان الفيديو هيتشاف ولا هيتخطى. البرومبت ده بيديك خمس بدايات بأسلوبين مختلفين، تختبر بيهم بدل ما تخمّن.</p>
   <div class="facts"><div><span>القسم</span><b>فيديو</b></div><div><span>المناسب لـ</span><b>ريلز، تيك توك، شورتس، مقدمة إعلان</b></div><div><span>الناتج</span><b>5 بدايات كل واحدة 8 كلمات كحد أقصى، بنبرات مختلفة</b></div></div>
@@ -93,7 +93,7 @@ Output: a table with the opening, the first shot idea, and who it works best for
   </section>
   <section class="callout">
     <h2>برومبتات قريبة</h2>
-    <ul class="related"><li><a href="./">كل برومبتات الفيديو</a></li><li><a href="video-reel-script">برومبت سكربت ريل 30 ثانية</a></li><li><a href="video-hook-variants">خمس بدايات لنفس الفيديو (من المكتبة)</a></li><li><a href="video-60s-product">برومبت فيديو منتج 60 ثانية</a></li></ul>
+    <ul class="related"><li><a href="/prompts/video/">كل برومبتات الفيديو</a></li><li><a href="/prompts/video/video-reel-script">برومبت سكربت ريل 30 ثانية</a></li><li><a href="/prompts/video/video-hook-variants">خمس بدايات لنفس الفيديو (من المكتبة)</a></li><li><a href="/prompts/video/video-60s-product">برومبت فيديو منتج 60 ثانية</a></li></ul>
   </section>
   <p class="updated">آخر تحديث للصفحة: 10 ديسمبر 2026</p>
 </main>
@@ -104,15 +104,15 @@ Output: a table with the opening, the first shot idea, and who it works best for
     <span class="footer-links">
       <a class="footer-link" href="https://t.me/prompti_ar" target="_blank" rel="noopener">قناة تليجرام</a>
       <a class="footer-link" href="https://t.me/prompti_ar_bot" target="_blank" rel="noopener">بوت تليجرام</a>
-      <a class="footer-link" href="../../instinct/">برومبتات إنستكت</a>
-      <a class="footer-link" href="../../youtube/">قناة يوتيوب</a>
-      <a class="footer-link" href="../../income/">إزاي تزود دخلك</a>
-      <a class="footer-link" href="../../privacy/">سياسة الخصوصية</a>
-      <a class="footer-link" href="../../terms/">شروط الاستخدام</a>
+      <a class="footer-link" href="/instinct/">برومبتات إنستكت</a>
+      <a class="footer-link" href="/youtube/">قناة يوتيوب</a>
+      <a class="footer-link" href="/income/">إزاي تزود دخلك</a>
+      <a class="footer-link" href="/privacy/">سياسة الخصوصية</a>
+      <a class="footer-link" href="/terms/">شروط الاستخدام</a>
     </span>
   </div>
   <div class="wrap footer-legal"><p class="footer-copy">© 2026 برومبتي — جميع الحقوق محفوظة. المحتوى ممنوع نقله أو إعادة نشره بدون إذن.</p></div>
 </footer>
-<script src="../../assets/pages.js" defer></script>
+<script src="/assets/pages.js" defer></script>
 </body>
 </html>

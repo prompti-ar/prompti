@@ -7,8 +7,8 @@
 <title>مونتاج فيديوهات قصيرة كشغل من البيت | برومبتي</title>
 <meta name="description" content="مسار مونتاج الفيديوهات القصيرة: لمين ينفع، إيه اللي هتسلّمه، إزاي تسعّره، الأخطاء اللي بتخسّرك العميل، و3 برومبتات من المكتبة.">
 <link rel="canonical" href="https://prompti.pages.dev/income/short-video">
-<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-<link rel="sitemap" type="application/xml" title="sitemap" href="../sitemap.xml">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="sitemap" type="application/xml" title="sitemap" href="/sitemap.xml">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="برومبتي">
 <meta property="og:locale" content="ar_EG">
@@ -25,9 +25,9 @@
 <meta name="twitter:title" content="مونتاج فيديوهات قصيرة كشغل من البيت | برومبتي">
 <meta name="twitter:description" content="مسار مونتاج الفيديوهات القصيرة: لمين ينفع، إيه اللي هتسلّمه، إزاي تسعّره، الأخطاء اللي بتخسّرك العميل، و3 برومبتات من المكتبة.">
 <meta name="twitter:image" content="https://prompti.pages.dev/assets/og-image.png">
-<link rel="stylesheet" href="../assets/fonts.css">
-<link rel="stylesheet" href="../assets/styles.css">
-<link rel="stylesheet" href="../assets/pages.css">
+<link rel="stylesheet" href="/assets/fonts.css">
+<link rel="stylesheet" href="/assets/styles.css">
+<link rel="stylesheet" href="/assets/pages.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "مونتاج فيديوهات قصيرة كشغل من البيت | برومبتي", "description": "مسار مونتاج الفيديوهات القصيرة: لمين ينفع، إيه اللي هتسلّمه، إزاي تسعّره، الأخطاء اللي بتخسّرك العميل، و3 برومبتات من المكتبة.", "inLanguage": "ar", "url": "https://prompti.pages.dev/income/short-video", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://prompti.pages.dev/income/short-video"}, "datePublished": "2026-12-10", "dateModified": "2026-12-10", "author": {"@type": "Organization", "name": "برومبتي", "url": "https://prompti.pages.dev/"}, "publisher": {"@type": "Organization", "name": "برومبتي", "url": "https://prompti.pages.dev/"}, "isPartOf": {"@type": "WebSite", "name": "برومبتي", "url": "https://prompti.pages.dev/"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://prompti.pages.dev/"}, {"@type": "ListItem", "position": 2, "name": "إزاي تزود دخلك", "item": "https://prompti.pages.dev/income/"}, {"@type": "ListItem", "position": 3, "name": "مونتاج فيديوهات قصيرة", "item": "https://prompti.pages.dev/income/short-video"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "محتاج كاميرا أو استوديو؟", "acceptedAnswer": {"@type": "Answer", "text": "لأ. موبايل بيصوّر كويس كفاية للريلز. اللي بيفرق في الشغل ده القطع والترجمة والصوت، مش الكاميرا."}}, {"@type": "Question", "name": "أشتغل على فيديو حد تاني؟", "acceptedAnswer": {"@type": "Answer", "text": "أيوه، وبإذنه. اسأل قبل ما تنزّل أي فيديو على حسابك، ولو مش موافق اعرضه في ملف خاص مش منشور."}}, {"@type": "Question", "name": "أتعلم مونتاج فين؟", "acceptedAnswer": {"@type": "Answer", "text": "ابدأ بأداة مونتاج مجانية على الموبايل أو اللابتوب، واتعلم 3 حاجات بس: القطع، الترجمة على الشاشة، وتظبيط الصوت. الباقي بييجي بالشغل."}}, {"@type": "Question", "name": "الطلب موجود فعلًا؟", "acceptedAnswer": {"@type": "Answer", "text": "وقت ما اتكتبت الصفحة دي كان فيه مشروعين مونتاج مفتوحين على مستقل، يعني الطلب موجود، بس بيطلب سرعة وسعر قليل."}}]}</script>
@@ -35,26 +35,26 @@
 <div class="bg" aria-hidden="true"><span class="bg-glow bg-glow-a"></span><span class="bg-glow bg-glow-b"></span><span class="bg-grid"></span></div>
 <header class="site-header">
   <div class="wrap header-inner">
-    <a class="brand" href="../" aria-label="برومبتي — الصفحة الرئيسية">
+    <a class="brand" href="/" aria-label="برومبتي — الصفحة الرئيسية">
       <span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7.5A2.5 2.5 0 0 1 6.5 5h4.2c.8 0 1.6.3 2.2.9l.6.6c.6.6 1.4.9 2.2.9h2.8A2.5 2.5 0 0 1 21 9.9v7.6A2.5 2.5 0 0 1 18.5 20h-12A2.5 2.5 0 0 1 4 17.5v-10Z"/><path d="M8.5 13.5h7M8.5 16h4"/></svg></span>
       <span class="brand-name">برومبتي</span>
     </a>
     <nav class="top-nav" aria-label="أقسام الموقع">
-      <a href=".././">المكتبة</a>
-      <a href="../tasks/">مهام جاهزة</a>
-      <a href="../tools/">أدوات</a>
-      <a href="../../ai-tools/">أدوات الذكاء الاصطناعي</a>
-      <a href="../instinct/">برومبتات إنستكت</a>
-      <a href="../youtube/">قناة يوتيوب</a>
-      <a href="../courses/">كورسات مجانية</a>
-      <a href="../content-guide/">دليل المحتوى</a>
-      <a href="../courses/programming-security/">برمجة وأمن</a>
-      <a href="../income/">إزاي تزود دخلك</a>
+      <a href="/">المكتبة</a>
+      <a href="/tasks/">مهام جاهزة</a>
+      <a href="/tools/">أدوات</a>
+      <a href="/ai-tools/">أدوات الذكاء الاصطناعي</a>
+      <a href="/instinct/">برومبتات إنستكت</a>
+      <a href="/youtube/">قناة يوتيوب</a>
+      <a href="/courses/">كورسات مجانية</a>
+      <a href="/content-guide/">دليل المحتوى</a>
+      <a href="/courses/programming-security/">برمجة وأمن</a>
+      <a href="/income/">إزاي تزود دخلك</a>
     </nav>
   </div>
 </header>
 <main class="wrap page">
-  <nav class="crumbs" aria-label="مسار التنقل"><a href="../">الرئيسية</a><span>/</span><a href="./">إزاي تزود دخلك</a><span>/</span><span>مونتاج فيديوهات قصيرة</span></nav>
+  <nav class="crumbs" aria-label="مسار التنقل"><a href="/">الرئيسية</a><span>/</span><a href="/income/">إزاي تزود دخلك</a><span>/</span><span>مونتاج فيديوهات قصيرة</span></nav>
   <h1 class="page-title">مونتاج فيديوهات قصيرة</h1>
   <p class="page-lede">الشغل ده بيدفع فيه ناس عندها محتوى مصوّر ومش عارفة تقطعه. مش محتاج كاميرا ولا استوديو، محتاج موبايل بيصوّر كويس ووقت تقعد على المونتاج.</p>
   <div class="facts"><div><span>القسم</span><b>فيديو</b></div><div><span>إيه اللي هتسلّمه</span><b>3 ريلز 15–30 ثانية، عمودية، بترجمة على الشاشة وصوت مضبوط</b></div><div><span>أول خطوة النهارده</span><b>3 ريلز لنفسك يبقوا شغلك اللي بتوريه</b></div></div>
@@ -101,7 +101,7 @@
 
   <section class="callout">
     <h2>3 برومبتات من المكتبة تساعدك في الشغل ده</h2>
-    <ul><li><a href="../prompts/video/#video-edit-plan">خطة مونتاج لريل سريع</a>. بيعطيك ترتيب القطع والإيقاع قبل ما تفتح برنامج المونتاج، وده بيوفر وقت كبير.</li><li><a href="../prompts/video/#video-cut-long">اختيار مقاطع قصيرة من فيديو طويل</a>. ده نص الشغل في المسار ده: تختار اللحظة الصح من فيديو 20 دقيقة.</li><li><a href="../prompts/video/#video-vertical-crop">تحويل فيديو أفقي إلى عمودي</a>. أغلب اللي هيجي لك فيديو أفقي، وده أول حاجة هتعملها.</li></ul>
+    <ul><li><a href="/prompts/video/#video-edit-plan">خطة مونتاج لريل سريع</a>. بيعطيك ترتيب القطع والإيقاع قبل ما تفتح برنامج المونتاج، وده بيوفر وقت كبير.</li><li><a href="/prompts/video/#video-cut-long">اختيار مقاطع قصيرة من فيديو طويل</a>. ده نص الشغل في المسار ده: تختار اللحظة الصح من فيديو 20 دقيقة.</li><li><a href="/prompts/video/#video-vertical-crop">تحويل فيديو أفقي إلى عمودي</a>. أغلب اللي هيجي لك فيديو أفقي، وده أول حاجة هتعملها.</li></ul>
   </section>
 
   <section class="step">
@@ -116,7 +116,7 @@
 
   <section class="callout">
     <h2>مسارات تانية</h2>
-    <ul class="related"><li><a href="social-posts">تصميم بوستات سوشيال ميديا</a></li><li><a href="product-photos">تحسين صور المنتجات</a></li><li><a href="./">كل القسم: إزاي تزود دخلك</a></li><li><a href="../prompts/video/">قسم برومبتات الفيديو في المكتبة</a></li></ul>
+    <ul class="related"><li><a href="/income/social-posts">تصميم بوستات سوشيال ميديا</a></li><li><a href="/income/product-photos">تحسين صور المنتجات</a></li><li><a href="/income/">كل القسم: إزاي تزود دخلك</a></li><li><a href="/prompts/video/">قسم برومبتات الفيديو في المكتبة</a></li></ul>
   </section>
   <p class="updated">آخر تحديث للصفحة: 10 ديسمبر 2026</p>
 </main>
@@ -127,15 +127,15 @@
     <span class="footer-links">
       <a class="footer-link" href="https://t.me/prompti_ar" target="_blank" rel="noopener">قناة تليجرام</a>
       <a class="footer-link" href="https://t.me/prompti_ar_bot" target="_blank" rel="noopener">بوت تليجرام</a>
-      <a class="footer-link" href="../instinct/">برومبتات إنستكت</a>
-      <a class="footer-link" href="../youtube/">قناة يوتيوب</a>
-      <a class="footer-link" href="../income/">إزاي تزود دخلك</a>
-      <a class="footer-link" href="../privacy/">سياسة الخصوصية</a>
-      <a class="footer-link" href="../terms/">شروط الاستخدام</a>
+      <a class="footer-link" href="/instinct/">برومبتات إنستكت</a>
+      <a class="footer-link" href="/youtube/">قناة يوتيوب</a>
+      <a class="footer-link" href="/income/">إزاي تزود دخلك</a>
+      <a class="footer-link" href="/privacy/">سياسة الخصوصية</a>
+      <a class="footer-link" href="/terms/">شروط الاستخدام</a>
     </span>
   </div>
   <div class="wrap footer-legal"><p class="footer-copy">© 2026 برومبتي — جميع الحقوق محفوظة. المحتوى ممنوع نقله أو إعادة نشره بدون إذن.</p></div>
 </footer>
-<script src="../assets/pages.js" defer></script>
+<script src="/assets/pages.js" defer></script>
 </body>
 </html>

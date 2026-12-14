@@ -7,7 +7,7 @@
 <title>برومبت دليل مراجعة من ملاحظاتك بالعربي | برومبتي</title>
 <meta name="description" content="برومبت عربي يحوّل ملاحظاتك لدليل مراجعة مرتب بالأهم، بجدول مصطلحات وأرقام، وعلامة على الأجزاء الناقصة في ملاحظاتك.">
 <link rel="canonical" href="https://prompti.pages.dev/prompts/study/study-study-guide">
-<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="برومبتي">
 <meta property="og:locale" content="ar_EG">
@@ -19,9 +19,9 @@
 <meta name="twitter:title" content="برومبت دليل مراجعة من ملاحظاتك بالعربي | برومبتي">
 <meta name="twitter:description" content="برومبت عربي يحوّل ملاحظاتك لدليل مراجعة مرتب بالأهم، بجدول مصطلحات وأرقام، وعلامة على الأجزاء الناقصة في ملاحظاتك.">
 <meta name="twitter:image" content="https://prompti.pages.dev/assets/og-image.png">
-<link rel="stylesheet" href="../../assets/fonts.css">
-<link rel="stylesheet" href="../../assets/styles.css">
-<link rel="stylesheet" href="../../assets/pages.css">
+<link rel="stylesheet" href="/assets/fonts.css">
+<link rel="stylesheet" href="/assets/styles.css">
+<link rel="stylesheet" href="/assets/pages.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "برومبت دليل مراجعة من ملاحظاتك", "description": "برومبت عربي يحوّل ملاحظاتك لدليل مراجعة مرتب بالأهم، بجدول مصطلحات وأرقام، وعلامة على الأجزاء الناقصة في ملاحظاتك.", "inLanguage": "ar", "url": "https://prompti.pages.dev/prompts/study/study-study-guide", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://prompti.pages.dev/prompts/study/study-study-guide"}, "datePublished": "2026-12-10", "dateModified": "2026-12-10", "author": {"@type": "Organization", "name": "برومبتي", "url": "https://prompti.pages.dev/"}, "publisher": {"@type": "Organization", "name": "برومبتي", "url": "https://prompti.pages.dev/"}, "isPartOf": {"@type": "WebSite", "name": "برومبتي", "url": "https://prompti.pages.dev/"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://prompti.pages.dev/"}, {"@type": "ListItem", "position": 2, "name": "برومبتات تعليم ودراسة", "item": "https://prompti.pages.dev/prompts/study/"}, {"@type": "ListItem", "position": 3, "name": "برومبت دليل مراجعة من ملاحظاتك", "item": "https://prompti.pages.dev/prompts/study/study-study-guide"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "البرومبت بيضيف معلومات من بره؟", "acceptedAnswer": {"@type": "Answer", "text": "لأ، البرومبت بيمنع إضافة معلومات جديدة. أي حاجة مش في ملاحظاتك بتتعلّم كناقصة، مش بتتكمل من معرفة عامة."}}, {"@type": "Question", "name": "ينفع لشرائح المحاضرة؟", "acceptedAnswer": {"@type": "Answer", "text": "أيوه، الصق نص الشرائح. لو الشرائح صور، حوّلها نص الأول أو اكتب النقاط اللي فيها."}}, {"@type": "Question", "name": "لو ملاحظاتي قليلة؟", "acceptedAnswer": {"@type": "Answer", "text": "هيقولك إنها ناقصة وهيديك دليل على اللي موجود. ساعتها كمّل من الكتاب ورجّع شغّل البرومبت تاني."}}, {"@type": "Question", "name": "ينفع لمراجعة لغة؟", "acceptedAnswer": {"@type": "Answer", "text": "أيوه، بس بدّل جدول المصطلحات بجدول كلمات ومعانيها وأمثلة جمل. نفس الهيكل بمحتوى مختلف."}}]}</script>
@@ -30,26 +30,26 @@
 <div class="bg" aria-hidden="true"><span class="bg-glow bg-glow-a"></span><span class="bg-glow bg-glow-b"></span><span class="bg-grid"></span></div>
 <header class="site-header">
   <div class="wrap header-inner">
-    <a class="brand" href="../../" aria-label="الصفحة الرئيسية">
+    <a class="brand" href="/" aria-label="الصفحة الرئيسية">
       <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7.5A2.5 2.5 0 0 1 6.5 5h4.2c.8 0 1.6.3 2.2.9l.6.6c.6.6 1.4.9 2.2.9h2.8A2.5 2.5 0 0 1 21 9.9v7.6A2.5 2.5 0 0 1 18.5 20h-12A2.5 2.5 0 0 1 4 17.5v-10Z"/><path d="M8.5 13.5h7M8.5 16h4"/></svg></span>
       <span class="brand-name">برومبتي</span>
     </a>
     <nav class="top-nav" aria-label="أقسام الموقع">
-      <a href="../../">المكتبة</a>
-      <a href="../../tasks/">مهام جاهزة</a>
-      <a href="../../tools/">أدوات</a>
-      <a href="../../../ai-tools/">أدوات الذكاء الاصطناعي</a>
-      <a href="../../instinct/">برومبتات إنستكت</a>
-      <a href="../../youtube/">قناة يوتيوب</a>
-      <a href="../../courses/">كورسات مجانية</a>
-      <a href="../../content-guide/">دليل المحتوى</a>
-      <a href="../../courses/programming-security/">برمجة وأمن</a>
-      <a href="../../income/">إزاي تزود دخلك</a>
+      <a href="/">المكتبة</a>
+      <a href="/tasks/">مهام جاهزة</a>
+      <a href="/tools/">أدوات</a>
+      <a href="/ai-tools/">أدوات الذكاء الاصطناعي</a>
+      <a href="/instinct/">برومبتات إنستكت</a>
+      <a href="/youtube/">قناة يوتيوب</a>
+      <a href="/courses/">كورسات مجانية</a>
+      <a href="/content-guide/">دليل المحتوى</a>
+      <a href="/courses/programming-security/">برمجة وأمن</a>
+      <a href="/income/">إزاي تزود دخلك</a>
     </nav>
   </div>
 </header>
 <main class="wrap page">
-  <nav class="crumbs" aria-label="مسار التنقل"><a href="../../">الرئيسية</a><span>/</span><a href="./">برومبتات تعليم ودراسة</a><span>/</span><span>دليل مراجعة من ملاحظاتك</span></nav>
+  <nav class="crumbs" aria-label="مسار التنقل"><a href="/">الرئيسية</a><span>/</span><a href="/prompts/study/">برومبتات تعليم ودراسة</a><span>/</span><span>دليل مراجعة من ملاحظاتك</span></nav>
   <h1 class="page-title">برومبت دليل مراجعة من ملاحظاتك</h1>
   <p class="page-lede">المراجعة من الكتاب كله بتضيّع الوقت في حاجات مش هتتسأل. البرومبت ده بيبني دليل من ملاحظاتك أنت، ومرتّب على أساس تكرار الفكرة وأهميتها.</p>
   <div class="facts"><div><span>القسم</span><b>تعليم ودراسة</b></div><div><span>المناسب لـ</span><b>امتحانات، مراجعة قبل محاضرة، تحضير شرح</b></div><div><span>الناتج</span><b>دليل مرتّب بالأهم + جدول مصطلحات + الأجزاء الناقصة</b></div></div>
@@ -97,7 +97,7 @@ Output: the guide, the terms table, the ten questions, and the gap list.</pre>
   </section>
   <section class="callout">
     <h2>برومبتات قريبة</h2>
-    <ul class="related"><li><a href="./">كل برومبتات التعليم والدراسة</a></li><li><a href="study-book-summary">برومبت تلخيص كتاب بالعربي</a></li><li><a href="./#study-concept-map">خريطة مفاهيم للموضوع</a></li><li><a href="./#study-notes-questions">من الملاحظات لأسئلة</a></li></ul>
+    <ul class="related"><li><a href="/prompts/study/">كل برومبتات التعليم والدراسة</a></li><li><a href="/prompts/study/study-book-summary">برومبت تلخيص كتاب بالعربي</a></li><li><a href="/prompts/study/#study-concept-map">خريطة مفاهيم للموضوع</a></li><li><a href="/prompts/study/#study-notes-questions">من الملاحظات لأسئلة</a></li></ul>
   </section>
   <p class="updated">آخر تحديث للصفحة: 10 ديسمبر 2026</p>
 </main>
@@ -108,15 +108,15 @@ Output: the guide, the terms table, the ten questions, and the gap list.</pre>
     <span class="footer-links">
       <a class="footer-link" href="https://t.me/prompti_ar" target="_blank" rel="noopener">قناة تليجرام</a>
       <a class="footer-link" href="https://t.me/prompti_ar_bot" target="_blank" rel="noopener">بوت تليجرام</a>
-      <a class="footer-link" href="../../instinct/">برومبتات إنستكت</a>
-      <a class="footer-link" href="../../youtube/">قناة يوتيوب</a>
-      <a class="footer-link" href="../../income/">إزاي تزود دخلك</a>
-      <a class="footer-link" href="../../privacy/">سياسة الخصوصية</a>
-      <a class="footer-link" href="../../terms/">شروط الاستخدام</a>
+      <a class="footer-link" href="/instinct/">برومبتات إنستكت</a>
+      <a class="footer-link" href="/youtube/">قناة يوتيوب</a>
+      <a class="footer-link" href="/income/">إزاي تزود دخلك</a>
+      <a class="footer-link" href="/privacy/">سياسة الخصوصية</a>
+      <a class="footer-link" href="/terms/">شروط الاستخدام</a>
     </span>
   </div>
   <div class="wrap footer-legal"><p class="footer-copy">© 2026 برومبتي — جميع الحقوق محفوظة. المحتوى ممنوع نقله أو إعادة نشره بدون إذن.</p></div>
 </footer>
-<script src="../../assets/pages.js" defer></script>
+<script src="/assets/pages.js" defer></script>
 </body>
 </html>
