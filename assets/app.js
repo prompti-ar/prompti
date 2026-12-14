@@ -583,7 +583,7 @@
     var label = state.section === "all" ? "كل الأقسام" : (secById[state.section] ? secById[state.section].ar : "");
     var q = state.q.trim();
     meta.textContent = (fuzzy && q ? 'مفيش تطابق كامل لـ"' + q + '" — دي أقرب نتائج. ' : "") +
-      "بتشوف " + Math.min(state.shown, matches.length) + " من " + matches.length +
+      "ظاهر " + Math.min(state.shown, matches.length) + " من " + matches.length +
       (state.section === "all" ? " برومبت في كل الأقسام" : " برومبت في " + label) +
       (q ? ' · بحث: "' + q + '"' : "");
 
