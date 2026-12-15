@@ -315,7 +315,7 @@
       : (canonical && canonical.href ? canonical.href : "");
     if (!pageUrl) pageUrl = "https://prompti.pages.dev/";
 
-    var shareText = "481 برومبت عربي جاهز للنسخ، مجاني وبدون تسجيل:";
+    var shareText = "531 برومبت عربي جاهز للنسخ، مجاني وبدون تسجيل:";
     var shareMsg = shareText + " " + pageUrl;
 
     var wa = document.getElementById("shareWa");
@@ -777,9 +777,10 @@
   var statCount = document.getElementById("statCount");
   var statSections = document.getElementById("statSections");
   var statBadge = document.getElementById("statBadge");
-  if (statCount) statCount.textContent = prompts.length;
+  var totalCount = cfg.totalPrompts || prompts.length;
+  if (statCount) statCount.textContent = totalCount;
   if (statSections) statSections.textContent = sections.length;
-  if (statBadge) statBadge.textContent = prompts.length;
+  if (statBadge) statBadge.textContent = totalCount;
 
   /* ---------- تشغيل ---------- */
   prompts.forEach(function (p, i) { p._n = i + 1; });
