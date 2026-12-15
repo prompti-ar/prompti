@@ -777,10 +777,9 @@
   var statCount = document.getElementById("statCount");
   var statSections = document.getElementById("statSections");
   var statBadge = document.getElementById("statBadge");
-  var totalCount = cfg.totalPrompts || prompts.length;
-  if (statCount) statCount.textContent = totalCount;
+  if (statCount) statCount.textContent = prompts.length;
   if (statSections) statSections.textContent = sections.length;
-  if (statBadge) statBadge.textContent = totalCount;
+  if (statBadge) statBadge.textContent = prompts.length;
 
   /* ---------- تشغيل ---------- */
   prompts.forEach(function (p, i) { p._n = i + 1; });
