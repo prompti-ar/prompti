@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#16130F">
+<title>قيّم الخدمة | برومبتي</title>
+<meta name="description" content="قيّم برومبتك المخصوص بعد ما استلمته. تقييمك بيظهر على الموقع بعد المراجعة.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://prompti.pages.dev/review/">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/fonts.css">
+<link rel="stylesheet" href="/assets/styles.css">
+<link rel="stylesheet" href="/assets/pages.css">
+<link rel="stylesheet" href="/assets/reviews.css">
+</head>
+<body>
+<div class="bg" aria-hidden="true"><span class="bg-glow bg-glow-a"></span><span class="bg-glow bg-glow-b"></span><span class="bg-grid"></span></div>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/" aria-label="الصفحة الرئيسية">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7.5A2.5 2.5 0 0 1 6.5 5h4.2c.8 0 1.6.3 2.2.9l.6.6c.6.6 1.4.9 2.2.9h2.8A2.5 2.5 0 0 1 21 9.9v7.6A2.5 2.5 0 0 1 18.5 20h-12A2.5 2.5 0 0 1 4 17.5v-10Z"/><path d="M8.5 13.5h7M8.5 16h4"/></svg></span>
+      <span class="brand-name">برومبتي</span>
+    </a>
+  </div>
+</header>
+<main class="wrap page">
+  <h1 class="page-title">قيّم الخدمة</h1>
+  <p class="page-lede">شكرًا إنك استلمت شغلك. التقييم بياخد دقيقة، وبيظهر على الموقع بعد المراجعة — من غير اسمك الكامل لو مش عايز.</p>
+
+  <div id="rvForm-wrap" class="step">
+    <form id="rvForm" novalidate>
+      <div class="field">
+        <span>تقييمك</span>
+        <div class="rv-stars" id="rvStars" role="radiogroup" aria-label="التقييم من ٥">
+          <button type="button" class="rv-pick" data-v="1" role="radio" aria-checked="false" aria-label="نجمة واحدة">★</button>
+          <button type="button" class="rv-pick" data-v="2" role="radio" aria-checked="false" aria-label="نجمتين">★</button>
+          <button type="button" class="rv-pick" data-v="3" role="radio" aria-checked="false" aria-label="٣ نجوم">★</button>
+          <button type="button" class="rv-pick" data-v="4" role="radio" aria-checked="false" aria-label="٤ نجوم">★</button>
+          <button type="button" class="rv-pick" data-v="5" role="radio" aria-checked="false" aria-label="٥ نجوم">★</button>
+        </div>
+      </div>
+      <label class="field">
+        <span>كلمة عن الشغل <em>(مطلوبة)</em></span>
+        <textarea id="rvText" rows="4" maxlength="400" placeholder="البرومبت ساعدك في إيه؟ وإيه اللي كان ممكن يبقى أحسن؟"></textarea>
+      </label>
+      <label class="field">
+        <span>اسمك اللي يظهر <em>(اختياري)</em></span>
+        <input id="rvName" type="text" maxlength="40" autocomplete="name" placeholder="اسمك الأول أو لقبك">
+      </label>
+      <p class="rv-err" id="rvErr" hidden></p>
+      <button class="btn-share" id="rvSend" type="submit">ابعت التقييم</button>
+    </form>
+  </div>
+
+  <div id="rvDone" class="step" hidden>
+    <h2>وصل التقييم، شكرًا.</h2>
+    <p class="step-why">بيظهر على الموقع بعد المراجعة. لو عندك أي حاجة تانية محتاجها، ابعت من فورم «اطلب برومبت».</p>
+  </div>
+
+  <div id="rvBad" class="step" hidden>
+    <h2>اللينك مش صالح</h2>
+    <p class="step-why">لينك التقييم بيشتغل مرة واحدة، وبيقف بعد أسبوع من التسليم. لو محتاج تقيّم شغل استلمته، كلّمنا وهنبعتلك لينك جديد.</p>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <span class="footer-brand">برومبتي</span>
+    <span class="footer-note">برومبتات عربية مجانية للنسخ</span>
+    <span class="footer-links">
+      <a class="footer-link" href="/privacy/">سياسة الخصوصية</a>
+      <a class="footer-link" href="/terms/">شروط الاستخدام</a>
+      <a class="footer-link" href="/pricing/">الأسعار</a>
+    </span>
+  </div>
+</footer>
+<script>
+(function () {
+  "use strict";
+  var params = new URLSearchParams(location.search);
+  var token = (params.get("t") || "").trim();
+  var formWrap = document.getElementById("rvForm-wrap");
+  var form = document.getElementById("rvForm");
+  var done = document.getElementById("rvDone");
+  var bad = document.getElementById("rvBad");
+  var err = document.getElementById("rvErr");
+  var send = document.getElementById("rvSend");
+  var value = 0;
+
+  if (!token) {
+    formWrap.hidden = true;
+    bad.hidden = false;
+    return;
+  }
+
+  Array.prototype.forEach.call(document.querySelectorAll(".rv-pick"), function (btn) {
+    btn.addEventListener("click", function () {
+      value = Number(btn.getAttribute("data-v"));
+      Array.prototype.forEach.call(document.querySelectorAll(".rv-pick"), function (b) {
+        var on = Number(b.getAttribute("data-v")) <= value;
+        b.classList.toggle("on", on);
+        b.setAttribute("aria-checked", String(Number(b.getAttribute("data-v")) === value));
+      });
+    });
+  });
+
+  function showErr(msg) {
+    err.textContent = msg;
+    err.hidden = false;
+  }
+
+  var messages = {
+    used_token: "التقييم اتسجل قبل كده باللينك ده.",
+    unknown_token: "اللينك مش معروف.",
+    expired_token: "اللينك انتهت مدته.",
+    short_text: "اكتب كلمة أطول شوية (٥ حروف على الأقل).",
+    bad_rating: "اختار عدد النجوم الأول.",
+    not_configured: "التقييمات مش مفعّلة على السيرفر لسه."
+  };
+
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    err.hidden = true;
+    var text = (document.getElementById("rvText").value || "").trim();
+    var name = (document.getElementById("rvName").value || "").trim();
+    if (!value) { showErr("اختار عدد النجوم الأول."); return; }
+    if (text.length < 5) { showErr("اكتب كلمة أطول شوية عن الشغل."); return; }
+    send.disabled = true;
+    send.textContent = "بيتبعت...";
+    fetch("/api/reviews", {
+      method: "POST",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify({ token: token, rating: value, text: text, name: name })
+    })
+      .then(function (r) { return r.json().then(function (d) { return { ok: r.ok, data: d }; }); })
+      .then(function (res) {
+        if (res.data && res.data.ok) {
+          formWrap.hidden = true;
+          done.hidden = false;
+          return;
+        }
+        send.disabled = false;
+        send.textContent = "ابعت التقييم";
+        var code = (res.data && res.data.error) || "";
+        if (code === "used_token" || code === "unknown_token" || code === "expired_token") {
+          formWrap.hidden = true;
+          bad.hidden = false;
+          return;
+        }
+        showErr(messages[code] || "حصلت مشكلة، جرّب تاني.");
+      })
+      .catch(function () {
+        send.disabled = false;
+        send.textContent = "ابعت التقييم";
+        showErr("مفيش اتصال. جرّب تاني بعد شوية.");
+      });
+  });
+})();
+</script>
+</body>
+</html>
