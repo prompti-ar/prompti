@@ -222,7 +222,8 @@
     var copyBtn = art.querySelector(".btn-copy");
     copyBtn.addEventListener("click", function () {
       var lang = art.dataset.lang;
-      copyText(lang === "en" ? p.en : p.ar).then(function (ok) {
+      var livePre = art.querySelector(lang === "en" ? ".p-en" : ".p-ar");
+      copyText(livePre ? livePre.textContent : (lang === "en" ? p.en : p.ar)).then(function (ok) {
         if (!ok) { showToast("مقدرتش أنسخ، حدد النص وانسخه يدوياً"); return; }
         copyBtn.classList.add("copied");
         copyBtn.querySelector("span").textContent = "تم النسخ";
@@ -240,6 +241,9 @@
       art.dataset.lang = toEn ? "en" : "ar";
       art.querySelector(".p-ar").hidden = toEn;
       art.querySelector(".p-en").hidden = !toEn;
+      Array.prototype.forEach.call(art.querySelectorAll(".cz"), function (pn) {
+        pn.hidden = pn.getAttribute("data-for") !== (toEn ? "en" : "ar");
+      });
       langBtn.textContent = toEn ? "عربي" : "English";
       langBtn.setAttribute("aria-pressed", toEn ? "true" : "false");
       var moreBtn = art.querySelector(".btn-more");
@@ -257,6 +261,13 @@
       art.classList.toggle("expanded", open);
       moreBtn.setAttribute("aria-expanded", open ? "true" : "false");
       moreBtn.textContent = open ? "تصغير" : "عرض البرومبت كامل";
+      if (open && window.PromptiCZ) {
+        window.PromptiCZ.attach(art.querySelector(".p-ar"), { lang: "ar" });
+        window.PromptiCZ.attach(art.querySelector(".p-en"), { lang: "en" });
+        Array.prototype.forEach.call(art.querySelectorAll(".cz"), function (pn) {
+          pn.hidden = pn.getAttribute("data-for") !== art.dataset.lang;
+        });
+      }
     });
 
     return art;
@@ -837,4 +848,19 @@
       Array.prototype.forEach.call(grid.children, queueOverflowCheck);
     });
   }
+
+  /* ---------- لينك بحث مباشر: /?q=كلمة ---------- */
+  (function queryFromUrl() {
+    var q = "";
+    try {
+      q = (new URLSearchParams(window.location.search).get("q") || "").trim();
+    } catch (e) { return; }
+    if (!q) return;
+    searchInput.value = q;
+    state.q = q;
+    state.shown = CHUNK;
+    render();
+    var lib = document.getElementById("library");
+    if (lib) setTimeout(function () { lib.scrollIntoView({ block: "start" }); }, 80);
+  })();
 })();
