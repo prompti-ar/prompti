@@ -262,3 +262,5 @@
   .cz-grid,.prompt .cz-grid{grid-template-columns:1fr}
 }
 .plan-note{margin:2px 0 0;font-size:12px;color:var(--dim)}
+.yt-card .czp{color:#C9A227;font-weight:600}
+.yt-card .czv{background:rgba(201,162,39,.24);color:#F6ECCB;border-radius:2px;padding:0 2px}
