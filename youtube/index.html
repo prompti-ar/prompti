@@ -226,32 +226,14 @@
       langBtn.setAttribute("aria-pressed", toEn ? "true" : "false");
       var cp = card.querySelector(".copy-btn");
       if (cp) cp.textContent = toEn ? "Copy" : "نسخ";
+      Array.prototype.forEach.call(card.querySelectorAll(".cz"), function (pn) {
+        pn.hidden = pn.getAttribute("data-for") !== (toEn ? "en" : "ar");
+      });
       return;
     }
-    var btn = e.target.closest(".copy-btn");
-    if (!btn) return;
-    var c = btn.closest(".yt-card");
-    var en = c.getAttribute("data-lang") === "en";
-    var pre = c.querySelector(en ? ".yt-en" : ".yt-ar");
-    var text = pre.textContent;
-    var label = en ? "Copy" : "نسخ";
-    var done = function () {
-      btn.textContent = en ? "Copied" : "تم النسخ";
-      btn.classList.add("copied");
-      setTimeout(function () { btn.textContent = label; btn.classList.remove("copied"); }, 1600);
-    };
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(done, function () { fallback(text, done); });
-    } else { fallback(text, done); }
   });
-  function fallback(text, done) {
-    var ta = document.createElement("textarea");
-    ta.value = text; ta.setAttribute("readonly", ""); ta.style.position = "fixed"; ta.style.opacity = "0";
-    document.body.appendChild(ta); ta.select();
-    try { document.execCommand("copy"); done(); } catch (err) {}
-    document.body.removeChild(ta);
-  }
 })();
 </script>
+<script src="../assets/pages.js" defer></script>
 </body>
 </html>
