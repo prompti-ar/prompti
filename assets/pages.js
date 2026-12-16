@@ -58,3 +58,114 @@
     fetch("https://abacus.jasoncameron.dev/hit/prompti-ahmad/" + key, { cache: "no-store" }).catch(function () {});
   } catch (e) {}
 })();
+
+/* ---------- تخصيص البرومبت: خانات + معاينة فورية ---------- */
+(function promptCustomize() {
+  "use strict";
+  var RE = /\[([^\[\]\n]{1,80})\]/g;
+  var uid = 0;
+
+  function esc(s) {
+    return String(s)
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
+  function keysOf(text) {
+    var out = [], seen = {}, m;
+    RE.lastIndex = 0;
+    while ((m = RE.exec(text))) {
+      var k = m[1];
+      if (!seen[k]) { seen[k] = 1; out.push(k); }
+    }
+    return out;
+  }
+
+  function attach(pre, opts) {
+    if (!pre || pre.getAttribute("data-cz") === "1") return null;
+    var original = pre.textContent || "";
+    var keys = keysOf(original);
+    if (!keys.length) return null;
+    pre.setAttribute("data-cz", "1");
+
+    var host = pre.closest(".pblock") || pre;
+    var panel = document.createElement("div");
+    panel.className = "cz";
+    if (opts && opts.lang) panel.setAttribute("data-for", opts.lang);
+
+    var id = "cz" + (++uid);
+    var html = '<div class="cz-head">' +
+      '<span class="cz-title">خصّص البرومبت</span>' +
+      '<span class="cz-hint">عدّل الخانات والنص بيتحدّث فورًا</span>' +
+      '<button class="cz-reset" type="button">مسح</button>' +
+      '</div><div class="cz-grid">';
+    keys.forEach(function (k, i) {
+      var parts = k.split("/").map(function (s) { return s.trim(); }).filter(Boolean);
+      var ph = parts.length > 1 ? parts[0] : "";
+      var fid = id + "-" + i;
+      html += '<label class="cz-f" for="' + fid + '">' +
+        '<span class="cz-l">' + esc(k) + '</span>' +
+        '<input class="cz-i" id="' + fid + '" type="text" autocomplete="off" spellcheck="false" data-k="' + esc(k) + '"' +
+        (ph ? ' placeholder="' + esc(ph) + '"' : "") + ">" +
+        "</label>";
+    });
+    html += "</div>";
+    panel.innerHTML = html;
+
+    host.parentNode.insertBefore(panel, host);
+
+    var inputs = panel.querySelectorAll(".cz-i");
+    var reset = panel.querySelector(".cz-reset");
+
+    function render() {
+      var vals = {}, filled = 0;
+      Array.prototype.forEach.call(inputs, function (inp) {
+        var v = inp.value.trim();
+        vals[inp.getAttribute("data-k")] = v;
+        if (v) filled++;
+      });
+      var out = "", last = 0, m;
+      RE.lastIndex = 0;
+      while ((m = RE.exec(original))) {
+        out += esc(original.slice(last, m.index));
+        var v2 = vals[m[1]];
+        out += v2 ? '<mark class="czv">' + esc(v2) + "</mark>" : '<mark class="czp">' + esc(m[0]) + "</mark>";
+        last = m.index + m[0].length;
+      }
+      out += esc(original.slice(last));
+      pre.innerHTML = out;
+      panel.classList.toggle("cz-filled", filled > 0);
+    }
+
+    panel.addEventListener("input", render);
+    panel.addEventListener("keydown", function (e) {
+      if (e.key === "Enter") e.preventDefault();
+    });
+    if (reset) {
+      reset.addEventListener("click", function () {
+        Array.prototype.forEach.call(inputs, function (inp) { inp.value = ""; });
+        render();
+        if (inputs[0]) inputs[0].focus();
+      });
+    }
+
+    render();
+    return panel;
+  }
+
+  window.PromptiCZ = { attach: attach };
+
+  function init() {
+    Array.prototype.forEach.call(document.querySelectorAll(".pblock-text"), function (pre) {
+      attach(pre, { lang: pre.getAttribute("dir") === "ltr" ? "en" : "ar" });
+    });
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", init);
+  } else {
+    init();
+  }
+})();
