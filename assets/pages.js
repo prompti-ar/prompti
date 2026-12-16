@@ -6,12 +6,18 @@
     if (!btn) return;
     var block = btn.closest(".pblock");
     var pre = block && block.querySelector(".pblock-text");
+    if (!pre) {
+      var card = btn.closest(".yt-card");
+      if (card) pre = card.querySelector(card.getAttribute("data-lang") === "en" ? ".yt-en" : ".yt-ar");
+    }
     if (!pre) return;
     var text = pre.textContent;
+    var isEn = pre.getAttribute("dir") === "ltr" || pre.classList.contains("yt-en");
+    var label = isEn ? "Copy" : "نسخ";
     var done = function () {
-      btn.textContent = "تم النسخ";
+      btn.textContent = isEn ? "Copied" : "تم النسخ";
       btn.classList.add("copied");
-      setTimeout(function () { btn.textContent = "نسخ"; btn.classList.remove("copied"); }, 1600);
+      setTimeout(function () { btn.textContent = label; btn.classList.remove("copied"); }, 1600);
     };
     if (navigator.clipboard && navigator.clipboard.writeText) {
       navigator.clipboard.writeText(text).then(done, function () { fallback(text, done); });
@@ -115,6 +121,7 @@
     panel.innerHTML = html;
 
     host.parentNode.insertBefore(panel, host);
+    if (pre.hidden) panel.hidden = true;
 
     var inputs = panel.querySelectorAll(".cz-i");
     var reset = panel.querySelector(".cz-reset");
