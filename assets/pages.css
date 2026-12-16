@@ -217,3 +217,47 @@
 .tool-fit span{color:var(--muted)}
 .tool-head .tool-name{max-width:70%}
 .see-also-block{margin:22px 0 0}
+/* ---------- تخصيص البرومبت: خانات + معاينة ---------- */
+.cz{
+  max-width:88ch;margin:0 0 10px;padding:13px 15px;
+  background:linear-gradient(180deg,rgba(237,228,211,.06),rgba(237,228,211,.015));
+  border:1px solid var(--line);border-radius:3px;
+}
+.cz[hidden]{display:none}
+.cz-head{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.cz-title{font-size:13px;font-weight:600;color:var(--text)}
+.cz-hint{font-size:11.5px;color:var(--dim)}
+.cz-reset{
+  margin-inline-start:auto;appearance:none;cursor:pointer;font:inherit;font-size:11.5px;
+  color:var(--muted);background:transparent;border:1px solid var(--line-strong);
+  border-radius:2px;padding:4px 11px;transition:all .15s ease;
+}
+.cz-reset:hover{color:var(--text);border-color:var(--text)}
+.cz-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px}
+.cz-f{display:flex;flex-direction:column;gap:5px;min-width:0}
+.cz-l{
+  font-size:11px;color:var(--dim);line-height:1.5;overflow:hidden;
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;
+}
+.cz-i{
+  font:inherit;font-size:13px;color:var(--text);background:rgba(0,0,0,.28);
+  border:1px solid var(--line-strong);border-radius:2px;padding:7px 9px;width:100%;
+}
+.cz-i:focus{outline:none;border-color:var(--accent);background:rgba(0,0,0,.42)}
+.cz-i::placeholder{color:#7C7466}
+.pblock-text mark,.prompt-text mark{background:none;color:inherit}
+.pblock-text .czp{color:#8A6D12;font-weight:600}
+.pblock-text .czv{background:#F0DFA0;color:#241F18;border-radius:2px;padding:0 2px;font-weight:600}
+.prompt-text .czp{color:#C9A227;font-weight:600}
+.prompt-text .czv{background:rgba(201,162,39,.24);color:#F6ECCB;border-radius:2px;padding:0 2px}
+.prompt .cz{max-width:none;margin:0 0 10px;padding:11px 12px;background:rgba(0,0,0,.22)}
+.prompt .cz-head{margin-bottom:8px}
+.prompt .cz-grid{grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.prompt .cz-i{font-size:12.5px;padding:6px 8px}
+@media (max-width:600px){
+  .cz{padding:12px}
+  .cz-grid,.prompt .cz-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+}
+@media (max-width:340px){
+  .cz-grid,.prompt .cz-grid{grid-template-columns:1fr}
+}
