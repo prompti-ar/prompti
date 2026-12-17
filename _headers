@@ -1,0 +1,7 @@
+# خطوط الموقع ثابتة ومش بتتغير، فالمتصفح يخزنها سنة
+/assets/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# ملفات بيانات البرومبتات: عشر دقايق كاش مع تحديث في الخلفية
+/data/*
+  Cache-Control: public, max-age=600, stale-while-revalidate=86400
