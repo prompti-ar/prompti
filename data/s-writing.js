@@ -64,8 +64,8 @@ window.PROMPTS.push(
     "posts",
     "stories"
   ],
-  "ar": "حوّل فكرة [الفكرة] إلى خطة محتوى لسبعة أيام على [المنصة].\nلكل يوم اكتب: نوع المنشور (نصي، صورة، فيديو قصير، قائمة، سؤال، قصة، إعادة نشر)، فكرة المنشور في سطر، وأول سطر من النص زي ما هيظهر للمتابع.\nكل منشور لازم يقف لوحده ويتفهم من غير سياق، وممنوع تكرر نفس الفكرة بصياغة مختلفة.\nفي النهاية اقترح ثلاث أفكار ستوري مرتبطة بنفس الفكرة.\nالأسلوب: [عامية مصرية / عربية فصحى مبسطة]، بدون مبالغة ولا وعود كبيرة.",
-  "en": "Turn the idea [IDEA] into a 7-day content plan for [PLATFORM].\nFor each day write: the post type (text, image, short video, list, question, story, repost), the post idea in one line, and the first line of copy as the follower will see it.\nEvery post must stand alone and make sense without context. Do not repeat the same idea in different wording.\nThen suggest three story ideas tied to the same theme.\nStyle: [Egyptian Arabic / simple modern standard Arabic], no hype, no big promises."
+  "ar": "حوّل فكرة [الفكرة] إلى خطة محتوى لسبعة أيام على [المنصة].\nلكل يوم اكتب: نوع المنشور (نصي، صورة، فيديو قصير، قائمة، سؤال، قصة، إعادة نشر)، فكرة المنشور في سطر، وأول سطر من النص زي ما هيظهر للمتابع.\nكل منشور لازم يقف لوحده ويتفهم من غير سياق، وممنوع تكرر نفس الفكرة بصياغة مختلفة.\nفي النهاية اقترح ثلاث أفكار ستوري مرتبطة بنفس الفكرة.\nالأسلوب: [عامية مصرية / عربية فصحى مبسطة]، بدون مبالغة ولا وعود كبيرة.\nمثال على شكل سطر اليوم: «اليوم ٣ — فيديو قصير — الفكرة: ٣ أخطاء بتخلي [الفكرة] متوصلش — أول سطر: جربت التلاتة، وواحد بس اللي فرق». غيّر التفاصيل حسب [الفكرة] و[المنصة].",
+  "en": "Turn the idea [IDEA] into a 7-day content plan for [PLATFORM].\nFor each day write: the post type (text, image, short video, list, question, story, repost), the post idea in one line, and the first line of copy as the follower will see it.\nEvery post must stand alone and make sense without context. Do not repeat the same idea in different wording.\nThen suggest three story ideas tied to the same theme.\nStyle: [Egyptian Arabic / simple modern standard Arabic], no hype, no big promises.\nExample of one day's line: 'Day 3 - short video - idea: 3 mistakes that stop [IDEA] from landing - first line: I tried all three, only one made a difference.' Adapt the details to [IDEA] and [PLATFORM]."
 },
 {
   "id": "writing-email",
@@ -86,8 +86,8 @@ window.PROMPTS.push(
     "work",
     "client"
   ],
-  "ar": "اكتب إيميل شغل قصير.\nالموقف: [رد على عميل / متابعة بعد اجتماع / اعتذار عن تأخير / طلب موافقة].\nالمرسل: [دورك]. المستلم: [دوره وعلاقتك بيه].\nالمطلوب من المستلم: [الإجراء والموعد].\nالقواعد: الموضوع 7 كلمات كحد أقصى، الفقرة الأولى تحدد السبب، الثانية التفاصيل، الأخيرة بالإجراء والموعد.\nالطول: 120 كلمة كحد أقصى. النبرة: [رسمي / ودود / حازم بدون حدة].\nشكل المخرجات: [الموضوع] في سطر، بعدها [القصيرة] (5 أسطر)، بعدها [الكاملة]، بعدها [توصيتي] سطر واحد بيقول أي نسخة تستخدم وليه. لو [الإجراء] أو [الموعد] مش موجود، اسأل سؤال واحد بدل ما تفترض.\nاعطني نسختين: واحدة قصيرة جداً (5 أسطر) وواحدة كاملة، وقولي أي واحدة أنصح بيها وليه في سطر.",
-  "en": "Write a short work email.\nSituation: [reply to a client / follow-up after a meeting / apology for a delay / approval request].\nFrom: [YOUR ROLE]. To: [THEIR ROLE AND RELATIONSHIP].\nWhat the recipient must do: [ACTION AND DEADLINE].\nRules: subject line of 7 words max; first paragraph states the reason; second gives details; last states the action and deadline.\nLength: 120 words max. Tone: [formal / friendly / firm without edge].\nOutput shape: [SUBJECT] on one line, then [SHORT] (5 lines), then [FULL], then [MY RECOMMENDATION] in one line saying which version to use and why. If [ACTION] or [DEADLINE] is missing, ask one question instead of assuming.\nGive me two versions: one very short (5 lines) and one complete, and tell me in one line which you recommend and why."
+  "ar": "اكتب إيميل شغل قصير.\nالموقف: [رد على عميل / متابعة بعد اجتماع / اعتذار عن تأخير / طلب موافقة].\nالمرسل: [دورك]. المستلم: [دوره وعلاقتك بيه].\nالمطلوب من المستلم: [الإجراء والموعد].\nالقواعد: الموضوع 7 كلمات كحد أقصى، الفقرة الأولى تحدد السبب، الثانية التفاصيل، الأخيرة بالإجراء والموعد.\nالطول: 120 كلمة كحد أقصى. النبرة: [رسمي / ودود / حازم بدون حدة].\nشكل المخرجات: [الموضوع] في سطر، بعدها [القصيرة] (5 أسطر)، بعدها [الكاملة]، بعدها [توصيتي] سطر واحد بيقول أي نسخة تستخدم وليه. لو [الإجراء] أو [الموعد] مش موجود، اسأل سؤال واحد بدل ما تفترض.",
+  "en": "Write a short work email.\nSituation: [reply to a client / follow-up after a meeting / apology for a delay / approval request].\nFrom: [YOUR ROLE]. To: [THEIR ROLE AND RELATIONSHIP].\nWhat the recipient must do: [ACTION AND DEADLINE].\nRules: subject line of 7 words max; first paragraph states the reason; second gives details; last states the action and deadline.\nLength: 120 words max. Tone: [formal / friendly / firm without edge].\nOutput shape: [SUBJECT] on one line, then [SHORT] (5 lines), then [FULL], then [MY RECOMMENDATION] in one line saying which version to use and why. If [ACTION] or [DEADLINE] is missing, ask one question instead of assuming."
 }
 );
 
@@ -108,6 +108,7 @@ window.PROMPTS.push(
 4. القرار أو الإجراء المطلوب، ومين المسؤول، ولو مش مذكور اكتب "غير محدد".
 5. سؤال واحد لازم أطرحه على كاتب النص.
 ممنوع تضف معلومة من برة، وممنوع تكتب "يهدف النص إلى" أو أي مقدمة.
+مثال على أول سطرين: «النص بيقول إن تكلفة الشحن زادت ١٨٪ في الربع الأخير، والقرار المطلوب هو تثبيت السعر الحالي. أهم ٣ نقاط: …». لاحظ إن مفيش مقدمة قبلهم.
 النص: [الصق النص]`,
   en: `Summarize the text below in 200 words max, as an executive summary for someone busy:
 1. One sentence: what the text says.
@@ -116,6 +117,7 @@ window.PROMPTS.push(
 4. The decision or action needed, who owns it, and "not specified" if it is not stated.
 5. One question I should ask the author.
 Do not add outside information and do not open with "this text aims to" or any preamble.
+Example of the first two lines: 'The text says shipping cost rose 18% last quarter, and the decision needed is to hold the current price. Top three points: ...'. Note there is no preamble before them.
 Text: [PASTE]`
 },
 {
@@ -421,7 +423,7 @@ Finally: mark any sentence you are unsure about so I can check it against the so
 {
   "id": "writing-newsletter-issue",
   "section": "writing",
-  "title_ar": "عدد نشرة بريدية كامل",
+  "title_ar": "عدد كامل من نشرة بريدية",
   "title_en": "One full newsletter issue",
   "desc_ar": "بناء عدد من فكرة واحدة: مقدمة، فقرة قيمة، وطلب واحد.",
   "desc_en": "One issue from one idea: intro, value, one ask.",
@@ -437,7 +439,7 @@ Finally: mark any sentence you are unsure about so I can check it against the so
     "content",
     "subscribers"
   ],
-  "ar": "اكتب عدد نشرة بريدية لجمهور [الجمهور]، الفكرة الأساسية [الفكرة]، والهدف [الهدف].\nالهيكل:\n1. سطر الموضوع: 5 كلمات، ومش إعلاني.\n2. أول سطرين: سبب إن الرسالة دي تفتح، بدون «أهلاً بيكم في العدد الجديد».\n3. الفكرة الأساسية في 3 فقرات قصيرة، كل فقرة فكرة واحدة، وفيهم مثال أو موقف حقيقي.\n4. جزء عملي: خطوة واحدة يعملها القارئ بعد القراءة.\n5. خاتمة: سؤال واحد يرد عليه، أو دعوة واحدة.\nالقواعد: 400 كلمة كحد أقصى، بدون فقرات طويلة، وبدون كلام عن نفسك أكتر من سطرين، وكل رابط له وصف يقول إيه اللي جواه.\nالإخراج: العدد كامل + سطرين يتحطوا كـpreview في الإيميل + 3 عناوين بديلة.",
+  "ar": "اكتب عددًا كاملًا من نشرة بريدية لجمهور [الجمهور]، الفكرة الأساسية [الفكرة]، والهدف [الهدف].\nالهيكل:\n1. سطر الموضوع: 5 كلمات، ومش إعلاني.\n2. أول سطرين: سبب إن الرسالة دي تفتح، بدون «أهلاً بيكم في العدد الجديد».\n3. الفكرة الأساسية في 3 فقرات قصيرة، كل فقرة فكرة واحدة، وفيهم مثال أو موقف حقيقي.\n4. جزء عملي: خطوة واحدة يعملها القارئ بعد القراءة.\n5. خاتمة: سؤال واحد يرد عليه، أو دعوة واحدة.\nالقواعد: 400 كلمة كحد أقصى، بدون فقرات طويلة، وبدون كلام عن نفسك أكتر من سطرين، وكل رابط له وصف يقول إيه اللي جواه.\nالإخراج: العدد كامل + سطرين يتحطوا كـpreview في الإيميل + 3 عناوين بديلة.",
   "en": "Write one newsletter issue for [AUDIENCE], the core idea is [IDEA], and the goal is [GOAL].\nStructure:\n1. Subject line: five words, not promotional.\n2. First two lines: a reason to open, without a welcome-to-this-issue opener.\n3. The core idea in three short paragraphs, one idea each, with a real example or moment.\n4. A practical part: one step the reader takes after reading.\n5. Closing: one question to reply to, or one ask.\nRules: 400 words max, no long paragraphs, no more than two lines about yourself, and every link has a description of what is inside.\nOutput: the full issue, a two-line preview text for the inbox, and three alternative subject lines."
 },
 {
@@ -691,7 +693,7 @@ window.PROMPTS.push(
   "section": "writing",
   "title_ar": "أسئلة استبيان بلا تحيّز",
   "title_en": "Survey questions without bias",
-  "desc_ar": "برومبت يكتب أسئلة استبيان ما توجّهش الإجابة وتطلّع نتيجة تنفع.",
+  "desc_ar": "يكتب أسئلة استبيان ما توجّهش الإجابة وتطلّع نتيجة تنفع.",
   "desc_en": "Writes survey questions that don't lead the answer, so the results are usable.",
   "tags_ar": ["استبيان", "بحث", "عملاء", "أسئلة"],
   "tags_en": ["survey", "research", "customers", "questions"],
@@ -719,7 +721,7 @@ Forbidden: questions about personal data you don't need, or questions that assum
   "section": "writing",
   "title_ar": "تحديث للعميل عن تقدم الشغل",
   "title_en": "Client progress update",
-  "desc_ar": "برومبت يكتب تحديث أسبوعي واضح للعميل من غير مبالغة ولا اعتذار زيادة.",
+  "desc_ar": "يكتب تحديث أسبوعي واضح للعميل من غير مبالغة ولا اعتذار زيادة.",
   "desc_en": "Writes a clear weekly client update with no hype and no over-apologizing.",
   "tags_ar": ["عملاء", "تحديث", "مشاريع", "تواصل"],
   "tags_en": ["clients", "updates", "projects", "communication"],
@@ -749,7 +751,7 @@ Forbidden: filler, hiding a delay, or promising a date you can't hold.`
   "section": "writing",
   "title_ar": "نبذة تعريفية قصيرة عنك",
   "title_en": "A short professional bio",
-  "desc_ar": "برومبت يكتب نبذتك في 3 سطور تستخدمها في مؤتمر أو صفحة فريق.",
+  "desc_ar": "يكتب نبذتك في 3 سطور تستخدمها في مؤتمر أو صفحة فريق.",
   "desc_en": "Writes your bio in three lines for a conference or a team page.",
   "tags_ar": ["سيرة", "تعريف", "مؤتمرات", "بروفايل"],
   "tags_en": ["bio", "intro", "conference", "profile"],
@@ -777,7 +779,7 @@ Keep names and numbers exactly as given, and don't invent achievements.`
   "section": "writing",
   "title_ar": "دليل أسلوب كتابة لفريق",
   "title_en": "A writing style guide for a team",
-  "desc_ar": "برومبت يبني دليل أسلوب قصير يخلّي كل الفريق يكتب بصوت واحد.",
+  "desc_ar": "يبني دليل أسلوب قصير يخلّي كل الفريق يكتب بصوت واحد.",
   "desc_en": "Builds a short style guide so the whole team writes in one voice.",
   "tags_ar": ["أسلوب", "فريق", "دليل", "هوية"],
   "tags_en": ["style", "team", "guide", "voice"],
@@ -805,7 +807,7 @@ Keep it to two pages max, in plain language, with a real example under every rul
   "section": "writing",
   "title_ar": "تنسيق نص طويل للقراءة على الشاشة",
   "title_en": "Formatting a long text for screen reading",
-  "desc_ar": "برومبت ياخد نص طويل ويقسّمه بشكل يخلي الناس تكمّل قرايته.",
+  "desc_ar": "ياخد نص طويل ويقسّمه بشكل يخلي الناس تكمّل قرايته.",
   "desc_en": "Takes a long text and breaks it up so people actually finish reading.",
   "tags_ar": ["تنسيق", "مقالات", "قراءة", "تحرير"],
   "tags_en": ["formatting", "articles", "reading", "editing"],
@@ -835,7 +837,7 @@ Forbidden: changing numbers or names, or adding ideas that aren't in the origina
   "section": "writing",
   "title_ar": "اقتباسات من نص طويل",
   "title_en": "Pull quotes from a long text",
-  "desc_ar": "برومبت يطلّع أقوى الجمل من مقال أو تقرير للاستخدام في سوشيال.",
+  "desc_ar": "يطلّع أقوى الجمل من مقال أو تقرير للاستخدام في سوشيال.",
   "desc_en": "Pulls the strongest lines out of an article or report for social use.",
   "tags_ar": ["اقتباسات", "سوشيال", "تحرير", "محتوى"],
   "tags_en": ["quotes", "social", "editing", "content"],
@@ -861,7 +863,7 @@ Important: quote verbatim without distortion; if a small edit is needed for clar
   "section": "writing",
   "title_ar": "إعلان داخلي أو خارجي",
   "title_en": "Internal or public announcement",
-  "desc_ar": "برومبت يكتب إعلان واضح يمنع اللغط والأسئلة المتكررة.",
+  "desc_ar": "يكتب إعلان واضح يمنع اللغط والأسئلة المتكررة.",
   "desc_en": "Writes a clear announcement that prevents confusion and repeat questions.",
   "tags_ar": ["إعلان", "تواصل", "إدارة", "رسائل"],
   "tags_en": ["announcement", "communication", "management", "messages"],
@@ -891,7 +893,7 @@ Forbidden: words like "we would like to confirm" or "we wish to note", hiding th
   "section": "writing",
   "title_ar": "حكاية العلامة من البداية",
   "title_en": "The brand story, told properly",
-  "desc_ar": "برومبت يحوّل تاريخ مشروعك لحكاية قصيرة تتفهم وتتفكر.",
+  "desc_ar": "يحوّل تاريخ مشروعك لحكاية قصيرة تتفهم وتتفكر.",
   "desc_en": "Turns your project's history into a short story people understand and remember.",
   "tags_ar": ["حكاية", "علامة", "محتوى", "تعريف"],
   "tags_en": ["story", "brand", "content", "about"],
@@ -971,7 +973,7 @@ window.PROMPTS.push(
   "section": "writing",
   "title_ar": "ملاحظات إصدار للمستخدمين",
   "title_en": "Release notes for users",
-  "desc_ar": "برومبت يحوّل قائمة تعديلات تقنية لإعلان يفهمه المستخدم.",
+  "desc_ar": "يحوّل قائمة تعديلات تقنية لإعلان يفهمه المستخدم.",
   "desc_en": "Turns a technical changelog into something users understand.",
   "tags_ar": [
     "إصدار",
@@ -985,8 +987,8 @@ window.PROMPTS.push(
     "users",
     "writing"
   ],
-  "ar": "عندي تعديلات الإصدار دي: [قائمة التعديلات التقنية].\nحوّلها لملاحظات إصدار للمستخدمين:\n1. عنوان قصير للإصدار.\n2. أهم 3 تغييرات بلغة الفايدة مش التقنية.\n3. إصلاحات الأخطاء مجمعة في سطر.\n4. أي تغيير ممكن يضايق المستخدم، مع بديل.\n5. سطر «شكرًا» واحد في الآخر.\nممنوع: مصطلحات داخلية، أو تفاصيل تقنية مش مؤثرة على المستخدم.",
-  "en": "Here are this release's changes: [TECHNICAL CHANGELOG].\nTurn them into user-facing release notes:\n1. A short release title.\n2. The three biggest changes in benefit language, not technical.\n3. Bug fixes grouped into one line.\n4. Any change that could annoy users, with the alternative.\n5. One closing thank-you line.\nForbidden: internal jargon, or technical detail with no user impact."
+  "ar": "عندي تعديلات الإصدار دي: [قائمة التعديلات التقنية].\nحوّلها لملاحظات إصدار للمستخدمين:\n1. عنوان قصير للإصدار.\n2. أهم 3 تغييرات بلغة الفايدة مش التقنية.\n3. إصلاحات الأخطاء مجمعة في سطر.\n4. أي تغيير ممكن يضايق المستخدم، مع بديل.\n5. سطر «شكرًا» واحد في الآخر.\nممنوع: مصطلحات داخلية، أو تفاصيل تقنية مش مؤثرة على المستخدم.\nمثال على الشكل: «تحديث ٢.٤ — بقى أسرع، وبيحفظ شغلك لوحده. الإصلاحات: ٦ أخطاء في التصدير والتنبيهات. اللي هيتغير: زر التصدير اتنقل، وفيه بديل في القائمة. شكرًا لملاحظاتكم.»",
+  "en": "Here are this release's changes: [TECHNICAL CHANGELOG].\nTurn them into user-facing release notes:\n1. A short release title.\n2. The three biggest changes in benefit language, not technical.\n3. Bug fixes grouped into one line.\n4. Any change that could annoy users, with the alternative.\n5. One closing thank-you line.\nForbidden: internal jargon, or technical detail with no user impact.\nShape example: 'Version 2.4 - faster, and it saves your work on its own. Fixes: six bugs in export and notifications. What changes for you: the export button moved, with an alternative in the menu. Thanks for the reports.'"
 },
 {
   "id": "writing-complaint-letter",
