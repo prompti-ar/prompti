@@ -956,3 +956,16 @@ window.PROMPTS.push(
   "en": "I want a YouTube channel without showing my face. I am interested in [FIELD], I can produce [SCREEN RECORDINGS / FOOTAGE / ANIMATION / VOICE], and I have [HOURS] per week.\nGive me a plan:\n1. Three realistic sub-niches inside the field, each with the audience, why they watch, competition difficulty, and earning potential.\n2. Pick the best one and justify it in three lines.\n3. Ten video ideas with clickable titles; for each: length, visual format, and goal (views, subscribers, sales).\n4. A full script for the first video (two to three minutes): a 15-second hook, the scene breakdown, and the words to say.\n5. Publishing rhythm for the first two months and what to measure to know the channel is on track.\n6. Free or cheap tools for audio, editing and visuals, and what is off limits because of rights.\nOutput shape: [NICHES] + [CHOICE] + [10 IDEAS] + [FIRST SCRIPT] + [PUBLISHING RHYTHM] + [TOOLS AND WARNINGS].\nForbidden: fast-money promises, ideas built on someone else's content, or niches that require being on camera."
 }
 );
+
+window.PROMPTS.push({
+  id: "video-channel-income-plan",
+  section: "video",
+  title_ar: "خطة دخل لقناتك",
+  title_en: "YouTube channel income plan",
+  desc_ar: "مصادر دخل مناسبة وخطوات تجهيز، مع شروط أهلية وسيناريوهات متحفظة.",
+  desc_en: "Suitable income sources and setup steps, with eligibility checks and conservative scenarios.",
+  tags_ar: ["يوتيوب", "دخل القناة", "رعايات", "تسويق بالعمولة", "منتجات رقمية", "عضويات"],
+  tags_en: ["youtube", "channel income", "sponsorships", "affiliate marketing", "digital products", "memberships"],
+  ar: "صمّم خطة دخل واقعية لقناتي على يوتيوب، من غير اعتماد كامل على الإعلانات. النيش [النيش]، عدد المشتركين [العدد الحالي]، متوسط المشاهدات الشهرية [المشاهدات]، الجمهور [وصف الجمهور]، مكان إقامتي [البلد]، ومهاراتي أو منتجاتي وخدماتي الممكنة [التفاصيل]. قيّم مصادر الدخل المناسبة: الرعايات، والتسويق بالعمولة، والمنتجات الرقمية، والخدمات، والعضويات. لكل مصدر اشرح شروط الأهلية الحالية التي تنطبق على بلدي بالرجوع لمصدر رسمي وتاريخ التحقق، وافصل بين شروط يوتيوب وشروط الطرف الثالث، وهل يمكن البدء فيه قبل الانضمام لبرنامج شركاء يوتيوب، وما يلزم تجهيزه وخطوات الوصول للشركاء المحتملين. اعمل سيناريوهات دخل متحفظة بافتراضات واضحة، واذكر إيه اللي مش معروف أو محتاج بيانات إضافية. ممنوع ضمان أرباح أو اختراع أرقام، وما تتواصلش مع أي شريك نيابة عني.",
+  en: "YouTube niche: [NICHE]. Current subscribers: [NUMBER]. Average monthly views: [VIEWS]. Audience: [AUDIENCE DESCRIPTION]. My country of residence: [COUNTRY]. Skills, products, or services I could offer: [DETAILS]. Design a realistic income plan for my channel that does not rely entirely on ads. Assess suitable sources: sponsorships, affiliate marketing, digital products, services, and memberships. For each source, explain current eligibility requirements that apply in my country using an official source and verification date, distinguish YouTube requirements from third-party terms, whether it can start before joining the YouTube Partner Program, what I need to prepare, and practical steps for reaching potential partners. Give conservative income scenarios with clear assumptions and state what is unknown or needs more data. Do not guarantee earnings or invent numbers, and do not contact any partner on my behalf."
+});
