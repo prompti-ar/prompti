@@ -3,11 +3,11 @@
    ============================================================ */
 
 :root{
-  --radius: 10px;
-  --radius-lg: 18px;
-  --shadow-1: 0 1px 2px rgba(0,0,0,.35), 0 8px 24px rgba(0,0,0,.22);
-  --shadow-2: 0 18px 50px rgba(0,0,0,.35);
-  --ease: cubic-bezier(.2,.7,.3,1);
+  --radius: var(--prompti-radius-card);
+  --radius-lg: var(--prompti-radius-card-lg);
+  --shadow-1: var(--prompti-shadow-soft);
+  --shadow-2: var(--prompti-shadow-lift);
+  --ease: var(--prompti-ease);
 }
 
 /* ---- عناوين أوضح ومساحة أريح ---- */
@@ -18,14 +18,14 @@
 }
 .poster-sub{
   font-size:17px;
-  color:var(--muted);
+  color:#4A4436;
   max-width:46ch;
   margin-inline:auto;
 }
 .poster-eyebrow{
   font-size:12.5px;
   letter-spacing:.6px;
-  color:var(--dim);
+  color:#5B5443;
 }
 .sec-head h2{ letter-spacing:-.3px; }
 .lede{ font-size:16.5px; color:var(--muted); max-width:70ch; }
@@ -36,7 +36,7 @@
   box-shadow:var(--shadow-1);
 }
 .search input{ font-size:16px; }
-.search input::placeholder{ color:var(--dim); }
+.search input::placeholder{ color:#665F4F; }
 
 /* ---- كروت: أقسام + برومبتات ---- */
 .section-links li a,
@@ -56,7 +56,7 @@
 
 /* ---- أزرار ---- */
 .btn-copy, .btn-request, .search-go, .daily-link, .tg-btn{
-  border-radius:999px;
+  border-radius:var(--prompti-radius-pill);
   transition:transform .15s var(--ease), filter .15s var(--ease), background .15s var(--ease);
 }
 .btn-copy:hover, .search-go:hover, .tg-btn:hover{ transform:translateY(-1px); }
@@ -65,7 +65,7 @@
 
 /* ---- شرائح البحث السريع ---- */
 .chip{
-  border-radius:999px;
+  border-radius:var(--prompti-radius-pill);
   transition:background .15s var(--ease), color .15s var(--ease), border-color .15s var(--ease);
 }
 .chip:hover{ background:rgba(237,228,211,.08); color:var(--text); }
@@ -86,7 +86,7 @@
 }
 .howto-num{
   display:inline-flex;align-items:center;justify-content:center;
-  width:28px;height:28px;border-radius:999px;
+  width:28px;height:28px;border-radius:var(--prompti-radius-pill);
   background:rgba(201,162,39,.14);
   color:var(--accent);
   font-weight:700;font-size:13px;
@@ -142,7 +142,7 @@ a{ transition:color .15s var(--ease); }
   color:var(--accent);
   background:rgba(201,162,39,.12);
   border:1px solid rgba(201,162,39,.28);
-  border-radius:999px;
+  border-radius:var(--prompti-radius-pill);
   padding:3px 10px;
   margin-bottom:10px;
 }
