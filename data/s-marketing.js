@@ -108,10 +108,11 @@ window.PROMPTS.push(
 3. الجمهور: مين، وإيه اللي بيمنعه من الشراء.
 4. المطلوب تسليمه: قائمة محددة بعددها.
 5. اللي مش مطلوب: 3 حاجات صريح عشان النطاق ميفتحش.
-6. المرجعيات: 3 أمثلة بحبها وسبب كل واحدة، ومثال واحد مش عايزه.
+6. طريقة الشغل: المراحل، مين بيعتمد كل مرحلة، وعدد التعديلات المتضمنة.
 7. القيود: ميزانية، وقت، أصول موجودة، جهات موافقة.
 8. معايير القبول: إزاي نعرف إن التسليم مقبول.
-في النهاية: 5 أسئلة لازم الوكالة تجاوب عليها في العرض.`,
+في النهاية: 5 أسئلة لازم الوكالة تجاوب عليها في العرض.
+خلي البريف عن نطاق الشغل والشروط والمواعيد، وسيب التوجيه الفني والمرجعيات البصرية للبريف الإبداعي.`,
   en: `Write a project brief for [WORK TYPE: identity / campaign / content / website] for [AGENCY OR FREELANCER].
 Contents:
 1. Background in 4 lines: who we are, the current situation, the problem.
@@ -119,10 +120,11 @@ Contents:
 3. The audience: who they are and what stops them from buying.
 4. Deliverables: a specific list with counts.
 5. Out of scope: 3 items stated explicitly so the scope does not creep.
-6. References: 3 examples I like with the reason for each, and one I do not want.
+6. How we work: the phases, who signs off each one, and how many revisions are included.
 7. Constraints: budget, timing, existing assets, approvers.
 8. Acceptance criteria: how we agree a deliverable is done.
-Finally: 5 questions the agency must answer in their proposal.`
+Finally: 5 questions the agency must answer in their proposal.
+Keep the brief about scope, terms and dates; leave creative direction and visual references to the creative brief.`
 },
 {
   id: "mkt-competitor",
@@ -187,26 +189,30 @@ Finally: say when this message becomes annoying, and what makes it acceptable.`
   section: "marketing",
   title_ar: "بناء عرض أو باقة",
   title_en: "Designing an offer",
-  desc_ar: "يبني باقة من ثلاث مستويات بتخلي الاختيار سهل.",
-  desc_en: "Builds a three-tier offer that makes choosing easy.",
+  desc_ar: "يبني عرض واضح: الوعد، اللي داخل فيه، والضمان اللي يقلل المخاطرة.",
+  desc_en: "Builds one clear offer: the promise, what's inside, and a guarantee that lowers risk.",
   tags_ar: ["عرض", "باقة", "تسعير", "قيمة"],
   tags_en: ["offer", "packaging", "pricing", "value"],
-  ar: `صمّم عرض لـ[الخدمة أو المنتج] لجمهور [الجمهور].
+  ar: `صمّم عرض لـ[الخدمة أو المنتج] لجمهور [الجمهور] بسعر [السعر].
 المطلوب:
 1. الوعد الأساسي في جملة واحدة، وشرط واحد لازم يتحقق عشان الوعد يبقى صادق.
-2. ثلاث باقات: أساسية، موصى بها، وكاملة. لكل باقة: إيه اللي فيها، لمين، والسعر النسبي (بدون أرقام مطلقة لو مش عايز).
-3. ثلاثة أشياء تتحط في الباقة الأساسية عشان تبقى مفيدة فعلاً، وثلاثة تتشال منها عشان تفرق.
-4. المخاطرة: إيه اللي بيقلق العميل، وإيه اللي نقلله من غير وعود مش قانونية.
-5. سؤالين أسألهم لعشرة عملاء قبل ما أعلن الأسعار.
-النهاية: تحذير من أي جزء في العرض ممكن يتحول لخسارة لو الكلفة زادت.`,
-  en: `Design an offer for [SERVICE OR PRODUCT] for [AUDIENCE].
-Deliver:
-1. The core promise in one sentence, plus one condition that keeps it honest.
-2. Three tiers: basic, recommended, complete. For each: what is included, who it is for, and relative price (no absolute numbers if you prefer).
-3. Three things that must be in the basic tier for it to be useful, and three removed from it to create difference.
-4. Risk: what the buyer worries about, and how to reduce it without unlawful promises.
-5. Two questions to ask ten customers before publishing prices.
-Finally: flag any part of the offer that turns into a loss if costs rise.`
+2. اللي داخل في العرض بالظبط، وإيه اللي يفضل برة العرض (مش كل حاجة تتحط).
+3. حاجتين أو تلاتة تزودهم من غير ما تزود التكلفة بشكل ملحوظ: سرعة، متابعة، دليل، أو قالب جاهز.
+4. المخاطرة: إيه اللي بيقلق العميل، وإيه الضمان اللي يقللها من غير وعود مش قانونية.
+5. إزاي أعرض السعر: مقارنة بإيه، وإيه اللي ميتقالش في أول جملة.
+6. سؤالين أسألهم لعشرة عملاء قبل ما أعلن السعر.
+النهاية: تحذير من أي جزء في العرض ممكن يتحول لخسارة لو الكلفة زادت.
+ممنوع: عرض بكلام عام زي «جودة وأمانة»، أو ضمان من غير شروط مكتوبة.`,
+  en: `Design an offer for [SERVICE OR PRODUCT] for [AUDIENCE] at [PRICE].
+What I need:
+1. The core promise in one sentence, plus one condition that must hold for the promise to be honest.
+2. Exactly what is inside the offer, and what stays out (not everything goes in).
+3. Two or three extras that cost you little: speed, follow-up, proof, or a ready template.
+4. The risk: what worries the buyer, and the guarantee that lowers it without illegal promises.
+5. How to present the price: compared to what, and what not to say in the first line.
+6. Two questions to ask ten customers before announcing the price.
+Ending: a warning about any part of the offer that turns into a loss if costs go up.
+Forbidden: an offer built on vague words like "quality and honesty", or a guarantee without written terms.`
 },
 {
   id: "mkt-google-search-ads",
@@ -699,7 +705,7 @@ window.PROMPTS.push(
   "section": "marketing",
   "title_ar": "حملة استرجاع عملاء غير نشطين",
   "title_en": "Win back inactive customers",
-  "desc_ar": "برومبت يجهّز حملة ترجّع عميل اشترى قبل كده وبطّل.",
+  "desc_ar": "يجهّز حملة ترجّع عميل اشترى قبل كده وبطّل.",
   "desc_en": "Builds a campaign to bring back a customer who bought before and stopped.",
   "tags_ar": ["عملاء", "استرجاع", "إيميل", "حملة"],
   "tags_en": ["customers", "winback", "email", "campaign"],
@@ -729,7 +735,7 @@ Forbidden: guilt-tripping the customer, or promising a discount that doesn't exi
   "section": "marketing",
   "title_ar": "حملة موسمية",
   "title_en": "Seasonal campaign",
-  "desc_ar": "برومبت يجهّز حملة موسم (رمضان، العيد، بلاك فرايدي) من غير ما تبان مستهلكة.",
+  "desc_ar": "يجهّز حملة موسم (رمضان، العيد، بلاك فرايدي) من غير ما تبان مستهلكة.",
   "desc_en": "Preps a seasonal campaign (Ramadan, Eid, Black Friday) without the usual clichés.",
   "tags_ar": ["موسم", "حملة", "عروض", "مناسبات"],
   "tags_en": ["seasonal", "campaign", "offers", "occasions"],
@@ -741,7 +747,8 @@ Forbidden: guilt-tripping the customer, or promising a discount that doesn't exi
 4. نص كل رسالة (عنوان + جسم قصير + دعوة).
 5. فكرة محتوى واحدة تنشرها قبل الحملة بيومين (بدون بيع مباشر).
 6. خطة التوقيت: تواريخ مقترحة وعدد مرات الظهور.
-ممنوع: رموز الموسم المستهلكة، خصومات مش محسوبة على الربح، أو وعد بتوصيل في وقت مش مضمون.`,
+ممنوع: رموز الموسم المستهلكة، خصومات مش محسوبة على الربح، أو وعد بتوصيل في وقت مش مضمون.
+التركيز على الفكرة والرسائل والتوقيت بس، مش خطة الشهر الكاملة.`,
   "en": `I want a campaign for [RAMADAN / EID / BLACK FRIDAY / BACK TO SCHOOL] for [PRODUCT].
 Give me:
 1. The big idea in one line, and why it connects to the season (not just "sale").
@@ -750,14 +757,15 @@ Give me:
 4. Copy for each: subject, short body, one call to action.
 5. One content idea to publish two days before the campaign (no selling).
 6. A timing plan: suggested dates and how often to appear.
-Forbidden: worn-out seasonal symbols, discounts that aren't costed against margin, or promising delivery you can't guarantee.`
+Forbidden: worn-out seasonal symbols, discounts that aren't costed against margin, or promising delivery you can't guarantee.
+Keep it to the idea, the messages and the timing, not a full month plan.`
 },
 {
   "id": "mkt-budget-split",
   "section": "marketing",
   "title_ar": "توزيع ميزانية إعلانية صغيرة",
   "title_en": "Splitting a small ad budget",
-  "desc_ar": "برومبت يقولك إزاي توزّع ميزانية محدودة على القنوات والمحتوى.",
+  "desc_ar": "يقولك إزاي توزّع ميزانية محدودة على القنوات والمحتوى.",
   "desc_en": "Shows how to split a limited budget across channels and creative.",
   "tags_ar": ["ميزانية", "إعلانات", "تخطيط", "قنوات"],
   "tags_en": ["budget", "ads", "planning", "channels"],
@@ -785,7 +793,7 @@ Forbidden: promised numbers, or splitting a small budget across five channels at
   "section": "marketing",
   "title_ar": "خطة تتبع وقياس للحملة",
   "title_en": "Campaign tracking and measurement plan",
-  "desc_ar": "برومبت يبني خطة UTM ومؤشرات قبل ما تصرف جنيه على إعلان.",
+  "desc_ar": "يبني خطة UTM ومؤشرات قبل ما تصرف جنيه على إعلان.",
   "desc_en": "Builds a UTM and KPI plan before you spend anything on ads.",
   "tags_ar": ["قياس", "تحليلات", "UTM", "حملة"],
   "tags_en": ["measurement", "analytics", "utm", "campaign"],
@@ -813,7 +821,7 @@ Forbidden: collecting more personal data than needed, or KPIs you can't influenc
   "section": "marketing",
   "title_ar": "اختبار رسائل قبل الحملة",
   "title_en": "Testing messages before the campaign",
-  "desc_ar": "برومبت يختبر 3 زوايا رسالة على جمهور صغير قبل ما تصرف كبير.",
+  "desc_ar": "يختبر 3 زوايا رسالة على جمهور صغير قبل ما تصرف كبير.",
   "desc_en": "Tests three message angles on a small audience before spending big.",
   "tags_ar": ["اختبار", "رسائل", "حملة", "جمهور"],
   "tags_en": ["testing", "messages", "campaign", "audience"],
@@ -825,53 +833,53 @@ Forbidden: collecting more personal data than needed, or KPIs you can't influenc
 لكل زاوية: عنوان، نص 4 سطور، والجمهور الأدق اللي تختبرها عليه.
 بعدها:
 - إزاي أقيس أنهي زاوية أقوى (مؤشر واحد أساسي).
-- حجم العينة والوقت اللي محتاجه قبل الحكم.
-- إزاي أتأكد إن الفرق حقيقي مش صدفة، بكلام بسيط.
-- إيه اللي أعمله بالزاوية الرابحة: أكبّرها إزاي وأحافظ على نفس الرسالة.
-ممنوع: خلط أكتر من متغير في نفس الاختبار.`,
-  "en": `I want to test the message for [PRODUCT] before the big campaign.
-Give me three distinct angles (not three phrasings of the same line):
-1. The problem it solves.
-2. The result it delivers.
-3. The objection that blocks the purchase and how to break it.
-For each: a headline, four lines of copy, and the tightest audience to test it on.
+- أرخص طريقة أختبر بيها الزوايا الثلاثة قبل ما أصرف على حملة كبيرة.
+- أقل عدد نتائج محتاجه قبل ما أحكم، وإيه اللي أعمله لو النتائج متقاربة.
+- إزاي أستخدم الزاوية الرابحة: أكبّرها إزاي وأحافظ على نفس الرسالة.
+ممنوع: خلط أكتر من متغير في نفس الاختبار، أو الحكم بعد يوم واحد.`,
+  "en": `I want to test a message for [PRODUCT] before the big campaign.
+Give me three different message angles (not three wordings of the same thing):
+1. First angle: the problem it solves.
+2. Second: the result it delivers.
+3. Third: the objection that blocks the purchase and how to break it.
+For each angle: a headline, four lines of copy, and the exact audience to test it on.
 Then:
-- How to measure which angle wins (one primary metric).
-- The sample size and time needed before judging.
-- How to tell the difference is real, not noise, in plain language.
-- What to do with the winner: how to scale it while keeping the message intact.
-Forbidden: changing more than one variable in the same test.`
+- How to measure which angle is stronger (one primary metric).
+- The cheapest way to test the three angles before spending on a big campaign.
+- The minimum number of results before judging, and what to do if the results are close.
+- How to use the winning angle: how to scale it and keep the same message.
+Forbidden: changing more than one variable in the same test, or judging after a single day.`
 },
 {
   "id": "mkt-creative-brief",
   "section": "marketing",
   "title_ar": "بريف إبداعي للمصمم أو صانع الفيديو",
   "title_en": "Creative brief for a designer or video maker",
-  "desc_ar": "برومبت يكتب بريف واضح يمنع اللف والدوران مع الفريلانسر.",
-  "desc_en": "Writes a brief clear enough to stop the back-and-forth with a freelancer.",
+  "desc_ar": "يكتب بريف إبداعي واضح يمنع اللف والدوران مع المصمم أو صانع الفيديو.",
+  "desc_en": "Writes a creative brief clear enough to stop the back-and-forth with a designer or editor.",
   "tags_ar": ["بريف", "تصميم", "فريلانس", "إنتاج"],
   "tags_en": ["brief", "design", "freelance", "production"],
   "ar": `اكتب بريف إبداعي لمصمم/مونتير عن [المطلوب: 3 بوستات / فيديو 30 ثانية] لمنتج [المنتج].
 البريف لازم يشمل:
-1. الهدف والمقياس (إيه اللي يعتبر نجاح).
-2. الجمهور في سطرين، وإيه اللي بيهمهم.
-3. الرسالة الأساسية في جملة واحدة.
-4. نبرة الشغل: 3 صفات + مثال حاجة عاجبانا وحاجة لأ.
-5. المواصفات التقنية: المقاسات، المدة، الصيغ، النصوص المطلوبة.
-6. العناصر اللي عندي (لوجو، صور، ألوان) وإيه الناقص.
-7. حدود الإبداع: إيه اللي ممنوع يتغير.
-8. التسليمات والمواعيد: نسخة أولى، تعديلات، ملفات نهائية.
+1. الرسالة الأساسية في جملة واحدة، وإيه اللي ممنوع يتفهم غلط.
+2. نبرة الشغل: 3 صفات + مثال حاجة عاجبانا وحاجة لأ.
+3. المرجعيات البصرية: 3 أمثلة بحبها وسبب كل واحدة، ومثال واحد مش عايزه.
+4. المواصفات التقنية: المقاسات، المدة، الصيغ، النصوص المطلوبة.
+5. العناصر اللي عندي (لوجو، صور، ألوان) وإيه الناقص.
+6. حدود الإبداع: إيه اللي ممنوع يتغير.
+7. التسليمات والمواعيد: نسخة أولى، تعديلات، ملفات نهائية.
+8. 4 أسئلة للمصمم يجاوب عليها قبل ما يبدأ.
 ممنوع: بريف بكلام زي "خليها تبان حلوة"، أو من غير مواصفات تقنية.`,
   "en": `Write a creative brief for a designer or editor for [DELIVERABLE: three posts / a 30-second video] for [PRODUCT].
 The brief must include:
-1. The goal and how success is measured.
-2. The audience in two lines, and what they care about.
-3. The core message in one sentence.
-4. Tone: three traits, plus one example we like and one we don't.
-5. Technical specs: sizes, length, formats, required copy.
-6. Assets I have (logo, photos, colors) and what's missing.
-7. Creative limits: what must not change.
-8. Deliverables and dates: first cut, revisions, final files.
+1. The core message in one sentence, and what it must not be misread as.
+2. Tone: three traits, plus one example we like and one we don't.
+3. Visual references: three examples I like with a reason for each, and one I do not want.
+4. Technical specs: sizes, length, formats, required copy.
+5. Assets I have (logo, photos, colors) and what's missing.
+6. Creative limits: what must not change.
+7. Deliverables and dates: first cut, revisions, final files.
+8. Four questions the designer must answer before starting.
 Forbidden: a brief that says "make it look nice", or one without technical specs.`
 },
 {
@@ -879,7 +887,7 @@ Forbidden: a brief that says "make it look nice", or one without technical specs
   "section": "marketing",
   "title_ar": "تقويم عروض للسنة",
   "title_en": "A year of promotions calendar",
-  "desc_ar": "برومبت يخطط عروض السنة كلها بدل ما تعمل خصم كل أسبوع.",
+  "desc_ar": "يخطط عروض السنة كلها بدل ما تعمل خصم كل أسبوع.",
   "desc_en": "Plans the year's promotions instead of discounting every week.",
   "tags_ar": ["عروض", "تقويم", "تخطيط", "خصومات"],
   "tags_en": ["promotions", "calendar", "planning", "discounts"],
@@ -907,7 +915,7 @@ Forbidden: the same discount shape every occasion, offers that eat the margin, o
   "section": "marketing",
   "title_ar": "رسالة لصحفي أو صفحة تغطية",
   "title_en": "Pitch to a journalist or coverage page",
-  "desc_ar": "برومبت يكتب بيتش قصير يخلي المحرر يفتح الرسالة ويكملها.",
+  "desc_ar": "يكتب بيتش قصير يخلي المحرر يفتح الرسالة ويكملها.",
   "desc_en": "Writes a short pitch that gets an editor to open and finish it.",
   "tags_ar": ["بيتش", "صحافة", "تغطية", "علاقات"],
   "tags_en": ["pitch", "press", "coverage", "relations"],
@@ -953,8 +961,8 @@ window.PROMPTS.push(
     "testing",
     "marketing"
   ],
-  "ar": "عايز عناوين لإيميل عن [الموضوع] لجمهور [الوصف].\nاكتب 6 عناوين:\n1. فايدة مباشرة.\n2. سؤال.\n3. رقم محدد.\n4. تحذير من خسارة.\n5. فضول بدون كذب.\n6. شخصي قصير.\nلكل عنوان: عدد الحروف، وإيه اللي بيتحسن فيه.\nوقوللي إزاي أختبرهم (حجم عينة، مدة، مقياس).\nممنوع: كلمات سبام، أو وعود مبالغ فيها، أو حروف كابس كتير.",
-  "en": "I need subject lines for an email about [TOPIC] to [AUDIENCE].\nWrite six:\n1. Direct benefit.\n2. A question.\n3. A specific number.\n4. A loss warning.\n5. Curiosity without a lie.\n6. Short and personal.\nFor each: character count and what it does well.\nThen: how to test them (sample size, duration, metric).\nForbidden: spam words, exaggerated promises, or heavy caps."
+  "ar": "عايز عناوين لإيميل عن [الموضوع] لجمهور [الوصف].\nاكتب 6 عناوين:\n1. فايدة مباشرة.\n2. سؤال.\n3. رقم محدد.\n4. تحذير من خسارة.\n5. فضول بدون كذب.\n6. شخصي قصير.\nلكل عنوان: عدد الحروف، وإيه اللي بيتحسن فيه.\nوقوللي إزاي أختبرهم (حجم عينة، مدة، مقياس).\nمثال على الشكل: «5 دقايق في اليوم توفر لك ساعة كل أسبوع» — فايدة ورقم في سطر واحد.\nممنوع: كلمات سبام، أو وعود مبالغ فيها، أو حروف كابس كتير.",
+  "en": "I need subject lines for an email about [TOPIC] to [AUDIENCE].\nWrite six:\n1. Direct benefit.\n2. A question.\n3. A specific number.\n4. A loss warning.\n5. Curiosity without a lie.\n6. Short and personal.\nFor each: character count and what it does well.\nThen: how to test them (sample size, duration, metric).\nExample shape: \"5 minutes a day saves you an hour every week\" - a benefit and a number in one line.\nForbidden: spam words, exaggerated promises, or heavy caps."
 },
 {
   "id": "mkt-partner-list",
@@ -975,16 +983,16 @@ window.PROMPTS.push(
     "marketing",
     "growth"
   ],
-  "ar": "عايز شركاء يوزّعوا [المنتج] لجمهور [الوصف].\nاعملي:\n1. 4 أنواع شركاء مناسبين وسبب الملاءمة.\n2. معايير تصفية (حجم جمهور، توافق، تكرار، سمعة).\n3. 10 أسئلة أبحث بيها على لينكدإن/جوجل.\n4. رسالة أولى قصيرة (4 سطور) تفتح باب.\n5. إيه اللي أعرضه مقابل التعاون.\n6. علامات إن الشريك مش مناسب.\nممنوع: أسماء شركات مش متأكد إنها موجودة.",
-  "en": "I want partners who can distribute [PRODUCT] to [AUDIENCE].\nGive me:\n1. Four partner types that fit, and why.\n2. Screening criteria (audience size, fit, overlap, reputation).\n3. Ten search queries for LinkedIn or Google.\n4. A four-line first message that opens a door.\n5. What I offer in return.\n6. Signs a partner isn't a fit.\nForbidden: naming companies you aren't sure exist."
+  "ar": "عايز شركاء يوزّعوا [المنتج] لجمهور [الوصف].\nاعملي:\n1. 4 أنواع شركاء مناسبين وسبب الملاءمة.\n2. معايير تصفية (حجم جمهور، توافق، تكرار، سمعة).\n3. 10 أسئلة أبحث بيها على لينكدإن/جوجل.\n4. رسالة أولى قصيرة (4 سطور) تفتح باب.\n5. إيه اللي أعرضه مقابل التعاون.\n6. علامات إن الشريك مش مناسب.\nمثال على شكل المعيار: «جمهور من 5 لـ 50 ألف، وتفاعل مش أقل من 2%، وبينشر عن المجال نفسه.»\nممنوع: أسماء شركات مش متأكد إنها موجودة.",
+  "en": "I want partners who can distribute [PRODUCT] to [AUDIENCE].\nGive me:\n1. Four partner types that fit, and why.\n2. Screening criteria (audience size, fit, overlap, reputation).\n3. Ten search queries for LinkedIn or Google.\n4. A four-line first message that opens a door.\n5. What I offer in return.\n6. Signs a partner isn't a fit.\nExample criterion shape: \"5k to 50k followers, engagement above 2%, and posts about the same field.\"\nForbidden: naming companies you aren't sure exist."
 },
 {
   "id": "mkt-pricing-tiers",
   "section": "marketing",
   "title_ar": "تسعير بثلاث باقات",
   "title_en": "Pricing in three tiers",
-  "desc_ar": "تقسيم الخدمة لثلاث باقات بفرق واضح، واسم لكل باقة.",
-  "desc_en": "Splits a service into three tiers with clear differences and names.",
+  "desc_ar": "منطق الأرقام: الفرق بين الباقات، وأقل سعر مربح، وإزاي الناس تطلع للأعلى.",
+  "desc_en": "The number logic: the gap between tiers, the lowest profitable price, and how people move up.",
   "tags_ar": [
     "تسعير",
     "باقات",
@@ -997,16 +1005,16 @@ window.PROMPTS.push(
     "services",
     "price"
   ],
-  "ar": "عايز أسعّر [الخدمة] في 3 باقات.\nاعملي:\n1. اسم لكل باقة يعبّر عن المستوى.\n2. إيه اللي في كل باقة، وإيه اللي بيتغير بينهم.\n3. الباقة الوسطى تكون الأوضح قيمة.\n4. إيه اللي مايتحطش في أي باقة (يخلي العميل يسأل).\n5. منطق السعر: نسبة الفرق بين الباقات.\n6. 3 اعتراضات على السعر وردود عليها.\nممنوع: أرقام نهائية بدون ما أقولك التكلفة والجمهور.",
-  "en": "I want to price [SERVICE] in three tiers.\nGive me:\n1. A name per tier that signals its level.\n2. What each tier includes and what changes between them.\n3. Make the middle tier the clearest value.\n4. What stays out of every tier (so clients ask).\n5. Pricing logic: the ratio between tiers.\n6. Three price objections with answers.\nForbidden: final numbers before I give you cost and audience."
+  "ar": "عايز أسعّر [الخدمة] في 3 باقات، والتكلفة الحقيقية عليّا [التكلفة]، والجمهور [الوصف].\nاعملي:\n1. المتغير اللي أفرّق بيه بين الباقات (عدد الاستخدامات، السرعة، الدعم، أو المستوى)، وليه هو الأنسب لخدمتي.\n2. منطق الأرقام: نسبة الفرق بين كل باقة واللي بعدها، ومكان الباقة الوسطى عشان تبان أوضح قيمة.\n3. أقل سعر أقدر أنزل له من غير خسارة، والباقة اللي لازم تفضل مربحة مهما حصل.\n4. إيه اللي يتشال من الباقة الأرخص عشان الناس تطلع للأعلى، وإيه اللي يخلي الطلوع يستاهل.\n5. 3 اعتراضات على السعر وردود عليها بالأرقام.\n6. إشارات إن السعر أقل من اللازم أو أعلى من السوق، وإزاي أختبرها في شهر.\nمثال على شكل المخرجات: «الباقة الوسطى 2.5 ضعف الأساسية، وفيها ضعف عدد الاستخدامات + دعم أسرع.»\nممنوع: أرقام نهائية من غير التكلفة والجمهور، أو خصم دائم بياكل الهامش.",
+  "en": "I want to price [SERVICE] in three tiers. My real cost is [COST] and my audience is [DESCRIPTION].\nGive me:\n1. The variable I split the tiers by (usage limits, speed, support, or level), and why it fits my service.\n2. The number logic: the gap between each tier and the next, and where the middle tier sits so it reads as the best value.\n3. The lowest price I can go to without losing money, and the tier that must stay profitable whatever happens.\n4. What comes out of the cheapest tier so people move up, and what makes moving up worth it.\n5. Three price objections and answers backed by numbers.\n6. Signals that the price is too low or above the market, and how to test it in a month.\nExample output shape: \"The middle tier is 2.5x the basic one, with double the usage limit and faster support.\"\nForbidden: final numbers without the cost and the audience, or a permanent discount that eats the margin."
 },
 {
   "id": "mkt-landing-sections",
   "section": "marketing",
-  "title_ar": "ترتيب أقسام صفحة هبوط",
-  "title_en": "Ordering landing page sections",
-  "desc_ar": "ترتيب الأقسام اللي بيقلل التشتت ويزود التحويل.",
-  "desc_en": "Section order that reduces distraction and lifts conversion.",
+  "title_ar": "إعادة ترتيب صفحة هبوط موجودة",
+  "title_en": "Reordering an existing landing page",
+  "desc_ar": "تشخيص ترتيب صفحة موجودة: إيه اللي يتقدم، يتأخر، أو يتشال.",
+  "desc_en": "Audits an existing page's order: what moves up, what moves down, what goes.",
   "tags_ar": [
     "صفحة هبوط",
     "تحويل",
@@ -1019,8 +1027,8 @@ window.PROMPTS.push(
     "structure",
     "marketing"
   ],
-  "ar": "عايز صفحة هبوط لـ[المنتج] والجمهور [الوصف] والهدف [تسجيل/شراء].\nرتّب الأقسام:\n1. أول شاشة: وعد + دليل + زر.\n2. الأقسام اللي بعدها بالترتيب وسبب كل قسم.\n3. فين أحط الأسعار، والأسئلة الشائعة، والآراء.\n4. إيه اللي أشيله تمامًا.\n5. نسخة نصية قصيرة لكل قسم (3 سطور).\n6. 3 أخطاء بتقلل التحويل في النوع ده من الصفحات.\nممنوع: أقسام بدون سبب، أو نص طويل في أول شاشة.",
-  "en": "I need a landing page for [PRODUCT], audience [DESCRIPTION], goal [SIGNUP / PURCHASE].\nOrder the sections:\n1. First screen: promise, proof, button.\n2. The sections after it in order, with the reason for each.\n3. Where pricing, FAQ and testimonials go.\n4. What to remove entirely.\n5. Short copy for each section (three lines).\n6. Three conversion mistakes common to this page type.\nForbidden: sections with no reason, or long copy above the fold."
+  "ar": "عندي صفحة هبوط موجودة لـ[المنتج]، والجمهور [الوصف]، والهدف [تسجيل / شراء]، ومعدل التحويل [النسبة لو معروفة].\nالأقسام الحالية بالترتيب: [اكتب الأقسام زي ما هي].\nاعملي:\n1. ترتيب مقترح للأقسام، وسبب نقل كل قسم في سطر.\n2. الأقسام اللي مكانها غلط دلوقتي، وإيه اللي بيخسره الزائر بسببها.\n3. إيه اللي يتشال تمامًا، وإيه اللي يتدمج مع غيره.\n4. فين أحط الأسعار والأسئلة الشائعة والآراء، وليه.\n5. 3 أخطاء في الترتيب بتقلل التحويل في النوع ده من الصفحات.\n6. أول تعديل أعمله النهاردة، وإزاي أقيس فرقه.\nمثال على شكل المخرجات: «انقل قسم الآراء تحت السعر — الزائر بيشوف الدليل بعد ما يعرف السعر.»\nممنوع: أقسام بدون سبب، أو إعادة كتابة نصوص الصفحة كلها؛ سيب الكتابة للبرومبت اللي بيكتب الصفحة.",
+  "en": "I have an existing landing page for [PRODUCT], audience [DESCRIPTION], goal [signup / purchase], current conversion rate [RATE IF KNOWN].\nThe current sections, in order: [PASTE THE SECTIONS AS THEY ARE].\nDo this:\n1. A proposed order for the sections, with a one-line reason for each move.\n2. The sections that are in the wrong place now, and what the visitor loses because of it.\n3. What gets removed entirely, and what gets merged into something else.\n4. Where pricing, FAQ and testimonials belong, and why.\n5. Three ordering mistakes that lower conversion on this type of page.\n6. The first change to make today, and how to measure its effect.\nExample output shape: \"Move testimonials below the price: the visitor sees the proof after they know the price.\"\nForbidden: sections without a reason, or rewriting all the page copy; leave the writing to the prompt that writes the page."
 }
 ,
 {
@@ -1038,8 +1046,8 @@ window.PROMPTS.push(
     "paid ad",
     "instagram",
     "ads"],
-  "ar": "بعلن عن [المنتج / الخدمة] بسعر [السعر]، للجمهور [الوصف] في [المحافظة / المنطقة]، والهدف من الحملة [رسائل / مبيعات / زيارات للمتجر / حجوزات].\nأقوى حاجة عندي: [الميزة]، وأكبر اعتراض بيقابلني: [الاعتراض].\nاكتب لي إعلان ممول:\n1. ثلاث نسخ للنص الأساسي (Primary text) بزوايا مختلفة: مشكلة وحل، نتيجة قبل وبعد، وسؤال مباشر للجمهور.\n2. كل نسخة تبدأ بهوك في أول 8 كلمات، وتشرح الفايدة في سطرين، وتقفل بدعوة واحدة واضحة.\n3. خمس عناوين (Headline) في 40 حرف أو أقل، وخمس أوصاف (Description) في 30 حرف أو أقل.\n4. نسخة قصيرة جدًا للـStories والريلز: 3 سطور وكلام على الشاشة في 6 لقطات.\n5. اقترح زاوية استهداف واحدة وسبب اختيارها، وقول إيه اللي لازم يتقاس بعد 3 أيام.\nشكل المخرجات: [Primary text x3] + [Headlines x5] + [Descriptions x5] + [Stories script] + [Targeting and measurement].\nممنوع: وعود مضمونة، أو كلام عن «الأفضل في مصر»، أو أرقام من غير مصدر، أو إيموجي زيادة.",
-  "en": "I am advertising [PRODUCT / SERVICE] at [PRICE] to [AUDIENCE] in [CITY / AREA], and the campaign goal is [MESSAGES / SALES / STORE VISITS / BOOKINGS].\nMy strongest point is [BENEFIT], and the biggest objection I hear is [OBJECTION].\nWrite a paid ad:\n1. Three primary-text versions with different angles: problem and solution, before and after, and a direct question to the audience.\n2. Each version opens with a hook in the first eight words, explains the benefit in two lines, and closes with one clear call to action.\n3. Five headlines of 40 characters or fewer, and five descriptions of 30 characters or fewer.\n4. A very short Stories and Reels version: three lines of copy plus on-screen text across six frames.\n5. Suggest one targeting angle with a reason, and say what should be measured after three days.\nOutput shape: [PRIMARY TEXT x3] + [HEADLINES x5] + [DESCRIPTIONS x5] + [STORIES SCRIPT] + [TARGETING AND MEASUREMENT].\nForbidden: guaranteed results, best-in-Egypt claims, unsourced numbers, or emoji stuffing."
+  "ar": "بعلن عن [المنتج / الخدمة] بسعر [السعر]، للجمهور [الوصف] في [المحافظة / المنطقة]، والهدف من الحملة [رسائل / مبيعات / زيارات للمتجر / حجوزات].\nأقوى حاجة عندي: [الميزة]، وأكبر اعتراض بيقابلني: [الاعتراض].\nاكتب لي إعلان ممول:\n1. ثلاث نسخ للنص الأساسي (Primary text) بزوايا مختلفة: مشكلة وحل، نتيجة قبل وبعد، وسؤال مباشر للجمهور.\n2. كل نسخة تبدأ بهوك في أول 8 كلمات، وتشرح الفايدة في سطرين، وتقفل بدعوة واحدة واضحة.\n3. خمس عناوين (Headline) في 40 حرف أو أقل، وخمس أوصاف (Description) في 30 حرف أو أقل.\n4. نسخة قصيرة جدًا للـStories والريلز: 3 سطور وكلام على الشاشة في 6 لقطات.\n5. اقترح زاوية استهداف واحدة وسبب اختيارها، وقول إيه اللي لازم يتقاس بعد 3 أيام.\nشكل المخرجات: [3 نصوص أساسية] + [5 عناوين] + [5 أوصاف] + [سكربت ستوري] + [الاستهداف والقياس].\nممنوع: وعود مضمونة، أو كلام عن «الأفضل في مصر»، أو أرقام من غير مصدر، أو إيموجي زيادة.",
+  "en": "I am advertising [PRODUCT / SERVICE] at [PRICE] to [AUDIENCE] in [CITY / AREA], and the campaign goal is [MESSAGES / SALES / STORE VISITS / BOOKINGS].\nMy strongest point is [BENEFIT], and the biggest objection I hear is [OBJECTION].\nWrite a paid ad:\n1. Three primary-text versions with different angles: problem and solution, before and after, and a direct question to the audience.\n2. Each version opens with a hook in the first eight words, explains the benefit in two lines, and closes with one clear call to action.\n3. Five headlines of 40 characters or fewer, and five descriptions of 30 characters or fewer.\n4. A very short Stories and Reels version: three lines of copy plus on-screen text across six frames.\n5. Suggest one targeting angle with a reason, and say what should be measured after three days.\nOutput shape: [3 primary texts] + [5 headlines] + [5 descriptions] + [stories script] + [targeting and measurement].\nForbidden: guaranteed results, best-in-Egypt claims, unsourced numbers, or emoji stuffing."
 },
 {
   "id": "mkt-small-business-plan",
@@ -1056,7 +1064,7 @@ window.PROMPTS.push(
     "small business",
     "budget",
     "content"],
-  "ar": "عندي [نوع المشروع] في [المكان]، ببيع [المنتج / الخدمة] بسعر [السعر]، وعميلی الأساسي [الوصف].\nميزانيتي للتسويق [المبلغ] في الشهر، والوقت اللي أقدر أديه [عدد ساعات] في الأسبوع.\nاعمل لي خطة 30 يوم:\n1. حدد قناة أساسية واحدة وقناة ثانية للتجربة، وسبب اختيار كل واحدة لمشروعي تحديدًا.\n2. قسم الميزانية على بنود واضحة بالنسب والمبلغ بالجنيه.\n3. جدول أسبوعي: كل أسبوع هدف واحد، ومحتوى الأسبوع (بوستات، رسائل، عروض)، والمهمة اليومية في سطر.\n4. قائمة 10 أفكار محتوى مبنية على أسئلة العملاء الفعلية، مش محتوى عام.\n5. الأرقام اللي أقيسها كل أسبوع ورقم مستهدف واقعي لكل واحدة.\n6. اعتراضات العملاء المتوقعة والرد عليها في سطر لكل اعتراض.\nشكل المخرجات: [الخطة] + [جدول الأسبوع] + [10 أفكار] + [مؤشرات ومستهدفات] + [الاعتراضات].\nممنوع: خطة على 6 قنوات في نفس الشهر، أو أرقام مستهدفة من غير منطق، أو نصائح عامة زي «انشر بانتظام».",
+  "ar": "عندي [نوع المشروع] في [المكان]، ببيع [المنتج / الخدمة] بسعر [السعر]، وعميلي الأساسي [الوصف].\nميزانيتي للتسويق [المبلغ] في الشهر، والوقت اللي أقدر أديه [عدد ساعات] في الأسبوع.\nاعمل لي خطة 30 يوم:\n1. حدد قناة أساسية واحدة وقناة ثانية للتجربة، وسبب اختيار كل واحدة لمشروعي تحديدًا.\n2. قسم الميزانية على بنود واضحة بالنسب والمبلغ بالجنيه.\n3. جدول أسبوعي: كل أسبوع هدف واحد، ومحتوى الأسبوع (بوستات، رسائل، عروض)، والمهمة اليومية في سطر.\n4. قائمة 10 أفكار محتوى مبنية على أسئلة العملاء الفعلية، مش محتوى عام.\n5. الأرقام اللي أقيسها كل أسبوع ورقم مستهدف واقعي لكل واحدة.\n6. اعتراضات العملاء المتوقعة والرد عليها في سطر لكل اعتراض.\nشكل المخرجات: [الخطة] + [جدول الأسبوع] + [10 أفكار] + [مؤشرات ومستهدفات] + [الاعتراضات].\nممنوع: خطة على 6 قنوات في نفس الشهر، أو أرقام مستهدفة من غير منطق، أو نصائح عامة زي «انشر بانتظام».",
   "en": "I run [BUSINESS TYPE] in [LOCATION], selling [PRODUCT / SERVICE] at [PRICE], and my main customer is [DESCRIPTION].\nMy marketing budget is [AMOUNT] per month, and I can give it [HOURS] per week.\nBuild me a 30-day plan:\n1. Pick one primary channel and one test channel, with the reason each fits my business specifically.\n2. Split the budget into clear line items with percentages and the amount in EGP.\n3. A weekly table: one goal per week, the week's content (posts, messages, offers), and the daily task in one line.\n4. Ten content ideas based on real customer questions, not generic content.\n5. The numbers I check weekly and a realistic target for each.\n6. Likely customer objections with a one-line answer for each.\nOutput shape: [PLAN] + [WEEKLY TABLE] + [10 IDEAS] + [METRICS AND TARGETS] + [OBJECTIONS].\nForbidden: a plan spread over six channels in one month, invented targets, or advice like post consistently."
 },
 {
