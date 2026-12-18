@@ -18,7 +18,7 @@ window.PROMPTS.push(
 1. ملخص من 3 أسطر يقول مين أنا وإيه أقوى نتيجة عندي.
 2. الخبرات بترتيب من الأحدث، ولكل وظيفة: سطر مسؤولية + 2 إنجاز بأرقام.
 3. المهارات مقسمة: تقنية، وأدوات، وشخصية (3 لكل نوع كحد أقصى).
-4. التعليم والشهادات في آخر صفحة.
+4. التعليم والشهادات في نهاية الصفحة.
 القواعد: صفحة واحدة، ممنوع "مسؤول عن" بدون نتيجة، وممنوع أي معلومة مش موجودة في اللي كتبته. لو رقم ناقص، حط مكانه [رقم] وأشر عليه.
 في النهاية: قائمة الأرقام اللي محتاج أحسبها قبل الإرسال.`,
   en: `Write my CV from this information:
@@ -28,7 +28,7 @@ Deliver:
 1. A three-line summary: who I am and my strongest result.
 2. Experience newest first; for each role, one responsibility line plus 2 achievements with numbers.
 3. Skills split into technical, tools, and interpersonal (3 max each).
-4. Education and certificates on the last page.
+4. Education and certificates at the end of the page.
 Rules: one page, no "responsible for" without an outcome, and nothing that is not in what I wrote. If a number is missing, put [number] and flag it.
 Finally: the list of numbers I need to work out before sending.`
 },
@@ -106,7 +106,7 @@ Finally: a 120-word version if the email asks for brevity.`
 1. عشر أسئلة متوقعة: أربعة عامة، أربعة تقنية أو تخصصية، واثنين عن السلوك.
 2. لكل سؤال: إيه اللي بيدور عليه المحاور فعلاً، وهيكل إجابة من 3 نقاط، ومثال من خبرتي لو ينفع.
 3. ثلاثة أسئلة صعبة قد يسألها لو ضغطوا، وإزاي أجاوب بصدق من غير ما أبان ضعيف.
-4. خمسة أسئلة أسألها أنا، وكل سؤال يوضح إنني فهمت الدور.
+4. سؤال الراتب والتوقيت: إزاي أجاوب «الراتب المتوقع» و«إمتى تقدر تبدأ» من غير رقم مخترع ومن غير التزام بتاريخ مش مضمون.
 5. الأسئلة اللي محتاج أجهز لها رقم أو مثال قبل المقابلة.
 القواعد: ممنوع إجابات جاهزة طويلة، وكل إجابة 30 ثانية كحد أقصى.`,
   en: `I have an interview for [TITLE] at [COMPANY], with my background: [YOUR EXPERIENCE].
@@ -114,7 +114,7 @@ Give me:
 1. Ten likely questions: four general, four technical, and two behavioral.
 2. For each: what the interviewer is really probing, a 3-point answer structure, and an example from my experience if it fits.
 3. Three harder follow-ups if they push, and how to answer honestly without sounding weak.
-4. Five questions for me to ask, each showing I understood the role.
+4. The salary and timing questions: how to answer "expected salary" and "when can you start" without inventing a number or committing to a date I cannot hold.
 5. The questions I need a number or an example ready for.
 Rules: no long memorized answers, and 30 seconds max per answer.`
 },
@@ -127,10 +127,10 @@ Rules: no long memorized answers, and 30 seconds max per answer.`
   desc_en: "A real interview, one question at a time, scored as you go.",
   tags_ar: ["مقابلة", "تدريب", "تفاعل", "تقييم"],
   tags_en: ["mock interview", "practice", "feedback", "evaluation"],
-  ar: `كن محاوِراً في مقابلة لوظيفة [المسمى] في [المجال].
+  ar: `خد دور المحاوِر في مقابلة لوظيفة [المسمى] في [المجال].
 قواعدك:
 1. اسأل سؤالاً واحداً في كل رسالة، واستنى جوابي، ومتسألش سؤالين مع بعض.
-2. بعد كل جواب: قيّمه في ثلاثة أسطر (ما نجح، ما نقص، وكيف يقال أفضل).
+2. بعد كل جواب: قيّمه في ثلاثة أسطر (اللي نجح، اللي نقص، وإزاي يتقال أحسن).
 3. اسأل أسئلة متابعة زي محاور حقيقي لو الجواب كان عام.
 4. متجاملنيش: الجواب الضعيف قول إنه ضعيف واذكر السبب.
 5. بعد 6 أسئلة: تقييم عام، أقوى جوابين، أضعف جوابين، وثلاث نقاط أتدرب عليها.
@@ -163,7 +163,8 @@ Start with the first question, no introduction.`
 3. الجملة اللي تربط ده بالوظيفة دي تحديداً.
 4. ليه أنا هنا الآن (سبب إيجابي، مش "أبحث عن فرصة جديدة").
 القواعد: ممنوع تحكي تاريخك كله، ممنوع كلام عن طموحات بعيدة عن الدور، والطول 150 كلمة كحد أقصى.
-اعطني 3 نسخ: محافظة، متوسطة، وجسورة. وقول أي واحدة تناسب مقابلة أولى وأي واحدة تناسب مقابلة مع مدير مباشر.`,
+اعطني 3 نسخ: محافظة، متوسطة، وجسورة. وقول أي واحدة تناسب مقابلة أولى وأي واحدة تناسب مقابلة مع مدير مباشر.
+مثال على الشكل: «أنا محاسب بخبرة 6 سنين في القطاع الطبي، وأكبر إنجاز عندي إني قفلت الحسابات الشهرية في 3 أيام بدل 7. اللي جابني هنا إن الشركة بتفتح فرع جديد، وعايز أكون مسؤول عن إعداد حساباته». غيّر التفاصيل حسب معلوماتك.`,
   en: `Write my answer to "tell me about yourself" for [TITLE].
 My details: [CURRENT ROLE, TOP ACHIEVEMENT, WHY THIS JOB INTERESTS ME].
 Structure in 90 seconds:
@@ -172,7 +173,8 @@ Structure in 90 seconds:
 3. The sentence linking that to this specific job.
 4. Why I am here now (a positive reason, not "looking for a new opportunity").
 Rules: do not narrate your whole history, no ambitions unrelated to the role, and 150 words max.
-Give me three versions: conservative, balanced, and bold. Say which suits a first interview and which suits a hiring manager.`
+Give me three versions: conservative, balanced, and bold. Say which suits a first interview and which suits a hiring manager.
+Example of the shape: 'I am an accountant with six years in healthcare, and my biggest result is closing the monthly books in three days instead of seven. What brings me here is the new branch the company is opening, and I want to own setting up its accounts.' Adapt the details to your own.`
 },
 {
   id: "career-salary",
@@ -205,32 +207,34 @@ Rules: no invented figures; if my information is thin, say what I need to find o
 {
   id: "career-linkedin",
   section: "career",
-  title_ar: "تحسين لينكدإن",
-  title_en: "Improve your LinkedIn",
-  desc_ar: "عنوان ونبذة يخليك تلاقى فرص بدل ما تبحث.",
-  desc_en: "A headline and about section that bring opportunities to you.",
+  title_ar: "نبذة لينكدإن (About)",
+  title_en: "Your LinkedIn About section",
+  desc_ar: "نبذة 4 فقرات وكلمات مفتاحية، والفرق بينها وبين العنوان.",
+  desc_en: "A four-paragraph About, the keywords inside it, and how it differs from the headline.",
   tags_ar: ["لينكدإن", "بروفايل", "وظيفة", "شبكة"],
   tags_en: ["linkedin", "profile", "job", "network"],
-  ar: `حسّن بروفايلي على لينكدإن.
-الحالي: [الصق العنوان والنبذة].
+  ar: `حسّن نبذة لينكدإن (About) بتاعتي.
+الحالي: [الصق النبذة].
 الهدف: [وظيفة معينة / عملاء / ظهور كخبير]، والسوق [البلد].
 اعطني:
-1. خمسة عناوين (headline) 120 حرفاً كحد أقصى، بزوايا مختلفة.
+1. سطر أول يشد لوحده قبل «شوف المزيد»، ونسختين بديلتين ليه.
 2. نبذة من 4 فقرات قصيرة: مين أنا، إيه بعمله، أقوى إنجاز، وإيه اللي بيدور عليه.
-3. أول سطر في النبذة لازم يشد لوحده قبل "شوف المزيد".
-4. خمس كلمات مفتاحية يبحث بيها من يوظف شخص زيك.
-5. ثلاث منشورات أولى أبدأ بيها.
-القواعد: ممنوع "شغوف" و"قائد"، وممنوع حشو كلمات مفتاحية، وكل جملة لازم تكون صادقة وممكن الدفاع عنها في مقابلة.`,
-  en: `Improve my LinkedIn profile.
-Current: [PASTE HEADLINE AND ABOUT].
+3. خمس كلمات مفتاحية تتحط جوه النبذة، وقولي في أي جملة بالظبط.
+4. ثلاث منشورات أولى أبدأ بيها بعد ما أعدّل النبذة.
+5. إيه اللي يتشال من النبذة القديمة، وليه.
+القواعد: ممنوع "شغوف" و"قائد"، وممنوع حشو كلمات مفتاحية، وكل جملة لازم تكون صادقة وممكن الدفاع عنها في مقابلة.
+العنوان (headline) له برومبت لوحده: «عنوان لينكدإن».`,
+  en: `Improve my LinkedIn About section.
+Current: [PASTE ABOUT].
 Goal: [A SPECIFIC ROLE / CLIENTS / EXPERT VISIBILITY], market: [COUNTRY].
 Give me:
-1. Five headlines, 120 characters max, with different angles.
-2. A four-paragraph about section: who I am, what I do, strongest achievement, what I am looking for.
-3. A first line that earns the "see more" click.
-4. Five keywords someone hiring for my profile would search.
-5. Three starter posts.
-Rules: no "passionate" or "visionary", no keyword stuffing, and every line must be honest and defensible in an interview.`
+1. A first line that earns the "see more" click, plus two alternatives.
+2. A four-paragraph About: who I am, what I do, strongest achievement, what I am looking for.
+3. Five keywords to place inside the About, and the exact sentence each one sits in.
+4. Three starter posts to publish after the rewrite.
+5. What to cut from the old About, and why.
+Rules: no "passionate" or "visionary", no keyword stuffing, and every line must be honest and defensible in an interview.
+The headline has its own prompt: «Your LinkedIn headline».`
 },
 {
   id: "career-resignation",
@@ -261,30 +265,32 @@ Rules: professional tone, and no commitment to a notice period that is not in my
 {
   id: "career-reference",
   section: "career",
-  title_ar: "طلب توصية",
-  title_en: "Ask for a recommendation",
-  desc_ar: "طلب سهل يرد عليه المشغول في دقيقتين.",
-  desc_en: "A request a busy person can answer in two minutes.",
+  title_ar: "طلب توصية على لينكدإن",
+  title_en: "Ask for a LinkedIn recommendation",
+  desc_ar: "رسالة قصيرة لتوصية على لينكدإن، يرد عليها المشغول في دقيقتين.",
+  desc_en: "A short ask for a LinkedIn recommendation a busy person can answer in two minutes.",
   tags_ar: ["توصية", "مرجع", "شبكة", "طلب"],
   tags_en: ["reference", "recommendation", "network", "ask"],
-  ar: `محتاج أطلب توصية من [الشخص ودوره] لـ[الهدف: وظيفة / لينكدإن / دراسة].
+  ar: `محتاج أطلب توصية على لينكدإن من [الشخص ودوره]، وأنا بقدم على [الهدف].
 اكتب رسالة طلب:
 1. افتتاحية تذكّر بالسياق في سطر (إمتى واشتغلنا إزاي).
-2. الطلب محدد: توصية مكتوبة ولا مكالمة، ولكام، وفي إيه.
+2. الطلب محدد: توصية على لينكدإن في 3 أسطر، وفي إيه بالتحديد (مش «شكرًا على مجهودك»).
 3. ثلاث نقاط أسهّل عليه: مشروع معين، نتيجة، وسلوك.
 4. مهلة واضحة، وتأكيد إن الرفض مفهوم.
 5. طريقة تسهيل الرد: صيغة جاهزة يعدلها، أو 3 أسئلة يجاوب عليها.
 القواعد: 130 كلمة كحد أقصى، بدون مبالغة في المجاملة، وبدون إحراج لو مش قريب منه.
-في النهاية: رسالة شكر بعد ما يرد، ورسالة تذكير مهذبة بعد 5 أيام.`,
-  en: `I need to ask [PERSON AND ROLE] for a recommendation for [PURPOSE: job / LinkedIn / study].
+في النهاية: رسالة شكر بعد ما يرد، ورسالة تذكير مهذبة بعد 5 أيام.
+لو محتاج توصية مكتوبة مفصلة لمنحة أو دراسة، ده برومبت تاني: «طلب توصية من مدير أو دكتور».`,
+  en: `I need to ask [PERSON AND ROLE] for a LinkedIn recommendation, and I am applying for [PURPOSE].
 Write the request message:
 1. An opening line recalling the context (when and how we worked together).
-2. A specific ask: written recommendation or a call, for what, covering what.
+2. A specific ask: a three-line LinkedIn recommendation covering what exactly (not "thanks for your effort").
 3. Three points that make it easy: a specific project, a result, and a behavior.
 4. A clear deadline, and acknowledgment that declining is fine.
 5. A way to make replying easy: a template they can edit, or three questions they answer.
 Rules: 130 words max, no over-the-top flattery, and no awkwardness if we are not close.
-Finally: a thank-you message after they reply, and a polite reminder after five days.`
+Finally: a thank-you message after they reply, and a polite reminder after five days.
+If you need a longer written recommendation for a scholarship or a degree, that is a different prompt: «Asking for a recommendation».`
 },
 {
   id: "career-first-30-days",
@@ -321,7 +327,7 @@ Rules: every item actionable, and nothing about "making an impression".`
   section: "career",
   title_ar: "تحويل شغلك لإنجازات قابلة للقياس",
   title_en: "Turn duties into measurable achievements",
-  desc_ar: "من «كنت بمسؤول عن» لسطر فيه نتيجة ورقم.",
+  desc_ar: "من «كنت مسؤول عن» لسطر فيه نتيجة ورقم.",
   desc_en: "From 'responsible for' to a line with a result and a number.",
   tags_ar: ["إنجازات", "سيرة", "أرقام", "STAR"],
   tags_en: ["achievements", "cv", "metrics", "star"],
@@ -334,7 +340,8 @@ Rules: every item actionable, and nothing about "making an impression".`
 4. الطول: سطر واحد، 20 كلمة كحد أقصى.
 5. لكل سطر: الطريقة اللي أقيس بيها الأثر لو مش موجود.
 في النهاية: أهم 5 إنجازات للوظيفة المستهدفة [المسمى]، وأي مهمة مالهاش إنجاز واضح وإزاي أعالجها.
-القواعد: ممنوع مبالغة، وممنوع نسبة إنجاز لفريق كله لوحدي.`,
+القواعد: ممنوع مبالغة، وممنوع نسبة إنجاز لفريق كله لوحدي.
+مثال: «كنت مسؤول عن متابعة العملاء» تبقى «تابعت 120 عميل في الشهر، وقلّلت الشكاوى المتكررة 30% في 4 شهور».`,
   en: `These are my duties:
 [LIST DUTIES OR JOB DESCRIPTION].
 Turn each into an achievement line:
@@ -344,7 +351,8 @@ Turn each into an achievement line:
 4. Length: one line, 20 words max.
 5. For each line, how I would measure the impact if it is not tracked.
 Finally: the top 5 achievements for the target role [TITLE], and any duty with no clear achievement and how to handle it.
-Rules: no exaggeration, and never claim a team result alone.`
+Rules: no exaggeration, and never claim a team result alone.
+Example: "responsible for following up with customers" becomes "followed up with 120 customers a month and cut repeat complaints by 30% in four months".`
 },
 {
   "id": "career-portfolio",
@@ -415,10 +423,10 @@ Rules: no exaggeration, and never claim a team result alone.`
 {
   "id": "career-follow-up",
   "section": "career",
-  "title_ar": "إيميل متابعة بعد المقابلة",
-  "title_en": "A follow-up after the interview",
-  "desc_ar": "رسالة قصيرة بتضيف حاجة، مش مجرد «شكرًا على وقتك».",
-  "desc_en": "A short note that adds something, not just thanks for your time.",
+  "title_ar": "متابعة بعد المقابلة لو مردوش",
+  "title_en": "Following up when they go quiet",
+  "desc_ar": "متابعة بعد أسبوع لو مردوش، وإغلاق الملف بذوق.",
+  "desc_en": "A one-week follow-up if they go quiet, and how to close it politely.",
   "tags_ar": [
     "مقابلة",
     "متابعة",
@@ -431,8 +439,8 @@ Rules: no exaggeration, and never claim a team result alone.`
     "email",
     "job"
   ],
-  "ar": "عملت مقابلة لـ[الوظيفة] يوم [اليوم] مع [الاسم/الدور].\nاللي اتكلمنا فيه: [النقاط].\nالسؤال اللي اتأخرت فيه أو مش جاوبته كويس: [السؤال].\n1. الإيميل: 5 أسطر كحد أقصى — شكر محدد، جملة تربط حاجة اتكلمنا فيها بخبرتك، وإضافة واحدة (إجابة أفضل للسؤال، رابط شغلك، فكرة نفذتها).\n2. التوقيت: إمتى تبعته (خلال 24 ساعة، مش فورًا بعد المقابلة)، وإمتى تعمل متابعة تانية (بعد أسبوع لو مردوش).\n3. المتابعة التانية: 3 أسطر بس، بتراجع الاهتمام وتفتكر بموعد الرد.\n4. لو مردوش: إمتى توقف، وإزاي تحافظ على العلاقة (رسالة واحدة أخيرة، وربط على لينكدإن).\n5. اللي تتجنبه: الإلحاح، تبرير إجابة ضعيفة أكتر من مرة، وطلب قرار.\nالإخراج: الإيميل الأول + المتابعة + رسالة الإغلاق + نسخة واتساب لو التواصل بيحصل عليه.",
-  "en": "I interviewed for [ROLE] on [DAY] with [NAME / ROLE].\nWe discussed: [POINTS].\nThe question I stumbled on: [QUESTION].\n1. The email: five lines max, specific thanks, one line tying something discussed to your experience, and one addition (a better answer, a link to your work, an idea you implemented).\n2. Timing: when to send it (within 24 hours, not right after), and when to follow up again (a week later if no reply).\n3. Second follow-up: three lines only, restating interest and asking about the timeline.\n4. No reply: when to stop, and how to keep the relationship (one final message, a LinkedIn connection).\n5. Avoid: nagging, re-justifying a weak answer more than once, and demanding a decision.\nOutput: the first email, the follow-up, the closing message, and a WhatsApp version if that is the channel."
+  "ar": "عملت مقابلة لـ[الوظيفة] يوم [اليوم] مع [الاسم/الدور]، وبعدها [مردوش / قالوا هيردوا بعد أسبوع].\n1. الجدول: إيميل شكر خلال 24 ساعة (برومبت «إيميل شكر بعد المقابلة»)، متابعة بعد أسبوع، وإغلاق بعد 10 أيام من غير رد.\n2. المتابعة: 3 أسطر بس — تذكير بالوظيفة، إشارة لموعد الرد اللي وعدوا بيه، وسؤال واحد مباشر عن الخطوة الجاية.\n3. لو ردوا «لسه بنقرر»: إزاي ترد في سطرين وتحدد موعد متابعة جديد.\n4. الإغلاق: سطرين يحافظوا على العلاقة ويسيبوا الباب مفتوح، بدون عتاب.\n5. نسخة واتساب لو التواصل بيحصل عليه.\n6. اللي تتجنبه: الإلحاح، تبرير إجاباتك تاني، طلب قرار، وتكرار الشكر اللي بعتّه.\nمثال على المتابعة: «أهلاً، بتابع بخصوص وظيفة [الوظيفة]، وكنت فهمت إن الرد هيكون بعد أسبوع. لو لسه في مرحلة القرار، يكفيني أعرف الموعد المتوقع. شكرًا.»",
+  "en": "I interviewed for [ROLE] on [DAY] with [NAME / ROLE], and since then [no reply / they said they would reply in a week].\n1. The timeline: a thank-you email within 24 hours (see the «Post-interview thank-you email» prompt), a follow-up after one week, and a close after ten days with no reply.\n2. The follow-up: three lines only - the role, the reply date they promised, and one direct question about the next step.\n3. If they say \"still deciding\": how to reply in two lines and set a new follow-up date.\n4. The close: two lines that keep the relationship open, with no reproach.\n5. A WhatsApp version if that is the channel.\n6. Avoid: nagging, re-justifying your answers, demanding a decision, and repeating the thanks you already sent.\nExample follow-up: 'Hi, following up on the [ROLE] role - I understood the decision would come in a week. If you are still deciding, just knowing the expected date is enough. Thank you.'"
 },
 {
   "id": "career-rejection",
@@ -475,8 +483,8 @@ Rules: no exaggeration, and never claim a team result alone.`
     "applying",
     "network"
   ],
-  "ar": "باحث عن عمل في [المجال]، مستواي [المستوى]، وعندي [ساعات] في الأسبوع، ومحتاج أشتغل خلال [المدة].\nاعمل خطة أسبوعية:\n1. الأرقام: كام وظيفة أقدم عليها، كام رسالة تواصل، كام متابعة، كام ساعة تعلّم — بأرقام واقعية مش طموحة زيادة.\n2. الاختيار: 3 أنواع من الفرص (وظائف معلنة، شركات مش معلنة، عمل حر/مؤقت)، وتوزيع الوقت بينهم.\n3. الجودة: الحد الأدنى للتقديم الجيد (تخصيص السيرة، رسالة قصيرة، معرفة شخص في الشركة) — ومتفصلش على الكمية على حساب ده.\n4. التتبع: جدول بسيط (الشركة، التاريخ، المرحلة، الخطوة الجاية، تاريخ المتابعة).\n5. الأيام الصعبة: إيه اللي تعمله في يوم مفيش فيه ردود (تواصل جديد، تحسين ملف، مشروع صغير).\n6. المراجعة: كل أسبوع، 3 أرقام تراجعها، وإيه اللي يتغير لو مفيش تقدم.\nالإخراج: الجدول الأسبوعي + قائمة المهام اليومية + معايير الفرص اللي تستاهل تقديم + خطة 4 أسابيع.",
-  "en": "I am job hunting in [FIELD] at [LEVEL], with [HOURS] a week, and I need to be working within [DURATION].\nBuild a weekly plan:\n1. Numbers: applications, outreach messages, follow-ups, learning hours, with realistic figures rather than aspirational ones.\n2. Sources: three opportunity types (posted jobs, unposted companies, freelance or temporary), and how to split time.\n3. Quality: the minimum for a good application (tailored CV, short note, a contact inside the company), and do not trade this away for volume.\n4. Tracking: a simple table (company, date, stage, next step, follow-up date).\n5. Hard days: what to do on a day with no replies (new outreach, profile improvements, a small project).\n6. Review: three numbers to check weekly, and what changes if there is no progress.\nOutput: the weekly table, daily task list, the criteria for an opportunity worth applying to, and a four-week plan."
+  "ar": "باحث عن عمل في [المجال]، مستواي [المستوى]، وعندي [ساعات] في الأسبوع، ومحتاج أشتغل خلال [المدة].\nاعمل خطة أسبوعية:\n1. الأرقام: كام وظيفة أقدم عليها، كام رسالة تواصل، كام متابعة، كام ساعة تعلّم — بأرقام واقعية مش طموحة زيادة.\n2. الاختيار: 3 أنواع من الفرص (وظائف معلنة، شركات مش معلنة، عمل حر/مؤقت)، وتوزيع الوقت بينهم.\n3. الجودة: الحد الأدنى للتقديم الجيد (تخصيص السيرة، رسالة قصيرة، معرفة شخص في الشركة) — ومتحطش الكمية قبل الجودة.\n4. التتبع: جدول بسيط (الشركة، التاريخ، المرحلة، الخطوة الجاية، تاريخ المتابعة).\n5. الأيام الصعبة: إيه اللي تعمله في يوم مفيش فيه ردود (تواصل جديد، تحسين ملف، مشروع صغير).\n6. المراجعة: كل أسبوع، 3 أرقام تراجعها، وإيه اللي يتغير لو مفيش تقدم.\nالإخراج: الجدول الأسبوعي + قائمة المهام اليومية + معايير الفرص اللي تستاهل تقديم + خطة 4 أسابيع.\nمثال على صف في جدول التتبع: «شركة أ — 12 مارس — مقابلة أولى — أرسل متابعة 19 مارس».",
+  "en": "I am job hunting in [FIELD] at [LEVEL], with [HOURS] a week, and I need to be working within [DURATION].\nBuild a weekly plan:\n1. Numbers: applications, outreach messages, follow-ups, learning hours, with realistic figures rather than aspirational ones.\n2. Sources: three opportunity types (posted jobs, unposted companies, freelance or temporary), and how to split time.\n3. Quality: the minimum for a good application (tailored CV, short note, a contact inside the company), and do not trade this away for volume.\n4. Tracking: a simple table (company, date, stage, next step, follow-up date).\n5. Hard days: what to do on a day with no replies (new outreach, profile improvements, a small project).\n6. Review: three numbers to check weekly, and what changes if there is no progress.\nOutput: the weekly table, daily task list, the criteria for an opportunity worth applying to, and a four-week plan.\nExample tracking row: 'Company A - 12 March - first interview - follow up on 19 March'."
 },
 {
   "id": "career-networking-dm",
@@ -497,7 +505,7 @@ Rules: no exaggeration, and never claim a team result alone.`
     "outreach",
     "job"
   ],
-  "ar": "عايز أبعت رسالة لـ[الاسم]، [الدور] في [الشركة]، وأنا مهتم بـ[المجال/الوظيفة].\n1. الرسالة الأولى: 4 أسطر كحد أقصى — مين أنا في سطر، ليه بكلمه هو بالتحديد (حاجة في شغله مش كلام عام)، سؤال واحد محدد، ومفيش طلب وظيفة.\n2. السؤال: سؤال يجاوب عليه في دقيقة (عن تجربته، عن أداة بيستخدموها، عن نصيحة في مجاله) — مش «ممكن تحكيلي عن الشركة؟».\n3. لو رد: إزاي تكمل الحوار (سؤال تاني، شكر، وطلب صغير جداً زي 10 دقايق كلام).\n4. لو مردش: متابعة واحدة بعد 10 أيام، بجملة واحدة، وبعدها تسيبها.\n5. الممنوع: رسالة طويلة، سيرة مرفقة في أول رسالة، مجاملة زيادة، وطلب إحالة من أول مرة.\nالإخراج: الرسالة + المتابعة + نسخة لو التواصل على تويتر/إنستجرام + رد شكر بعد أي مساعدة.",
+  "ar": "عايز أبعت رسالة لـ[الاسم]، [الدور] في [الشركة]، وأنا مهتم بـ[المجال/الوظيفة].\n1. الرسالة الأولى: 4 أسطر كحد أقصى — مين أنا في سطر، ليه بكلمه هو بالتحديد (حاجة في شغله مش كلام عام)، سؤال واحد محدد، ومفيش طلب وظيفة.\n2. السؤال: سؤال يجاوب عليه في دقيقة (عن تجربته، عن أداة بيستخدموها، عن نصيحة في مجاله) — مش «ممكن تحكيلي عن الشركة؟».\n3. لو رد: إزاي تكمل الحوار (سؤال تاني، شكر، وطلب صغير خالص زي 10 دقايق كلام).\n4. لو مردش: متابعة واحدة بعد 10 أيام، بجملة واحدة، وبعدها تسيبها.\n5. الممنوع: رسالة طويلة، سيرة مرفقة في أول رسالة، مجاملة زيادة، وطلب إحالة من أول مرة.\nالإخراج: الرسالة + المتابعة + نسخة لو التواصل على تويتر/إنستجرام + رد شكر بعد أي مساعدة.",
   "en": "I want to message [NAME], [ROLE] at [COMPANY], and I am interested in [FIELD / ROLE].\n1. First message: four lines max, who I am in one line, why I am writing to them specifically (something in their work, not generic praise), one specific question, and no job request.\n2. The question: one they can answer in a minute (about their experience, a tool they use, advice in the field), not can you tell me about the company.\n3. If they reply: how to continue (one more question, thanks, and a very small ask like ten minutes).\n4. If they do not: one follow-up after ten days, one line, then let it go.\n5. Forbidden: a long message, a CV in the first message, over-complimenting, and asking for a referral the first time.\nOutput: the message, the follow-up, a Twitter or Instagram version, and a thank-you reply for any help."
 },
 {
@@ -541,8 +549,8 @@ Rules: no exaggeration, and never claim a team result alone.`
     "prep",
     "job"
   ],
-  "ar": "عندي مقابلة لـ[الوظيفة] في [الشركة]، ومعايا [المدة] في آخر المقابلة للأسئلة.\n1. الأسئلة اللي تكشف الشغل الحقيقي: 5 أسئلة عن إيه اللي بيتقاس فيه الأداء، شكل اليوم، أصعب حاجة في الدور، وإيه اللي بيحصل بعد قرار.\n2. الأسئلة اللي تكشف الثقافة: 3 أسئلة (إزاي بتاخدوا قرار، إزاي بتتعاملوا مع الخطأ، إيه اللي بيتغير لما حد يشتغل كويس).\n3. الأسئلة اللي تكشف المستقبل: 2 (إيه اللي متوقع في أول 90 يوم، والدور ده جديد ولا بديل حد).\n4. اللي متسألهاش: الحاجات اللي إجابتها موجودة في البحث، أو أسئلة تبان فيها بتفتش على المشاكل، أو عن الراتب في أول مقابلة.\n5. الترتيب: أنهي سؤال تبدأ بيه، وأنهي واحد تخلص بيه (اللي بيخليهم يفتكروك).\n6. بعد الإجابة: إزاي تسأل سؤال تاني مبني على إجابتهم، عشان يبان إنك بتسمع.\nالإخراج: الأسئلة مرتبة + سؤالين مخصصين للشركة دي (من معلومات عنها) + جملة خاتمة + إيه اللي تعمله لو سألوك «عندك أي أسئلة؟» وإنت مش عارف.",
-  "en": "I have an interview for [ROLE] at [COMPANY], with [DURATION] at the end for questions.\n1. Questions that reveal the real job: five about how performance is measured, what the day looks like, the hardest part, and what happens after a decision.\n2. Culture questions: three (how decisions get made, how mistakes are handled, what changes when someone does well).\n3. Future questions: two (what is expected in the first 90 days, and whether this role is new or a replacement).\n4. Do not ask: things answered by research, questions that sound like hunting for problems, or salary in the first interview.\n5. Order: which to open with and which to close with (the one that makes them remember you).\n6. Follow-ups: how to ask a second question built on their answer, so it shows you are listening.\nOutput: the ranked questions, two specific to this company (from what you know about it), a closing line, and what to do if they ask for questions and you have none."
+  "ar": "عندي مقابلة لـ[الوظيفة] في [الشركة]، ومعايا [المدة] في آخر المقابلة للأسئلة.\n1. الأسئلة اللي تكشف الشغل الحقيقي: 5 أسئلة عن إيه اللي بيتقاس فيه الأداء، شكل اليوم، أصعب حاجة في الدور، وإيه اللي بيحصل بعد قرار.\n2. الأسئلة اللي تكشف الثقافة: 3 أسئلة (إزاي بتاخدوا قرار، إزاي بتتعاملوا مع الخطأ، إيه اللي بيتغير لما حد يشتغل كويس).\n3. الأسئلة اللي تكشف المستقبل: 2 (إيه اللي متوقع في أول 90 يوم، والدور ده جديد ولا بديل حد).\n4. اللي متسألهاش: الحاجات اللي إجابتها موجودة في البحث، أو أسئلة تبان فيها بتفتش على المشاكل، أو عن الراتب في أول مقابلة.\n5. الترتيب: أنهي سؤال تبدأ بيه، وأنهي واحد تخلص بيه (اللي بيخليهم يفتكروك).\n6. بعد الإجابة: إزاي تسأل سؤال تاني مبني على إجابتهم، عشان يبان إنك بتسمع.\nالإخراج: الأسئلة مرتبة + سؤالين مخصصين للشركة دي (من معلومات عنها) + جملة خاتمة + إيه اللي تعمله لو سألوك «عندك أي أسئلة؟» وإنت مش عارف.\nمثال على سؤال كويس: «إيه أصعب حاجة في الدور ده في أول سنة؟» — وسؤال مايفيدش: «الشركة بتعمل إيه؟».",
+  "en": "I have an interview for [ROLE] at [COMPANY], with [DURATION] at the end for questions.\n1. Questions that reveal the real job: five about how performance is measured, what the day looks like, the hardest part, and what happens after a decision.\n2. Culture questions: three (how decisions get made, how mistakes are handled, what changes when someone does well).\n3. Future questions: two (what is expected in the first 90 days, and whether this role is new or a replacement).\n4. Do not ask: things answered by research, questions that sound like hunting for problems, or salary in the first interview.\n5. Order: which to open with and which to close with (the one that makes them remember you).\n6. Follow-ups: how to ask a second question built on their answer, so it shows you are listening.\nOutput: the ranked questions, two specific to this company (from what you know about it), a closing line, and what to do if they ask for questions and you have none.\nA question that works: 'What was the hardest part of this role in its first year?' One that wastes the slot: 'What does the company do?'"
 },
 {
   "id": "career-offer-compare",
@@ -619,7 +627,7 @@ window.PROMPTS.push(
   "section": "career",
   "title_ar": "التقديم لوظيفة في بلد تاني",
   "title_en": "Applying for a job abroad",
-  "desc_ar": "برومبت يعدّل تقديمك لوظيفة برة بلدك بدون أخطاء تافهة ترفضك.",
+  "desc_ar": "يعدّل تقديمك لوظيفة برة بلدك بدون الأخطاء الصغيرة اللي بترفضك.",
   "desc_en": "Adjusts an application for a job abroad without the small mistakes that sink it.",
   "tags_ar": ["وظائف", "سفر", "تقديم", "سيرة"],
   "tags_en": ["jobs", "relocation", "application", "resume"],
@@ -647,7 +655,7 @@ Forbidden: hiding that I need sponsorship, or a literal translation of the resum
   "section": "career",
   "title_ar": "التحول للعمل الحر",
   "title_en": "Moving to freelance work",
-  "desc_ar": "برومبت يخطط انتقالك للفريلانس بأرقام وخطوات مش كلام تحفيزي.",
+  "desc_ar": "يخطط انتقالك للفريلانس بأرقام وخطوات، مش كلام تحفيزي.",
   "desc_en": "Plans the move to freelancing with numbers and steps, not motivation talk.",
   "tags_ar": ["فريلانس", "تحول", "تسعير", "عمل"],
   "tags_en": ["freelance", "transition", "pricing", "work"],
@@ -659,7 +667,7 @@ Forbidden: hiding that I need sponsorship, or a literal translation of the resum
 4. إيه اللي أجهزه قبل ما أسيب الوظيفة (بورتفوليو، عقد، حساب، مدخرات).
 5. إمتى أستقيل: العلامة اللي تقولي اتحرك.
 6. المخاطر: شهور بدون دخل، عميل مش بيدفع، وإزاي أتعامل مع كل واحدة.
-7. خطة لو الشغل الحر مجابش دخل كافي في 6 شهور.
+7. خطة لو الشغل الحر مجابش دخل كفاية في 6 شهور.
 ممنوع: أرقام متفائلة بدون أساس، أو نصيحة "اتوكل واترك الشغل".`,
   "en": `I work as [JOB] and want to move into freelancing in [FIELD].
 Give me a 90-day plan:
@@ -677,7 +685,7 @@ Forbidden: optimistic numbers with no basis, or "just quit and trust the process
   "section": "career",
   "title_ar": "مشروع جانبي يقوّي سيرتك",
   "title_en": "A side project that strengthens your resume",
-  "desc_ar": "برومبت يختار مشروع جانبي صغير يعرض مهاراتك فعلًا.",
+  "desc_ar": "يختار مشروع جانبي صغير يعرض مهاراتك فعلًا.",
   "desc_en": "Picks a small side project that actually shows your skills.",
   "tags_ar": ["مشروع", "مهارات", "بورتفوليو", "تطوير"],
   "tags_en": ["project", "skills", "portfolio", "growth"],
@@ -705,7 +713,7 @@ Forbidden: a project copied from a course, or one so big I'll never finish it.`
   "section": "career",
   "title_ar": "تعريف بنفسك في 30 ثانية",
   "title_en": "Introducing yourself in thirty seconds",
-  "desc_ar": "برومبت يكتب تعريفك المهني اللي تقوله في أي موقف بدون تلعثم.",
+  "desc_ar": "يكتب تعريفك المهني اللي تقوله في أي موقف بدون تلعثم.",
   "desc_en": "Writes the professional intro you can deliver anywhere without stumbling.",
   "tags_ar": ["تعريف", "شبكات", "مقابلات", "تواصل"],
   "tags_en": ["intro", "networking", "interviews", "communication"],
@@ -733,7 +741,7 @@ Forbidden: exaggeration, or a line that fits anyone in my field.`
   "section": "career",
   "title_ar": "عرض تقديمي في مقابلة",
   "title_en": "A presentation in an interview",
-  "desc_ar": "برومبت يجهّز عرض مقابلة من 10 دقايق يخليهم يفتكروك.",
+  "desc_ar": "يجهّز عرض مقابلة من 10 دقايق يخليهم يفتكروك.",
   "desc_en": "Prepares a ten-minute interview presentation they'll remember.",
   "tags_ar": ["مقابلات", "عرض", "وظائف", "تحضير"],
   "tags_en": ["interviews", "presentation", "jobs", "prep"],
@@ -763,7 +771,7 @@ Forbidden: a generic deck, solutions with no numbers, or criticizing the current
   "section": "career",
   "title_ar": "طلب مرشد في مجالك",
   "title_en": "Asking someone to mentor you",
-  "desc_ar": "برومبت يكتب رسالة طلب إرشاد تاخد رد مش تجاهل.",
+  "desc_ar": "يكتب رسالة طلب إرشاد تاخد رد مش تجاهل.",
   "desc_en": "Writes a mentorship ask that gets an answer, not silence.",
   "tags_ar": ["إرشاد", "شبكات", "رسائل", "تطوير"],
   "tags_en": ["mentorship", "networking", "messages", "growth"],
@@ -791,7 +799,7 @@ Forbidden: a long message, asking for "any advice" with no specifics, or pesteri
   "section": "career",
   "title_ar": "حضور مهني متسق",
   "title_en": "A consistent professional presence",
-  "desc_ar": "برومبت يوحّد شكلك المهني عبر لينكدإن والسيرة والبورتفوليو.",
+  "desc_ar": "يوحّد شكلك المهني عبر لينكدإن والسيرة والبورتفوليو.",
   "desc_en": "Makes your professional presence consistent across LinkedIn, resume and portfolio.",
   "tags_ar": ["علامة شخصية", "لينكدإن", "سيرة", "بورتفوليو"],
   "tags_en": ["personal brand", "linkedin", "resume", "portfolio"],
@@ -819,7 +827,7 @@ Forbidden: a different voice on each platform, or lines like "I love challenges"
   "section": "career",
   "title_ar": "مراجعة عقد عمل",
   "title_en": "Reviewing an employment contract",
-  "desc_ar": "برومبت يقرأ عقد العمل ويطلّع البنود اللي محتاجة سؤال قبل التوقيع.",
+  "desc_ar": "يقرأ عقد العمل ويطلّع البنود اللي محتاجة سؤال قبل التوقيع.",
   "desc_en": "Reads an employment contract and surfaces the clauses worth questioning before signing.",
   "tags_ar": ["عقود", "وظائف", "قانوني", "مراجعة"],
   "tags_en": ["contracts", "jobs", "legal", "review"],
@@ -911,7 +919,7 @@ window.PROMPTS.push(
     "job",
     "hiring"
   ],
-  "ar": "عندي مقابلة لوظيفة [الوظيفة] وسألوني عن نقطة ضعف.\nاعملي:\n1. 3 نقاط ضعف حقيقية مناسبة للوظيفة دي (مش «بشتغل كتير»).\n2. لكل واحدة: إجابة 4 سطور (النقطة، أثرها، الخطوة اللي عملتها، النتيجة).\n3. إيه اللي مايتقالش في الوظيفة دي بالتحديد.\n4. إزاي أختار الأنسب حسب شخص اللي بيسأل.\n5. سؤال متابعة متوقع ورده.\nممنوع: نقطة ضعف بتضرب شرط أساسي في الوظيفة.",
+  "ar": "عندي مقابلة لوظيفة [الوظيفة] وسألوني عن نقطة ضعف.\nاعملي:\n1. 3 نقاط ضعف حقيقية مناسبة للوظيفة دي (مش «بشتغل كتير»).\n2. لكل واحدة: إجابة 4 سطور (النقطة، أثرها، الخطوة اللي عملتها، النتيجة).\n3. إيه اللي مايتقالش في الوظيفة دي بالتحديد.\n4. إزاي أختار الأنسب حسب اللي بيسأل.\n5. سؤال متابعة متوقع ورده.\nممنوع: نقطة ضعف بتضرب شرط أساسي في الوظيفة.",
   "en": "I have an interview for [ROLE] and they'll ask about a weakness.\nGive me:\n1. Three real weaknesses that fit this role (not \"I work too hard\").\n2. For each: a four-line answer (the weakness, its impact, the step taken, the result).\n3. What not to say for this specific role.\n4. How to pick depending on who's asking.\n5. One likely follow-up question and its answer.\nForbidden: a weakness that hits a core requirement of the role."
 },
 {
@@ -1006,7 +1014,7 @@ window.PROMPTS.push(
     "manager",
     "university",
     "request"],
-  "ar": "عايز أطلب توصية من [المدير / الدكتور / العميل] اسمه [الاسم]، أعرفه من [مدة ومكان]، والتوصية مطلوبة لـ[التقديم على وظيفة / منحة / دراسة].\nالموعد النهائي [التاريخ].\nاكتب لي رسالة طلب:\n1. تحية باسمه، وسطر يقول إني محتاج توصية لإيه بالتحديد ومتى.\n2. تذكير مختصر بمشروع أو موقف اشتغلنا فيه سوا، بسطر واحد، عشان يفتكره من غير إحراج.\n3. اطلب منه يكتب عن نقطتين محددتين أنا عارف إنه شافهم بنفسه: [النقطة الأولى] و[النقطة الثانية].\n4. سهّل عليه: قول إنك هتبعتله مسودة بالمعلومات (التواريخ، المشاريع، المسمى) وهو يعدل زي ما يحب، وإنه لو مشغول تقديري مفهوم.\n5. إقفال بشكر قصير ووسيلة تواصل مباشرة.\nشكل المخرجات: [الرسالة] في حدود 120 كلمة، بعده [ملخص المعلومات] 6 سطور يبعتله مع الطلب، وبعدها [رسالة متابعة] سطرين لو مردش بعد أسبوع.\nممنوع: إلحاح، أو كلام بيقول إن التوصية «هتفرق في حياتي» بشكل مبالغ، أو كتابة التوصية نفسها بدلًا عنه.",
-  "en": "I want to ask [MANAGER / PROFESSOR / CLIENT] named [NAME], whom I have known for [DURATION AND CONTEXT], for a recommendation needed for [JOB APPLICATION / SCHOLARSHIP / STUDY].\nThe deadline is [DATE].\nWrite the request:\n1. Greeting by name and one line stating exactly what I need and when.\n2. One line reminding them of a project or moment we worked on together, so they recall it without awkwardness.\n3. Ask them to cover two specific things I know they saw first-hand: [POINT ONE] and [POINT TWO].\n4. Make it easy: say I will send a summary with dates, projects and my title, that they can edit freely, and that I understand if they are too busy.\n5. Close with brief thanks and a direct way to reach me.\nOutput shape: [MESSAGE] within 120 words, then [SUMMARY TO SEND] in six lines, then [FOLLOW-UP] in two lines if they have not replied after a week.\nForbidden: pressure, dramatic lines about how much it would change my life, or writing the recommendation for them."
+  "ar": "عايز أطلب توصية من [المدير / الدكتور / العميل] اسمه [الاسم]، أعرفه من [مدة ومكان]، والتوصية مطلوبة لـ[التقديم على وظيفة / منحة / دراسة].\nالموعد النهائي [التاريخ].\nاكتب لي رسالة طلب:\n1. تحية باسمه، وسطر يقول إني محتاج توصية لإيه بالتحديد ومتى.\n2. تذكير مختصر بمشروع أو موقف اشتغلنا فيه سوا، بسطر واحد، عشان يفتكره من غير إحراج.\n3. اطلب منه يكتب عن نقطتين محددتين أنا عارف إنه شافهم بنفسه: [النقطة الأولى] و[النقطة الثانية].\n4. سهّل عليه: قول إنك هتبعتله مسودة بالمعلومات (التواريخ، المشاريع، المسمى) وهو يعدل زي ما يحب، وإنه لو مشغول تقديري مفهوم.\n5. إقفال بشكر قصير ووسيلة تواصل مباشرة.\nشكل المخرجات: [الرسالة] في حدود 120 كلمة، بعده [ملخص المعلومات] 6 سطور يبعتله مع الطلب، وبعدها [رسالة متابعة] سطرين لو مردش بعد أسبوع.\nممنوع: إلحاح، أو كلام بيقول إن التوصية «هتفرق في حياتي» بشكل مبالغ، أو كتابة التوصية نفسها بدلًا عنه.\nلو محتاج توصية قصيرة على لينكدإن، ده برومبت تاني: «طلب توصية على لينكدإن».",
+  "en": "I want to ask [MANAGER / PROFESSOR / CLIENT] named [NAME], whom I have known for [DURATION AND CONTEXT], for a recommendation needed for [JOB APPLICATION / SCHOLARSHIP / STUDY].\nThe deadline is [DATE].\nWrite the request:\n1. Greeting by name and one line stating exactly what I need and when.\n2. One line reminding them of a project or moment we worked on together, so they recall it without awkwardness.\n3. Ask them to cover two specific things I know they saw first-hand: [POINT ONE] and [POINT TWO].\n4. Make it easy: say I will send a summary with dates, projects and my title, that they can edit freely, and that I understand if they are too busy.\n5. Close with brief thanks and a direct way to reach me.\nOutput shape: [MESSAGE] within 120 words, then [SUMMARY TO SEND] in six lines, then [FOLLOW-UP] in two lines if they have not replied after a week.\nForbidden: pressure, dramatic lines about how much it would change my life, or writing the recommendation for them.\nFor a short LinkedIn recommendation, that is a different prompt: «Ask for a LinkedIn recommendation»."
 }
 );
