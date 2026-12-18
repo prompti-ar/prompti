@@ -1,0 +1,59 @@
+/* ============================================================
+   برومبتي — رموز التصميم (Design tokens)
+   مقياس المسافات وأنصاف الأقطار والظلال مأخوذ من Open Props
+   (https://open-props.style) ومحوّل لأسماء الموقع --prompti-*
+   القيم مضبوطة على هوية «سينما ليل» — مفيش تغيير في الشكل،
+   بس كل عنصر أساسي بياخد قيمته من مكان واحد.
+   ============================================================ */
+:root{
+  /* ---------- المسافات: مقياس Open Props size-1 … size-9 ---------- */
+  --prompti-space-1:.25rem;   /* 4  */
+  --prompti-space-2:.5rem;    /* 8  */
+  --prompti-space-3:.75rem;   /* 12 */
+  --prompti-space-4:1rem;     /* 16 */
+  --prompti-space-5:1.5rem;   /* 24 */
+  --prompti-space-6:2rem;     /* 32 */
+  --prompti-space-7:3rem;     /* 48 */
+  --prompti-space-8:4rem;     /* 64 */
+  --prompti-space-9:5rem;     /* 80 */
+
+  /* ---------- أنصاف الأقطار: Open Props radius-1 … radius-round ---------- */
+  --prompti-radius-xs:2px;      /* radius-1 */
+  --prompti-radius-sm:3px;      /* ما بين radius-1 و radius-2 */
+  --prompti-radius-md:4px;      /* radius-1 الموسّع */
+  --prompti-radius-lg:1rem;     /* radius-3 */
+  --prompti-radius-xl:2rem;     /* radius-4 */
+  --prompti-radius-pill:1e5px;  /* radius-round */
+  /* قيم الطبقة الفوقية (premium.css) — نفس أرقامها الحالية */
+  --prompti-radius-card:10px;
+  --prompti-radius-card-lg:18px;
+
+  /* ---------- الظلال: سلّم Open Props shadow-1 … shadow-6 ---------- */
+  --prompti-shadow-1:0 1px 2px -1px rgba(0,0,0,.55);
+  --prompti-shadow-2:0 16px 30px -28px #000;
+  --prompti-shadow-3:0 22px 40px -32px #000;
+  --prompti-shadow-4:0 22px 44px -22px #000;
+  --prompti-shadow-5:0 30px 60px -30px #000;
+  --prompti-shadow-6:0 40px 90px -44px #000;
+  --prompti-shadow-soft:0 1px 2px rgba(0,0,0,.35), 0 8px 24px rgba(0,0,0,.22);
+  --prompti-shadow-lift:0 18px 50px rgba(0,0,0,.35);
+
+  /* ---------- الحركة ---------- */
+  --prompti-ease:cubic-bezier(.5,0,.15,1);   /* Open Props ease-3 */
+  --prompti-dur-1:.15s;
+  --prompti-dur-2:.2s;
+
+  /* ---------- الأيقونات ---------- */
+  --prompti-icon:1em;
+  --prompti-icon-stroke:1.75;
+}
+
+/* أيقونة Lucide مضمّنة — بتاخد لون النص وحجمه */
+.ico{
+  width:var(--prompti-icon);
+  height:var(--prompti-icon);
+  flex:0 0 auto;
+  stroke-width:var(--prompti-icon-stroke);
+  vertical-align:-.125em;
+  display:inline-block;
+}
