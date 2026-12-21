@@ -326,7 +326,7 @@
       : (canonical && canonical.href ? canonical.href : "");
     if (!pageUrl) pageUrl = "https://prompti.pages.dev/";
 
-    var shareText = "532 برومبت عربي جاهز للنسخ، مجاني وبدون تسجيل:";
+    var shareText = "582 برومبت عربي جاهز للنسخ، مجاني وبدون تسجيل:";
     var shareMsg = shareText + " " + pageUrl;
 
     var wa = document.getElementById("shareWa");
