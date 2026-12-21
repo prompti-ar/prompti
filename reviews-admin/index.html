@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="theme-color" content="#16130F">
+<title>إدارة التقييمات</title>
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/fonts.css">
+<link rel="stylesheet" href="../assets/tokens.css">
+<link rel="stylesheet" href="../assets/styles.css">
+<style>
+  .adm{max-width:760px;margin-inline:auto;padding:22px 16px 60px}
+  .adm h1{font-family:var(--font-display),sans-serif;font-size:24px;margin:0 0 6px;color:var(--text)}
+  .adm p.lead{margin:0 0 18px;color:var(--dim);font-size:13px;line-height:1.85}
+  .gate{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 18px}
+  .gate input{
+    flex:1 1 200px;font:inherit;font-size:14px;color:var(--text);background:rgba(0,0,0,.3);
+    border:1px solid var(--line-strong);border-radius:var(--prompti-radius-xs);padding:11px 12px;direction:ltr;
+  }
+  .gate input:focus{outline:none;border-color:var(--accent)}
+  .gate button,.btn{
+    appearance:none;cursor:pointer;font:inherit;font-size:13px;font-weight:700;color:var(--ink);
+    background:var(--paper);border:1px solid var(--paper);border-radius:var(--prompti-radius-xs);padding:11px 18px;
+  }
+  .gate button[disabled]{opacity:.55;cursor:default}
+  .btn.ghost{background:transparent;color:var(--text);border-color:var(--line-strong);font-weight:600}
+  .btn.danger{background:transparent;color:#E8BFA8;border-color:rgba(232,191,168,.45)}
+  .adm h2{font-size:15px;font-weight:600;color:var(--text);margin:26px 0 10px;display:flex;align-items:center;gap:8px}
+  .adm h2 span{font-size:11.5px;color:var(--dim);font-weight:400}
+  .rev{
+    border:1px solid var(--line);border-radius:var(--prompti-radius-sm);padding:14px 15px;margin:0 0 10px;
+    background:linear-gradient(180deg,rgba(237,228,211,.05),rgba(237,228,211,.012));
+  }
+  .rev-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:6px;flex-wrap:wrap}
+  .rev-stars{color:var(--accent);font-size:15px;letter-spacing:1px;direction:ltr}
+  .rev-meta{font-size:11.5px;color:var(--dim)}
+  .rev-text{margin:6px 0 0;color:var(--muted);font-size:13.5px;line-height:1.9;white-space:pre-wrap;word-break:break-word}
+  .rev-actions{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+  .empty{color:var(--dim);font-size:13px;padding:10px 0}
+  .note{margin:14px 0 0;font-size:12px;color:var(--dim);line-height:1.8}
+  .msg{margin:0 0 14px;font-size:13px;color:#E8C9A8}
+  .msg[hidden],.hide{display:none !important}
+</style>
+</head>
+<body>
+<div class="bg" aria-hidden="true"><div class="bg-glow bg-glow-a"></div><div class="bg-glow bg-glow-b"></div><div class="bg-grid"></div></div>
+<main class="adm">
+  <h1>إدارة التقييمات</h1>
+  <p class="lead">الصفحة دي مش متلينكة من الموقع ومش بتتفهرس. المفتاح بيقعد في التاب بس، وبيتمسح أول ما تقفل الصفحة.</p>
+
+  <div class="gate" id="gate">
+    <input id="key" type="password" autocomplete="current-password" placeholder="المفتاح الإداري">
+    <button id="go" type="button">ادخل</button>
+    <button id="out" class="btn ghost hide" type="button">خروج</button>
+  </div>
+
+  <p class="msg" id="msg" hidden></p>
+
+  <section id="lists" class="hide">
+    <h2>مستنية موافقة <span id="cPending">0</span></h2>
+    <div id="pending"><p class="empty">مفيش تقييمات مستنية.</p></div>
+
+    <h2>منشورة على الموقع <span id="cApproved">0</span></h2>
+    <div id="approved"><p class="empty">مفيش تقييمات منشورة.</p></div>
+  </section>
+
+  <p class="note">«اعتمد» بيخلي التقييم يظهر على الموقع مع المتوسط. «امسح» بيحذفه من التخزين نهائي.</p>
+</main>
+
+<script>
+(function () {
+  "use strict";
+  var KEY_STORE = "prompti_admin_key";
+  var keyInput = document.getElementById("key");
+  var goBtn = document.getElementById("go");
+  var outBtn = document.getElementById("out");
+  var msgEl = document.getElementById("msg");
+  var lists = document.getElementById("lists");
+  var pendingBox = document.getElementById("pending");
+  var approvedBox = document.getElementById("approved");
+  var cPending = document.getElementById("cPending");
+  var cApproved = document.getElementById("cApproved");
+
+  function key() { try { return sessionStorage.getItem(KEY_STORE) || ""; } catch (e) { return ""; } }
+  function setKey(v) { try { if (v) sessionStorage.setItem(KEY_STORE, v); else sessionStorage.removeItem(KEY_STORE); } catch (e) {} }
+
+  function msg(t) {
+    if (!t) { msgEl.hidden = true; return; }
+    msgEl.textContent = t;
+    msgEl.hidden = false;
+  }
+
+  function esc(s) {
+    return String(s == null ? "" : s)
+      .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  }
+
+  function stars(n) {
+    var v = Math.max(0, Math.min(5, Math.round(Number(n) || 0)));
+    return "★".repeat(v) + "☆".repeat(5 - v);
+  }
+
+  function when(ts) {
+    try {
+      return new Intl.DateTimeFormat("ar-EG", { dateStyle: "medium", timeStyle: "short" }).format(new Date(ts));
+    } catch (e) { return ""; }
+  }
+
+  function card(r, canApprove) {
+    var html = '<article class="rev">';
+    html += '<div class="rev-top"><span class="rev-stars">' + stars(r.rating) + "</span>";
+    html += '<span class="rev-meta">' + esc(when(r.at)) + (r.page ? " · " + esc(r.page) : "") + "</span></div>";
+    if (r.text) html += '<p class="rev-text">' + esc(r.text) + "</p>";
+    html += '<div class="rev-actions">';
+    if (canApprove) html += '<button class="btn" type="button" data-act="approve" data-id="' + esc(r.id) + '">اعتمد</button>';
+    html += '<button class="btn danger" type="button" data-act="delete" data-id="' + esc(r.id) + '">امسح</button>';
+    html += "</div></article>";
+    return html;
+  }
+
+  function render(data) {
+    var p = (data && data.pending) || [];
+    var a = (data && data.approved) || [];
+    cPending.textContent = p.length;
+    cApproved.textContent = a.length;
+    pendingBox.innerHTML = p.length ? p.map(function (r) { return card(r, true); }).join("") : '<p class="empty">مفيش تقييمات مستنية.</p>';
+    approvedBox.innerHTML = a.length ? a.map(function (r) { return card(r, false); }).join("") : '<p class="empty">مفيش تقييمات منشورة.</p>';
+    lists.classList.remove("hide");
+    outBtn.classList.remove("hide");
+  }
+
+  function load() {
+    if (!key()) return;
+    msg("");
+    fetch("/api/review-moderation", { headers: { "x-admin-key": key(), accept: "application/json" }, cache: "no-store" })
+      .then(function (r) {
+        if (r.status === 403) { setKey(""); lists.classList.add("hide"); outBtn.classList.add("hide"); msg("المفتاح غلط أو مش متسجل."); return null; }
+        return r.json();
+      })
+      .then(function (d) { if (d && d.ok) render(d); })
+      .catch(function () { msg("ماحصلش تحميل، جرّب تاني."); });
+  }
+
+  function act(id, action, btn) {
+    btn.disabled = true;
+    fetch("/api/review-moderation", {
+      method: "POST",
+      headers: { "content-type": "application/json", "x-admin-key": key() },
+      body: JSON.stringify({ id: id, action: action })
+    })
+      .then(function (r) { return r.json().catch(function () { return {}; }); })
+      .then(function (d) {
+        if (d && d.ok) { msg(action === "delete" ? "اتمسح." : "اتعتمد وظهر على الموقع."); load(); }
+        else { btn.disabled = false; msg("ماحصلش، جرّب تاني."); }
+      })
+      .catch(function () { btn.disabled = false; msg("ماحصلش، جرّب تاني."); });
+  }
+
+  goBtn.addEventListener("click", function () {
+    var v = keyInput.value.trim();
+    if (!v) { msg("اكتب المفتاح الأول."); return; }
+    setKey(v);
+    keyInput.value = "";
+    load();
+  });
+
+  keyInput.addEventListener("keydown", function (e) { if (e.key === "Enter") goBtn.click(); });
+
+  outBtn.addEventListener("click", function () {
+    setKey("");
+    lists.classList.add("hide");
+    outBtn.classList.add("hide");
+    msg("");
+  });
+
+  document.addEventListener("click", function (ev) {
+    var b = ev.target.closest("button[data-act]");
+    if (!b) return;
+    act(b.getAttribute("data-id"), b.getAttribute("data-act"), b);
+  });
+
+  if (key()) load();
+})();
+</script>
+</body>
+</html>

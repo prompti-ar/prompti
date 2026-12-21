@@ -35,16 +35,27 @@ async function allReviews(env) {
   return out;
 }
 
+function shape(r) {
+  return {
+    id: r.value.id,
+    key: r.key,
+    name: r.value.name,
+    rating: r.value.rating,
+    text: r.value.text,
+    at: r.value.at,
+    order: r.value.order,
+    page: r.value.page || "",
+    status: r.value.status
+  };
+}
+
 export async function onRequestGet(context) {
   if (!allowed(context)) return json({ ok: false, error: "forbidden" }, 403);
   const all = await allReviews(context.env);
-  const pending = all
-    .filter(function (r) { return r.value.status === "pending"; })
-    .sort(function (a, b) { return (b.value.at || 0) - (a.value.at || 0); })
-    .map(function (r) {
-      return { id: r.value.id, key: r.key, name: r.value.name, rating: r.value.rating, text: r.value.text, at: r.value.at, order: r.value.order };
-    });
-  return json({ ok: true, pending: pending });
+  const byNewest = function (a, b) { return (b.value.at || 0) - (a.value.at || 0); };
+  const pending = all.filter(function (r) { return r.value.status === "pending"; }).sort(byNewest).map(shape);
+  const approved = all.filter(function (r) { return r.value.status === "approved"; }).sort(byNewest).map(shape);
+  return json({ ok: true, pending: pending, approved: approved, total: all.length });
 }
 
 export async function onRequestPost(context) {
