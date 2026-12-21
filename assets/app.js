@@ -20,7 +20,7 @@
 
   function bindText(sel, value) {
     Array.prototype.forEach.call(document.querySelectorAll(sel), function (el) {
-      el.textContent = value;
+      if (el.textContent !== value) el.textContent = value;
     });
   }
 
@@ -753,8 +753,10 @@
     });
   })();
 
-  /* ---------- عدّاد الزيارات ---------- */
-  (function () {
+  /* ---------- عدّاد الزيارات ----------
+     بيتشغّل بعد ما الصفحة تخلص تحميل، عشان طلب الدومين الخارجي
+     ميأخّرش أول رسم على الموبايل. */
+  function startVisitCounter() {
     var wrap = document.getElementById("visits");
     var num = document.getElementById("visitCount");
     if (!wrap || !num) return;
@@ -782,15 +784,27 @@
         }
       }
     }
-  })();
+  }
+
+  function whenIdle(fn) {
+    if (window.requestIdleCallback) window.requestIdleCallback(fn, { timeout: 2500 });
+    else setTimeout(fn, 1200);
+  }
+  if (document.readyState === "complete") whenIdle(startVisitCounter);
+  else window.addEventListener("load", function () { whenIdle(startVisitCounter); });
 
   /* ---------- أرقام الهيرو ---------- */
   var statCount = document.getElementById("statCount");
   var statSections = document.getElementById("statSections");
   var statBadge = document.getElementById("statBadge");
-  if (statCount) statCount.textContent = prompts.length;
-  if (statSections) statSections.textContent = sections.length;
-  if (statBadge) statBadge.textContent = prompts.length;
+  function setStat(el, value) {
+    if (!el) return;
+    var v = String(value);
+    if (el.textContent.trim() !== v) el.textContent = v;
+  }
+  setStat(statCount, prompts.length);
+  setStat(statSections, sections.length);
+  setStat(statBadge, prompts.length);
 
   /* ---------- تشغيل ---------- */
   prompts.forEach(function (p, i) { p._n = i + 1; });
