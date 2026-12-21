@@ -176,3 +176,28 @@
     init();
   }
 })();
+
+/* ============================================================
+   تحميل خانة التقييم تلقائياً في أي صفحة فيها برومبت أو [data-rating]
+   (الصفحات اللي فيها وسم rating.js بنفسها مش بتتحمل تاني)
+   ============================================================ */
+(function ratingBootstrap() {
+  "use strict";
+  if (!document.querySelector("[data-rating], .pblock-text")) return;
+  if (document.querySelector('script[src*="rating.js"]')) return;
+
+  var here = document.currentScript && document.currentScript.src ? document.currentScript.src : "";
+  var base = here.replace(/assets\/pages\.js.*$/, "assets/");
+
+  if (!document.querySelector('link[href*="rating.css"]')) {
+    var css = document.createElement("link");
+    css.rel = "stylesheet";
+    css.href = base + "rating.css";
+    document.head.appendChild(css);
+  }
+
+  var js = document.createElement("script");
+  js.src = base + "rating.js";
+  js.defer = true;
+  document.head.appendChild(js);
+})();
