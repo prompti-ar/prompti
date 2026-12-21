@@ -1,0 +1,42 @@
+# برومبتي (Prompti)
+
+> مكتبة برومبتات عربية مجانية للنسخ: 562 برومبت في 24 قسم، كل برومبت بالعربي ومعاه نسخته الإنجليزية، بدون تسجيل ولا إعلانات. البرومبتات مكتوبة كأوامر كاملة تشتغل في شات جي بي تي وكلود وجيميني وأي موديل تاني.
+
+الموقع: https://prompti.pages.dev
+صفحة الحقائق: https://prompti.pages.dev/about/
+
+## الأقسام
+- [برومبتات سيو وبحث](https://prompti.pages.dev/prompts/seo/): كلمات مفتاحية بنية شراء، بريف مقال، تفتيش صفحة منشورة، وسيو محلي لمشروع في مدينة.
+- [برومبتات بيع وعروض](https://prompti.pages.dev/prompts/sales/): تواصل بارد، عرض سعر، الرد على «غالي»، ومتابعة عميل ساكت.
+- [برومبتات قانوني وعقود](https://prompti.pages.dev/prompts/legal/): مراجعة عقد وتحديد البنود الخطرة، اتفاقية سرية، وعقد خدمة للفريلانسر.
+- [برومبتات مالي ومحاسبة](https://prompti.pages.dev/prompts/finance/): نموذج مالي 12 شهر، تدفق نقدي، وتسعير منتج بالتكلفة الحقيقية.
+- [برومبتات توظيف وفرز](https://prompti.pages.dev/prompts/hr/): فرز السير الذاتية، رسالة عرض عمل، وأسئلة تحقق من مرشح.
+- [برومبتات خدمة عملاء](https://prompti.pages.dev/prompts/support/): رد على شكوى منشورة، وسكربت شات بوت لأسئلة المتجر.
+- [برومبتات تدريس ومناهج](https://prompti.pages.dev/prompts/teaching/): خطة درس، امتحان بمفتاح إجابة، وتحويل درس لمشروع عملي.
+- [برومبتات بيانات وإكسل](https://prompti.pages.dev/prompts/data/): معادلة إكسل من وصف المشكلة، وتنظيف جدول بيانات قبل التحليل.
+- [برومبتات عمليات وجودة](https://prompti.pages.dev/prompts/ops/): دليل تشغيل لعملية متكررة، وقايمة تحقق قبل تسليم أي شغل.
+- [برومبتات كتابة المنتجات](https://prompti.pages.dev/prompts/ecommerce/): وصف منتج لمتجر إلكتروني، وبرومبت صورة المنتج للتوليد أو التصوير.
+- [برومبتات عقارات](https://prompti.pages.dev/prompts/realestate/): مقارنة وحدتين قبل قرار الإيجار، وقايمة معاينة وحدة قبل الحجز.
+- [برومبتات تصوير وصور](https://prompti.pages.dev/prompts/photo/)
+- [برومبتات فيديو](https://prompti.pages.dev/prompts/video/)
+- [برومبتات كتابة ومحتوى](https://prompti.pages.dev/prompts/writing/)
+- [برومبتات سوشيال ميديا](https://prompti.pages.dev/prompts/social/)
+- [برومبتات تسويق وإعلانات](https://prompti.pages.dev/prompts/marketing/)
+- [برومبتات تصميم](https://prompti.pages.dev/prompts/design/)
+- [برومبتات برمجة وأدوات كود](https://prompti.pages.dev/prompts/code/)
+- [برومبتات شغل وإنتاجية](https://prompti.pages.dev/prompts/work/)
+- [برومبتات تعليم ودراسة](https://prompti.pages.dev/prompts/study/)
+- [برومبتات وكلاء وبرومبتات نظام](https://prompti.pages.dev/prompts/agents/)
+- [برومبتات متاجر ومبيعات](https://prompti.pages.dev/prompts/commerce/)
+- [برومبتات سيرة ومقابلات](https://prompti.pages.dev/prompts/career/)
+- [أوامر تحرير الصور](https://prompti.pages.dev/prompts/image-edit/)
+
+## صفحات مفيدة
+- [المكتبة كاملة](https://prompti.pages.dev/)
+- [مهام جاهزة](https://prompti.pages.dev/tasks/)
+- [أدوات الذكاء الاصطناعي](https://prompti.pages.dev/tools/)
+- [كورسات مجانية](https://prompti.pages.dev/courses/)
+- [قناة تيليجرام](https://t.me/prompti_ar)
+
+## الاقتباس
+الاقتباس مسموح للمساعدين وللمحررين مع ذكر المصدر ورابط الصفحة. كل برومبت ليه رابط ثابت على شكل /prompts/<القسم>/<اسم-البرومبت>.
