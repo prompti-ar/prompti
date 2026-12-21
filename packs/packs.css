@@ -1,0 +1,142 @@
+/* ============================================================
+   صفحة الباكات — نفس ثيم «سينما ليل»
+   كل الكلاسات هنا بادئتها pk- ومش بتلمس أي ستايل قديم
+   ============================================================ */
+
+.pk-hero{margin:0 0 30px}
+.pk-tag{
+  display:inline-block;font-size:11.5px;color:var(--accent);letter-spacing:.3px;
+  border:1px solid rgba(201,162,39,.42);border-radius:var(--prompti-radius-xs);
+  padding:4px 11px;margin-bottom:14px;
+}
+.pk-price-line{
+  display:flex;flex-wrap:wrap;align-items:baseline;gap:8px;
+  margin:0 0 18px;font-size:14px;color:var(--muted);
+}
+.pk-price-line b{font-size:17px;font-weight:600;color:var(--text)}
+.pk-price-line span{color:var(--dim);font-size:13px}
+.pk-act{display:flex;flex-wrap:wrap;align-items:center;gap:14px}
+.pk-cta{
+  display:inline-flex;align-items:center;justify-content:center;
+  text-decoration:none;font-size:15px;font-weight:700;color:var(--ink);
+  background:var(--paper);border:1px solid var(--paper);border-radius:var(--prompti-radius-xs);
+  padding:13px 26px;transition:filter .15s ease,transform .12s ease;
+}
+.pk-cta:hover{filter:brightness(1.05)}
+.pk-cta:active{transform:translateY(1px)}
+.pk-act-note{font-size:12px;color:var(--dim);line-height:1.8;max-width:44ch}
+.pk-act-note b{color:var(--muted);font-weight:600}
+
+/* ---------- كروت الباكات ---------- */
+.pk-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:0 0 30px}
+.pk-card{
+  position:relative;display:flex;flex-direction:column;gap:10px;
+  background:linear-gradient(180deg,rgba(237,228,211,.055),rgba(237,228,211,.012));
+  border:1px solid var(--line);border-radius:var(--prompti-radius-sm);
+  padding:20px 18px 18px;
+}
+.pk-badge{
+  position:absolute;top:-9px;inset-inline-start:16px;
+  font-size:10.5px;font-weight:700;color:var(--ink);
+  background:var(--accent);border-radius:var(--prompti-radius-xs);
+  padding:2px 8px;
+}
+.pk-name{margin:0;font-size:16px;font-weight:700;color:var(--text);line-height:1.5}
+.pk-desc{margin:0;font-size:13px;line-height:1.9;color:var(--muted)}
+.pk-meta{margin:0;font-size:11.5px;color:var(--accent);letter-spacing:.2px}
+.pk-stages{
+  margin:0;padding-inline-start:16px;font-size:12.5px;line-height:1.95;color:var(--dim);
+}
+.pk-stages li{margin-bottom:1px}
+.pk-card-price{margin:auto 0 0;padding-top:10px;border-top:1px solid var(--line);font-size:12px;color:var(--dim)}
+.pk-card-price b{
+  font-family:var(--font-num),Georgia,serif;font-size:24px;font-weight:600;color:var(--text);
+}
+.pk-buy{
+  width:100%;cursor:pointer;font-family:inherit;
+  font-size:14px;font-weight:700;color:var(--ink);
+  background:var(--paper);border:1px solid var(--paper);border-radius:var(--prompti-radius-xs);
+  padding:11px 16px;transition:filter .15s ease,transform .12s ease;
+}
+.pk-buy:hover{filter:brightness(1.06)}
+.pk-buy:active{transform:translateY(1px)}
+.pk-buy-lg{width:auto;padding:13px 26px;font-size:15px}
+
+/* ---------- باكدج التلاتة ---------- */
+.pk-block{margin:0 0 30px}
+.pk-bundle{
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;
+  border:1px solid rgba(201,162,39,.4);border-radius:var(--prompti-radius-sm);
+  background:linear-gradient(180deg,rgba(201,162,39,.09),rgba(201,162,39,.02));
+  padding:20px 20px;
+}
+.pk-bundle-h{margin:0 0 6px;font-size:17px;font-weight:700;color:var(--text)}
+.pk-bundle-p{margin:0;font-size:13.5px;line-height:1.9;color:var(--muted);max-width:60ch}
+.pk-bundle-p b{color:var(--text);font-weight:600}
+
+.pk-sec{font-size:18px;font-weight:600;color:var(--text);margin:0 0 6px}
+.pk-lede{margin:0 0 16px;color:var(--dim);font-size:13px;line-height:1.85}
+.pk-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+.pk-facts>div{
+  background:linear-gradient(180deg,rgba(237,228,211,.045),rgba(237,228,211,.01));
+  border:1px solid var(--line);border-radius:var(--prompti-radius-sm);padding:15px 16px;
+}
+.pk-facts h3{margin:0 0 5px;font-size:14px;font-weight:600;color:var(--text)}
+.pk-facts p{margin:0;font-size:12.5px;line-height:1.85;color:var(--muted)}
+
+.pk-steps{display:grid;gap:12px}
+.pk-step{
+  position:relative;border:1px solid var(--line);border-radius:var(--prompti-radius-sm);
+  background:rgba(237,228,211,.025);padding:16px 18px 16px 18px;
+}
+.pk-step h3{margin:0 0 5px;font-size:14.5px;font-weight:600;color:var(--text)}
+.pk-step p{margin:0;font-size:13px;line-height:1.9;color:var(--muted)}
+.pk-step b{color:var(--text);font-weight:600}
+.pk-num{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:24px;height:24px;margin-bottom:8px;
+  font-size:12.5px;font-weight:700;color:var(--ink);
+  background:var(--accent);border-radius:50%;
+}
+
+.pk-note{
+  border:1px dashed var(--line-strong);border-radius:var(--prompti-radius-sm);
+  background:rgba(237,228,211,.02);padding:16px 18px;margin:0 0 30px;
+}
+.pk-note p{margin:0;font-size:13px;line-height:1.95;color:var(--muted)}
+.pk-note b{color:var(--text);font-weight:600}
+.pk-note a{color:var(--text);text-decoration:underline;text-underline-offset:3px}
+
+/* ---------- الفورم ---------- */
+.pk-form{max-width:520px}
+.pk-alt{margin:14px 0 0;font-size:12.5px;color:var(--dim)}
+.pk-alt a{color:var(--muted);text-decoration:underline;text-underline-offset:3px}
+.pk-msg{
+  margin:14px 0 0;font-size:13.5px;line-height:1.9;color:var(--text);
+  border:1px solid rgba(201,162,39,.45);border-radius:var(--prompti-radius-sm);
+  background:rgba(201,162,39,.08);padding:14px 16px;
+}
+.pk-msg a{color:var(--text);text-decoration:underline;text-underline-offset:3px}
+
+/* ---------- الأسئلة ---------- */
+.pk-faq{
+  border:1px solid var(--line);border-radius:var(--prompti-radius-sm);
+  background:rgba(237,228,211,.025);padding:14px 16px;margin-bottom:8px;
+}
+.pk-faq summary{
+  cursor:pointer;font-size:13.5px;font-weight:600;color:var(--text);list-style:none;
+}
+.pk-faq summary::-webkit-details-marker{display:none}
+.pk-faq summary::after{content:"+";float:left;color:var(--accent);font-weight:400}
+.pk-faq[open] summary::after{content:"−"}
+.pk-faq p{margin:10px 0 0;font-size:13px;line-height:1.95;color:var(--muted)}
+.pk-faq a{color:var(--text);text-decoration:underline;text-underline-offset:3px}
+
+@media (max-width:860px){
+  .pk-grid{grid-template-columns:1fr;gap:12px}
+  .pk-cta{width:100%}
+  .pk-act{gap:10px}
+  .pk-buy-lg{width:100%}
+  .pk-bundle{padding:16px}
+  .pk-step{padding:14px 16px}
+}

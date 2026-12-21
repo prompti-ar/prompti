@@ -54,6 +54,7 @@
     <nav class="nav-chips" id="navChips" aria-label="الأقسام"></nav>
     <nav class="top-nav" aria-label="أقسام الموقع">
       <a href="./">المكتبة</a>
+      <a href="packs/">باكات جاهزة</a>
       <a href="articles/">مقالات</a>
       <a href="tasks/">مهام جاهزة</a>
       <a href="tools/">أدوات</a>
@@ -192,6 +193,21 @@
           اطلب برومبتك المخصوص
         </button>
         <a class="offer-link" href="pricing/">التفاصيل وطريقة الدفع</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap" id="packs" aria-label="باكات جاهزة">
+    <div class="offer">
+      <div class="offer-copy">
+        <span class="offer-tag">باكات جاهزة · PDF</span>
+        <h2>عايز برومبتات مرتبة في ملف واحد؟</h2>
+        <p>تلات باكات: الوظائف والسيرة الذاتية، التصميم والصور، والشغل والمكتب. كل باك ٥٠ برومبت عربي، كل واحد في صفحته بشرح ومثال وفهرس.</p>
+        <p class="offer-price"><b data-price="single">٤٩ جنيه</b> للباك · <b data-price="bundle">١٢٩ جنيه</b> للتلاتة</p>
+      </div>
+      <div class="offer-act">
+        <a class="btn-request offer-btn" href="packs/">شوف الباكات</a>
+        <a class="offer-link" href="packs/#order">اطلب باك على طول</a>
       </div>
     </div>
   </section>
@@ -431,6 +447,15 @@ document.querySelectorAll('[data-open-request]').forEach(function(b){
 <noscript><p class="wrap noscript">الصفحة محتاجة JavaScript عشان تعرض البرومبتات وتنسخها.</p></noscript>
 
 <script src="config.js"></script>
+<script>
+(function(){
+  var c = (window.SITE_CONFIG && window.SITE_CONFIG.packs) || {single:49, bundle:129, currency:"جنيه"};
+  var AR = ['٠','١','٢','٣','٤','٥','٦','٧','٨','٩'];
+  function money(n){ return String(n).replace(/[0-9]/g,function(d){return AR[+d];}) + " " + (c.currency||"جنيه"); }
+  document.querySelectorAll('[data-price="single"]').forEach(function(el){ el.textContent = money(Number(c.single)||49); });
+  document.querySelectorAll('[data-price="bundle"]').forEach(function(el){ el.textContent = money(Number(c.bundle)||129); });
+})();
+</script>
 <script src="data/sections.js"></script>
   <script src="data/s-photo.js"></script>
   <script src="data/s-video.js"></script>
