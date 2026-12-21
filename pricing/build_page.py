@@ -45,6 +45,7 @@ head = f"""<!DOCTYPE html>
 <link rel="stylesheet" href="../assets/pages.css">
 <link rel="stylesheet" href="../assets/reviews.css">
 <link rel="stylesheet" href="pricing.css">
+<link rel="stylesheet" href="../assets/rating.css">
 <script type="application/ld+json">{{"@context":"https://schema.org","@type":"Service","name":"برومبت مخصص لشغلك","serviceType":"كتابة برومبت مخصص","description":"برومبت مكتوب على مقاس شغل العميل، عربي وإنجليزي، ومش بيتنشر في المكتبة. تسليم ٢٤ ساعة من تأكيد الطلب.","provider":{{"@type":"Organization","name":"برومبتي","url":"{SITE}/"}},"areaServed":"EG","offers":[{{"@type":"Offer","name":"الأساسية","price":"149","priceCurrency":"EGP","url":"{SITE}/pricing/"}},{{"@type":"Offer","name":"الكاملة","price":"249","priceCurrency":"EGP","url":"{SITE}/pricing/"}},{{"@type":"Offer","name":"المرافقة","price":"350","priceCurrency":"EGP","url":"{SITE}/pricing/"}}]}}</script>
 </head>
 <body>
@@ -153,7 +154,8 @@ main = f"""<main class="page">
 
     <section class="svc-block" aria-labelledby="proof-h">
       <h2 class="svc-h2" id="proof-h">تقييمات العملاء</h2>
-      <div class="proof-empty" id="proofEmpty">
+      <div data-rating data-title="قيّم الخدمة"></div>
+      <div class="proof-empty" id="proofEmpty" style="margin-top:16px">
         <b>لسه مفيش تقييمات منشورة.</b> الخدمة جديدة، ومش هنكتب أرقام ولا آراء من عندنا.
         أول ما أول عميل يستلم شغله ويبعت تقييمه، هيظهر هنا بنصه زي ما كتبه.
         <br>لو إنت استلمت برومبت قبل كده، تقدر تحط تقييمك من <a href="../review/">صفحة التقييم</a>.
@@ -190,6 +192,7 @@ main = f"""<main class="page">
     <p class="updated">آخر تحديث: ٢١ ديسمبر ٢٠٢٦.</p>
   </div>
 <script src="../assets/reviews.js" defer></script>
+<script src="../assets/rating.js" defer></script>
 </main>
 """
 

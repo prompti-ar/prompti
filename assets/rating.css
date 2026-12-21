@@ -1,0 +1,54 @@
+/* ============================================================
+   خانة التقييم بالنجوم — بتتحط تحت صفحات البرومبتات وصفحة الخدمة
+   كل الكلاسات بادئتها rate- عشان مفيش تعارض مع أي ستايل قديم
+   ============================================================ */
+
+.rate{
+  margin:34px 0 0;padding:20px 20px 18px;
+  border:1px solid var(--line);border-radius:var(--prompti-radius-sm);
+  background:linear-gradient(180deg,rgba(237,228,211,.05),rgba(237,228,211,.012));
+}
+.rate-title{margin:0 0 4px;font-size:16.5px;font-weight:600;color:var(--text);letter-spacing:-.2px}
+.rate-sub{margin:0 0 14px;font-size:12.5px;color:var(--dim);line-height:1.85}
+
+.rate-stars{display:flex;align-items:center;gap:6px;margin:0 0 6px}
+.rate-star{
+  appearance:none;background:transparent;border:0;cursor:pointer;padding:2px 3px;
+  font-size:27px;line-height:1;color:rgba(237,228,211,.28);
+  transition:color .12s ease,transform .12s ease;
+}
+.rate-star:hover{transform:translateY(-1px)}
+.rate-star.on{color:var(--accent)}
+.rate-star:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:3px}
+
+.rate-avg{margin:0 0 2px;font-size:12.5px;color:var(--muted);line-height:1.8}
+.rate-avg b{color:var(--text);font-weight:600}
+.rate-avg[hidden]{display:none}
+
+.rate-more{margin-top:12px;display:flex;flex-direction:column;gap:9px}
+.rate-more[hidden]{display:none}
+.rate-text{
+  width:100%;font:inherit;font-size:13.5px;line-height:1.85;color:var(--text);
+  background:rgba(0,0,0,.28);border:1px solid var(--line-strong);border-radius:var(--prompti-radius-xs);
+  padding:10px 12px;resize:vertical;min-height:64px;
+}
+.rate-text:focus{outline:none;border-color:var(--accent);background:rgba(0,0,0,.42)}
+.rate-text::placeholder{color:#8D8576}
+.rate-send{
+  align-self:flex-start;appearance:none;cursor:pointer;font:inherit;font-size:13px;font-weight:700;
+  color:var(--ink);background:var(--paper);border:1px solid var(--paper);
+  border-radius:var(--prompti-radius-xs);padding:9px 20px;transition:filter .15s ease,opacity .15s ease;
+}
+.rate-send:hover{filter:brightness(1.05)}
+.rate-send[disabled]{opacity:.6;cursor:default}
+
+.rate-msg{margin:10px 0 0;font-size:12.5px;line-height:1.85;color:var(--muted);min-height:0}
+.rate-msg[hidden]{display:none}
+.rate-msg.is-ok{color:#DCCD8E}
+.rate-msg.is-err{color:#E8C9A8}
+
+@media (max-width:620px){
+  .rate{padding:16px 14px 15px;margin-top:26px}
+  .rate-star{font-size:25px}
+  .rate-send{align-self:stretch;text-align:center}
+}
