@@ -30,6 +30,7 @@
 <link rel="stylesheet" href="/assets/styles.css">
 <link rel="stylesheet" href="/assets/pages.css">
 <link rel="stylesheet" href="/assets/articles.css">
+<link rel="stylesheet" href="/assets/subscribe.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "صورة شخصية رسمية بالذكاء الاصطناعي: خلفية بيضاء ومقاس ٤×٦ من غير استوديو", "description": "شروط صورة الجواز والتأشيرة الرسمية، وإزاي تصوّر بالموبايل صح، وبرومبت جاهز من المكتبة يظبط الخلفية والكادر والإضاءة قبل الطباعة.", "inLanguage": "ar", "url": "https://prompti.pages.dev/articles/id-photo-ai/", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://prompti.pages.dev/articles/id-photo-ai/"}, "datePublished": "2026-12-21", "dateModified": "2026-12-21", "author": {"@type": "Organization", "name": "برومبتي", "url": "https://prompti.pages.dev/"}, "publisher": {"@type": "Organization", "name": "برومبتي", "url": "https://prompti.pages.dev/"}, "isPartOf": {"@type": "WebSite", "name": "برومبتي", "url": "https://prompti.pages.dev/"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://prompti.pages.dev/"}, {"@type": "ListItem", "position": 2, "name": "مقالات", "item": "https://prompti.pages.dev/articles/"}, {"@type": "ListItem", "position": 3, "name": "صورة شخصية رسمية بالذكاء الاصطناعي: خلفية بيضاء ومقاس ٤×٦ من غير استوديو", "item": "https://prompti.pages.dev/articles/id-photo-ai/"}]}</script>
 </head>
@@ -123,7 +124,7 @@
   <section class="step">
     <div class="step-head"><span class="step-num">✓</span><h2>المصادر</h2></div>
     <ul class="art-list src-list"><li><a href="https://www.mfa.gov.eg/ar/ConsularServicesAndTransactions/Details/73" target="_blank" rel="noopener">وزارة الخارجية المصرية: مستندات جواز السفر</a></li><li><a href="https://france-visas.gouv.fr/documents/d/france-visas/iso_iec_fv_visa_photograph_requirements_en?download=true" target="_blank" rel="noopener">تعليمات صورة تأشيرة شنغن (France-Visas)</a></li></ul>
-    <p class="step-why">المعلومات في المقالة من الصفحات دي، والصياغة كلها بصيغتنا.</p>
+    <p class="step-why">الشروط والأرقام في المقالة من الصفحتين دي، والصياغة كلها بصيغتنا.</p>
   </section>
   <div class="cta-request">
     <h2>محتاج برومبت مكتوب لشغلك إنت؟</h2>
@@ -131,8 +132,23 @@
     <a class="btn-request" href="/pricing/">اطلب برومبت مخصوص</a>
     <p class="cta-note">مفيش دفع قبل ما توافق على السعر النهائي.</p>
   </div>
-  <!-- خانة الإيميل: مكانها هنا. وكيل تاني بيبني الفورم، سيب الديف ده زي ما هو -->
-  <div id="email-signup-slot" data-slot="email-signup"></div>
+  <section class="sub-block" data-sub aria-labelledby="subTitle">
+    <div class="sub-copy">
+      <span class="sub-tag">مجاني · ملف PDF</span>
+      <h2 id="subTitle">أفضل ٥٠ برومبت عربي في ملف واحد</h2>
+      <p>اختارنا ٥٠ برومبت من المكتبة ورتّبناهم في ملف واحد: ١٣ قسم، وكل برومبت جاهز للنسخ من الملف على طول.</p>
+    </div>
+    <form class="sub-form" data-sub-form novalidate>
+      <label class="sub-label" for="subEmail">إيميلك</label>
+      <div class="sub-row">
+        <input class="sub-input" id="subEmail" type="email" name="email" dir="ltr" inputmode="email" autocomplete="email" placeholder="name@example.com" required data-sub-email>
+        <button class="sub-btn" type="submit" data-sub-btn>نزّل الملف</button>
+      </div>
+      <input class="hp" type="text" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <p class="sub-note">إيميلك بيتحفظ عندنا عشان يوصلك الجديد، ومش بيتبعت لحد. تقدر تطلب نشيله في أي وقت من <a href="/privacy/">صفحة الخصوصية</a>.</p>
+      <p class="sub-msg" data-sub-msg role="status" hidden></p>
+    </form>
+  </section>
 
   <p class="updated">آخر تحديث: ٢١ ديسمبر ٢٠٢٦</p>
   <p class="back-link"><a href="/articles/">رجوع لكل المقالات</a> · <a href="/">المكتبة كاملة</a></p>
@@ -156,5 +172,6 @@
   <div class="wrap footer-legal"><p class="footer-copy">© 2026 برومبتي — جميع الحقوق محفوظة. المحتوى ممنوع نقله أو إعادة نشره بدون إذن.</p></div>
 </footer>
 <script src="/assets/pages.js" defer></script>
+<script src="/assets/subscribe.js" defer></script>
 </body>
 </html>
