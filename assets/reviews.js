@@ -53,6 +53,8 @@
       html += "</ul>";
       box.innerHTML = html;
       section.hidden = false;
+      var empty = document.getElementById("proofEmpty");
+      if (empty) empty.hidden = true;
     })
     .catch(function () {});
 })();

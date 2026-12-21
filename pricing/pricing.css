@@ -1,0 +1,76 @@
+/* ============================================================
+   صفحة الخدمة المدفوعة — نفس ثيم «سينما ليل»
+   كل الكلاسات هنا بادئتها svc- أو plan-، ومش بتلمس أي ستايل قديم
+   ============================================================ */
+
+.svc-hero{margin:0 0 34px}
+.svc-tag{
+  display:inline-block;font-size:11.5px;color:var(--accent);letter-spacing:.3px;
+  border:1px solid rgba(201,162,39,.42);border-radius:var(--prompti-radius-xs);
+  padding:4px 11px;margin-bottom:14px;
+}
+.svc-price{
+  display:flex;flex-wrap:wrap;align-items:baseline;gap:8px;
+  margin:0 0 18px;font-size:14px;color:var(--muted);
+}
+.svc-price b{font-size:17px;font-weight:600;color:var(--text)}
+.svc-price span{color:var(--dim);font-size:13px}
+.svc-act{display:flex;flex-wrap:wrap;align-items:center;gap:14px}
+.svc-cta{
+  display:inline-flex;align-items:center;justify-content:center;
+  text-decoration:none;font-size:15px;font-weight:700;color:var(--ink);
+  background:var(--paper);border:1px solid var(--paper);border-radius:var(--prompti-radius-xs);
+  padding:13px 26px;transition:filter .15s ease,transform .12s ease;
+}
+.svc-cta:hover{filter:brightness(1.05)}
+.svc-cta:active{transform:translateY(1px)}
+.svc-act-note{font-size:12px;color:var(--dim);line-height:1.7}
+
+.svc-h2{font-size:18px;font-weight:600;color:var(--text);margin:0 0 6px}
+.svc-lede{margin:0 0 16px;color:var(--dim);font-size:13px;line-height:1.85}
+
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:0 0 36px}
+.plan{
+  display:flex;flex-direction:column;gap:10px;
+  background:linear-gradient(180deg,rgba(237,228,211,.05),rgba(237,228,211,.012));
+  border:1px solid var(--line);border-radius:var(--prompti-radius-sm);
+  padding:20px 18px 18px;
+}
+.plan.is-mid{border-color:var(--line-strong);background:linear-gradient(180deg,rgba(237,228,211,.085),rgba(237,228,211,.02))}
+.plan-name{margin:0;font-size:15.5px;font-weight:600;color:var(--text)}
+.plan-price{
+  margin:0;font-family:var(--font-num),Georgia,serif;font-size:30px;font-weight:600;
+  color:var(--text);line-height:1.1;
+}
+.plan-price small{font-family:var(--font);font-size:12.5px;font-weight:400;color:var(--dim);margin-inline-start:6px}
+.plan-diff{margin:0;font-size:13.5px;line-height:1.9;color:var(--muted);min-height:52px}
+.plan-list{margin:0;padding-inline-start:17px;font-size:13px;line-height:1.95;color:var(--muted)}
+.plan-list li{margin-bottom:2px}
+.plan-meta{margin-top:auto;padding-top:10px;border-top:1px solid var(--line);font-size:11.5px;color:var(--dim)}
+
+.svc-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin:0 0 36px}
+.svc-facts>div{
+  background:linear-gradient(180deg,rgba(237,228,211,.045),rgba(237,228,211,.01));
+  border:1px solid var(--line);border-radius:var(--prompti-radius-sm);padding:15px 16px;
+}
+.svc-facts h3{margin:0 0 5px;font-size:14px;font-weight:600;color:var(--text)}
+.svc-facts p{margin:0;font-size:12.5px;line-height:1.85;color:var(--muted)}
+
+.svc-block{margin:0 0 34px}
+.proof-empty{
+  border:1px dashed var(--line-strong);border-radius:var(--prompti-radius-sm);
+  padding:18px 20px;color:var(--muted);font-size:13.5px;line-height:1.95;
+  background:rgba(237,228,211,.02);
+}
+.proof-empty b{color:var(--text);font-weight:600}
+.proof-empty a{color:var(--text);text-decoration:underline;text-underline-offset:3px}
+
+@media (max-width:860px){
+  .plans{grid-template-columns:1fr;gap:10px}
+  .plan-diff{min-height:0}
+  .svc-cta{width:100%}
+  .svc-act{gap:10px}
+}
+
+/* زرار الطلب جوه كولآوت: نتايج .callout a بتغيّر لون اللينكات، فالزرار بياخد لونه الخاص */
+.callout a.svc-cta,.callout a.svc-cta:hover{color:var(--ink);text-decoration:none}
