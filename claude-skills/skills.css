@@ -1,0 +1,98 @@
+/* ============================================================
+   قسم «مهارات كلود» — نفس ثيم «سينما ليل»، من غير لمس أي ستايل
+   في باقي الموقع. كل الكلاسات هنا بادئتها cs-
+   ============================================================ */
+
+.cs-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin:0 0 30px}
+.cs-facts>div{
+  background:linear-gradient(180deg,rgba(237,228,211,.055),rgba(237,228,211,.015));
+  border:1px solid var(--line);border-radius:var(--prompti-radius-sm);padding:14px var(--prompti-space-4);
+}
+.cs-facts span{display:block;font-size:11.5px;color:var(--dim);margin-bottom:6px}
+.cs-facts b{font-weight:500;font-size:14px;line-height:1.8;color:var(--text)}
+.cs-facts code,.cs-dl-note code,.cs-card code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.5px;color:var(--text);background:rgba(237,228,211,.07);border-radius:3px;padding:1px 5px}
+
+/* شرح + خطوات التركيب */
+.cs-how{
+  border:1px solid var(--line);border-radius:var(--prompti-radius-sm);
+  background:linear-gradient(180deg,rgba(237,228,211,.045),rgba(237,228,211,.01));
+  padding:var(--prompti-space-5);margin:0 0 30px;
+}
+.cs-how-title{margin:0 0 14px;font-size:17px;font-weight:600;color:var(--text)}
+.cs-steps{margin:0;padding-inline-start:20px;color:var(--muted);font-size:14px;line-height:2.05}
+.cs-steps li{margin-bottom:8px}
+.cs-steps li:last-child{margin-bottom:0}
+.cs-steps b{color:var(--text);font-weight:600}
+.cs-steps code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.5px;color:var(--text);background:rgba(237,228,211,.07);border-radius:3px;padding:1px 5px}
+.cs-how-note{margin:14px 0 0;color:var(--dim);font-size:12.5px;line-height:1.9}
+
+/* شرايط التنقل بين المجموعات */
+.cs-jump{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 30px}
+.cs-jump a{
+  display:inline-flex;align-items:center;gap:7px;text-decoration:none;color:var(--text);
+  font-size:12.5px;border:1px solid var(--line-strong);border-radius:var(--prompti-radius-xs);
+  padding:7px 13px;transition:background var(--prompti-dur-1) ease,color var(--prompti-dur-1) ease;
+}
+.cs-jump a:hover{background:var(--paper);color:var(--ink);border-color:var(--paper)}
+.cs-jump span{font-size:11px;color:var(--dim)}
+.cs-jump a:hover span{color:var(--ink-soft)}
+
+/* مجموعات + كروت */
+.cs-group{margin:0 0 36px}
+.cs-group-title{
+  font-size:16.5px;font-weight:600;color:var(--text);margin:0 0 6px;
+  padding-bottom:9px;border-bottom:1px solid var(--line);
+}
+.cs-group-lede{margin:10px 0 16px;color:var(--dim);font-size:13px;line-height:1.85}
+.cs-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+.cs-card{
+  display:flex;flex-direction:column;gap:8px;
+  background:linear-gradient(180deg,rgba(237,228,211,.05),rgba(237,228,211,.012));
+  border:1px solid var(--line);border-radius:var(--prompti-radius-sm);padding:18px var(--prompti-space-5) 16px;
+  transition:border-color .16s ease,background .16s ease,transform .16s ease;
+}
+.cs-card:hover{border-color:var(--line-strong);background:rgba(237,228,211,.08);transform:translateY(-2px)}
+.cs-card-title{margin:0;font-size:16.5px;font-weight:600;line-height:1.5;display:flex;gap:9px;align-items:center}
+.cs-card-title .ico{color:var(--accent);width:1.02em;height:1.02em}
+.cs-card-title a{color:var(--text);text-decoration:none}
+.cs-card-title a:hover{text-decoration:underline;text-underline-offset:3px}
+.cs-card-desc{margin:0;color:var(--muted);font-size:13.5px;line-height:1.9}
+.cs-card-actions{margin-top:auto;padding-top:12px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+
+/* أزرار */
+.cs-btn{
+  display:inline-flex;align-items:center;gap:7px;text-decoration:none;cursor:pointer;font:inherit;
+  font-size:12.5px;font-weight:600;color:var(--text);
+  border:1px solid var(--line-strong);border-radius:var(--prompti-radius-xs);padding:7px 13px;
+  background:transparent;transition:background .15s ease,color .15s ease,border-color .15s ease;
+}
+.cs-btn:hover{background:var(--paper);color:var(--ink);border-color:var(--paper)}
+.cs-btn.is-ghost{color:var(--muted)}
+.cs-btn.is-ghost:hover{color:var(--ink)}
+.cs-copy{font-size:12px;font-weight:700;color:var(--accent-ink);background:var(--accent);border:1px solid rgba(0,0,0,.25);border-radius:var(--prompti-radius-xs);padding:6px 13px;cursor:pointer;font-family:inherit;transition:filter .15s ease}
+.cs-copy:hover{filter:brightness(1.08)}
+.cs-copy.copied{background:#DCCD8E;color:#16130F}
+
+/* صفحة المهارة */
+.cs-dl{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 30px}
+.cs-dl-note{font-size:12px;color:var(--dim);line-height:1.7;flex:1 1 260px}
+.cs-h2{font-size:17px;font-weight:600;color:var(--text);margin:0 0 12px}
+.cs-more{margin:14px 0 0;font-size:12.5px;color:var(--dim);line-height:1.9}
+.cs-more a{color:var(--muted);text-decoration:none;border-bottom:1px solid var(--line)}
+.cs-more a:hover{color:var(--text)}
+
+@media (max-width:620px){
+  .cs-grid{grid-template-columns:1fr}
+  .cs-how{padding:16px 14px}
+  .cs-card{padding:15px 14px}
+  .cs-facts{grid-template-columns:1fr;gap:8px}
+  .cs-dl{gap:8px}
+  .cs-dl .cs-btn{flex:1 1 auto;justify-content:center}
+  .pblock-text{font-size:12.6px;line-height:1.95}
+}
+
+/* ملف المهارة نفسه: كل سطر بياخد اتجاهه من أول حرف فيه،
+   عشان سطور الـfrontmatter اللاتينية تظهر صح جوه بلوك عربي */
+.cs-md{unicode-bidi:plaintext}
+.cs-steps code,.cs-dl-note code,.cs-facts code{direction:ltr;unicode-bidi:isolate;display:inline-block}
+.cs-card-actions .cs-copy{padding:7px 13px;font-size:12.5px}
