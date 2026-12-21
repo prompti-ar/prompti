@@ -36,6 +36,7 @@
 <link rel="stylesheet" href="assets/styles.css">
 <link rel="stylesheet" href="assets/pages.css">
 <link rel="stylesheet" href="assets/premium.css">
+<link rel="stylesheet" href="assets/subscribe.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://prompti.pages.dev/#website", "name": "برومبتي", "alternateName": ["Prompti", "prompti-ar"], "url": "https://prompti.pages.dev/", "inLanguage": "ar", "description": "برومبتات عربية جاهزة للنسخ لشات جي بي تي وكلود وجيميني في 26 قسم: تصوير، فيديو، كتابة، تسويق، تصميم، برمجة، شغل ودراسة. مجاني بدون تسجيل ولا إعلانات.", "publisher": {"@id": "https://prompti.pages.dev/#org"}}, {"@type": "Organization", "@id": "https://prompti.pages.dev/#org", "name": "برومبتي", "alternateName": ["Prompti", "prompti-ar"], "url": "https://prompti.pages.dev/", "sameAs": ["https://github.com/prompti-ar"]}]}</script>
 </head>
 <body>
@@ -161,7 +162,24 @@
     </div>
   </section>
 
-  <section class="wrap" id="offer" aria-label="برومبت مخصوص">
+  <section class="wrap sub-block" id="free-pdf" data-sub aria-labelledby="subTitle">
+  <div class="sub-copy">
+    <span class="sub-tag">مجاني · ملف PDF</span>
+    <h2 id="subTitle">أفضل ٥٠ برومبت عربي في ملف واحد</h2>
+    <p>اختارنا ٥٠ برومبت من المكتبة ورتّبناهم في ملف واحد: ١٣ قسم، وكل برومبت جاهز للنسخ من الملف على طول.</p>
+  </div>
+  <form class="sub-form" data-sub-form novalidate>
+    <label class="sub-label" for="subEmail">إيميلك</label>
+    <div class="sub-row">
+      <input class="sub-input" id="subEmail" type="email" name="email" dir="ltr" inputmode="email" autocomplete="email" placeholder="name@example.com" required data-sub-email>
+      <button class="sub-btn" type="submit" data-sub-btn>نزّل الملف</button>
+    </div>
+    <input class="hp" type="text" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <p class="sub-note">إيميلك بيتحفظ عندنا عشان يوصلك الجديد، ومش بيتبعت لحد. تقدر تطلب نشيله في أي وقت من <a href="privacy/">صفحة الخصوصية</a>.</p>
+    <p class="sub-msg" data-sub-msg role="status" hidden></p>
+  </form>
+</section>
+<section class="wrap" id="offer" aria-label="برومبت مخصوص">
     <div class="offer">
       <div class="offer-copy">
         <span class="offer-tag">خدمة مدفوعة</span>
@@ -446,5 +464,6 @@ document.querySelectorAll('[data-open-request]').forEach(function(b){
   <script src="data/search-terms.js"></script>
 <script src="assets/pages.js"></script>
 <script src="assets/app.js"></script>
+<script src="assets/subscribe.js" defer></script>
 </body>
 </html>

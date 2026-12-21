@@ -22,6 +22,7 @@
 <link rel="stylesheet" href="../../assets/tokens.css">
 <link rel="stylesheet" href="../../assets/styles.css">
 <link rel="stylesheet" href="../../assets/pages.css">
+<link rel="stylesheet" href="../../assets/subscribe.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "برومبتات بيع وعروض", "inLanguage": "ar", "url": "https://prompti.pages.dev/prompts/sales/", "isPartOf": {"@type": "WebSite", "name": "برومبتي", "url": "https://prompti.pages.dev/"}, "mainEntity": {"@type": "ItemList", "numberOfItems": 4, "itemListElement": [{"@type": "ListItem", "position": 1, "name": "رسالة تواصل بارد لعرض خدمة"}, {"@type": "ListItem", "position": 2, "name": "عرض سعر يقلل المفاصلة"}, {"@type": "ListItem", "position": 3, "name": "الرد على «غالي»"}, {"@type": "ListItem", "position": 4, "name": "متابعة عميل ساكت"}]}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://prompti.pages.dev/"}, {"@type": "ListItem", "position": 2, "name": "برومبتات بيع وعروض", "item": "https://prompti.pages.dev/prompts/sales/"}]}</script>
 </head>
@@ -221,7 +222,24 @@ Rules: each message under 70 words, no blame and no just following up, and each 
       <h2>أقسام تانية</h2>
       <ul class="related"><li><a href="../seo/">سيو وبحث</a></li><li><a href="../legal/">قانوني وعقود</a></li><li><a href="../finance/">مالي ومحاسبة</a></li><li><a href="../hr/">توظيف وفرز</a></li><li><a href="../support/">خدمة عملاء</a></li><li><a href="../teaching/">تدريس ومناهج</a></li><li><a href="../data/">بيانات وإكسل</a></li><li><a href="../ops/">عمليات وجودة</a></li><li><a href="../ecommerce/">كتابة المنتجات</a></li><li><a href="../realestate/">عقارات</a></li></ul>
     </div>
-    <div class="pager"><a class="btn-share" href="../../">ارجع للمكتبة</a></div>
+    <section class="sub-block" data-sub aria-labelledby="subTitle">
+  <div class="sub-copy">
+    <span class="sub-tag">مجاني · ملف PDF</span>
+    <h2 id="subTitle">أفضل ٥٠ برومبت عربي في ملف واحد</h2>
+    <p>اختارنا ٥٠ برومبت من المكتبة ورتّبناهم في ملف واحد: ١٣ قسم، وكل برومبت جاهز للنسخ من الملف على طول.</p>
+  </div>
+  <form class="sub-form" data-sub-form novalidate>
+    <label class="sub-label" for="subEmail">إيميلك</label>
+    <div class="sub-row">
+      <input class="sub-input" id="subEmail" type="email" name="email" dir="ltr" inputmode="email" autocomplete="email" placeholder="name@example.com" required data-sub-email>
+      <button class="sub-btn" type="submit" data-sub-btn>نزّل الملف</button>
+    </div>
+    <input class="hp" type="text" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <p class="sub-note">إيميلك بيتحفظ عندنا عشان يوصلك الجديد، ومش بيتبعت لحد. تقدر تطلب نشيله في أي وقت من <a href="../../privacy/">صفحة الخصوصية</a>.</p>
+    <p class="sub-msg" data-sub-msg role="status" hidden></p>
+  </form>
+</section>
+<div class="pager"><a class="btn-share" href="../../">ارجع للمكتبة</a></div>
   </div>
 </main>
 <footer class="site-footer">
@@ -241,5 +259,6 @@ Rules: each message under 70 words, no blame and no just following up, and each 
   <div class="wrap footer-legal"><p class="footer-copy">© ٢٠٢٦ برومبتي — جميع الحقوق محفوظة. المحتوى ممنوع نقله أو إعادة نشره بدون إذن.</p></div>
 </footer>
 <script src="../../assets/pages.js"></script>
+<script src="../../assets/subscribe.js" defer></script>
 </body>
 </html>
