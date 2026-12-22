@@ -271,3 +271,7 @@
 .instinct-title .ico{width:1.05em;height:1.05em;color:var(--accent)}
 .step-num .ico{width:15px;height:15px}
 .tool-head .ico,.task-card .ico{width:1em;height:1em}
+
+/* سطر روابط المقالات تحت صفحات الأقسام */
+.related-links{margin:16px 0 0;text-align:center;font-size:13px;color:var(--muted)}
+.related-links a{color:var(--text);text-decoration:underline;text-underline-offset:3px}
