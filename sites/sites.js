@@ -11,9 +11,23 @@
   var price = Number(cfg.price) || 1500;
   var currency = cfg.currency || 'جنيه';
 
+  /* السعر بالكلام كمان: الأرقام العربية ١٥٠٠ بتتلخبط مع ١٠٠٠ على الشاشة الصغيرة.
+     لو غيّرت السعر في config.js، ضيف صيغته بالكلام هنا. */
+  var WORDS = {
+    1500: 'ألف وخمسمية',
+    1750: 'ألف وسبعمية وخمسين',
+    2000: 'ألفين',
+    2500: 'ألفين وخمسمية',
+    3000: 'تلات آلاف',
+    3500: 'تلات آلاف وخمسمية',
+    4000: 'أربع آلاف',
+    5000: 'خمس آلاف'
+  };
+  var priceText = (WORDS[price] || ar(price)) + ' ' + currency;
+
   /* كل مكان فيه السعر بيتظبط من هنا */
   document.querySelectorAll('[data-price="site"]').forEach(function (el) {
-    el.textContent = ar(price) + ' ' + currency;
+    el.textContent = priceText;
   });
 
   var select = document.getElementById('siteChoice');
