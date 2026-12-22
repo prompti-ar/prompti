@@ -38,6 +38,8 @@
 - [مهام جاهزة](https://prompti.pages.dev/tasks/)
 - [أدوات الذكاء الاصطناعي](https://prompti.pages.dev/tools/)
 - [كورسات مجانية](https://prompti.pages.dev/courses/)
+- [مقارنات الأدوات](https://prompti.pages.dev/compare/): مقارنات بين ChatGPT وClaude وGemini، وبين Claude Code وGitHub Copilot، بالخطط المجانية والأسعار مع تاريخ آخر تحقق.
+- [MCP وأدوات الوكلاء](https://prompti.pages.dev/agents/): شرح MCP بالعربي، السيرفرات المرجعية الرسمية، وطريقة التركيب في Claude Desktop.
 - [قناة تيليجرام](https://t.me/prompti_ar)
 
 ## الاقتباس
