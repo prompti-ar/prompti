@@ -1,0 +1,275 @@
+<!-- © 2026 برومبتي. كل الحقوق محفوظة. -->
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,follow">
+<title>مدار · تشطيبات ومقاولات</title>
+<meta name="description" content="مدار: شركة تشطيبات ومقاولات، شقق ومكاتب وواجهات. نموذج موقع جاهز للتخصيص.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0e2436; --navy2:#14324a; --gold:#c9a227; --gold-l:#e3c65c;
+  --bg:#f5f7f9; --white:#fff; --ink:#0f2130; --ink2:#4a5b68; --muted:#7d8b96; --line:#dfe6ec;
+  --max:1120px; --r:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'IBM Plex Sans Arabic',system-ui,-apple-system,'Segoe UI',sans-serif;background:var(--bg);color:var(--ink);line-height:1.85;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.4;font-weight:700;letter-spacing:-.3px}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 18px}
+.demo-bar{background:var(--gold);color:#2a2000;font-size:12.5px;font-weight:700;text-align:center;padding:6px 12px}
+.demo-bar a{text-decoration:underline}
+
+header{position:sticky;top:0;z-index:50;background:rgba(14,36,54,.94);backdrop-filter:blur(12px)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:66px;gap:12px}
+.brand{display:flex;align-items:center;gap:9px;font-weight:700;font-size:20px;color:#fff}
+.brand .m{width:30px;height:30px;border-radius:8px;background:var(--gold);color:var(--navy);display:grid;place-items:center;font-weight:700}
+.links{display:none;gap:24px;font-size:14.5px;color:#b9c8d3}
+.links a:hover{color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:10px;padding:12px 20px;font-size:15px;font-weight:600;border:1px solid transparent;cursor:pointer;font-family:inherit;transition:.16s}
+.btn-gold{background:var(--gold);color:var(--navy)}
+.btn-gold:hover{background:var(--gold-l)}
+.btn-o{border-color:rgba(255,255,255,.28);color:#fff;background:transparent}
+.btn-o:hover{border-color:var(--gold);color:var(--gold)}
+.btn-navy{background:var(--navy);color:#fff}
+.btn-navy:hover{background:var(--navy2)}
+.btn-ghost{border-color:var(--line);color:var(--navy);background:#fff}
+.head-cta{display:none}
+.burger{display:inline-flex;flex-direction:column;gap:5px;background:none;border:0;padding:8px}
+.burger span{width:22px;height:2px;background:#fff;border-radius:2px}
+
+.hero{background:var(--navy);color:#fff;padding:48px 0 0;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:
+  radial-gradient(700px 300px at 85% -10%,rgba(201,162,39,.18),transparent 60%);}
+.hero .wrap{position:relative}
+.eyebrow{display:inline-block;border:1px solid rgba(201,162,39,.45);color:var(--gold);border-radius:999px;padding:6px 14px;font-size:12.5px;font-weight:600;margin-bottom:16px}
+h1{font-size:clamp(28px,7vw,50px);margin-bottom:14px;font-weight:700}
+h1 span{color:var(--gold)}
+.hero p{color:#b6c6d2;font-size:15.5px;max-width:44ch;margin-bottom:24px}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:32px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(255,255,255,.1);border-top:1px solid rgba(255,255,255,.1)}
+.stats div{background:var(--navy);padding:18px 10px;text-align:center}
+.stats b{display:block;color:var(--gold);font-size:clamp(20px,4.6vw,26px);font-weight:700;line-height:1.2}
+.stats small{color:#9fb2c0;font-size:12px}
+
+section{padding:46px 0}
+.kicker{color:var(--gold);font-size:12.5px;font-weight:700;letter-spacing:1.2px;display:block;margin-bottom:8px}
+h2{font-size:clamp(23px,5.2vw,34px);margin-bottom:10px}
+.sec-head{margin-bottom:26px}
+.sec-head p{color:var(--ink2);font-size:15px;max-width:56ch}
+
+.svc{display:grid;gap:12px}
+.s{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:22px;transition:.16s}
+.s:hover{border-color:#c6d3dc;box-shadow:0 20px 40px -34px rgba(15,33,48,.5)}
+.s .ic{width:42px;height:42px;border-radius:11px;background:#eef3f7;color:var(--navy);display:grid;place-items:center;margin-bottom:12px}
+.s h3{font-size:17.5px;margin-bottom:6px}
+.s p{color:var(--ink2);font-size:14px}
+
+.projects{display:grid;gap:12px}
+.proj{border-radius:var(--r);overflow:hidden;border:1px solid var(--line);background:#fff}
+.proj .img{height:170px;display:grid;place-items:center;color:rgba(255,255,255,.9);font-weight:700;font-size:13px;letter-spacing:1px}
+.proj:nth-child(1) .img{background:linear-gradient(135deg,#1d4d6b,#0e2436)}
+.proj:nth-child(2) .img{background:linear-gradient(135deg,#3d5a4a,#1b2f27)}
+.proj:nth-child(3) .img{background:linear-gradient(135deg,#6b5a3d,#2f2718)}
+.proj .cap{padding:16px 18px}
+.proj .cap b{display:block;font-size:16px}
+.proj .cap span{color:var(--muted);font-size:13px}
+
+.steps{display:grid;gap:10px;counter-reset:s}
+.st{display:flex;gap:12px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.st i{counter-increment:s;flex:0 0 auto;width:30px;height:30px;border-radius:8px;background:var(--navy);color:#fff;display:grid;place-items:center;font-style:normal;font-weight:700;font-size:14px}
+.st i::before{content:counter(s)}
+.st h3{font-size:15.5px;margin-bottom:2px}
+.st p{color:var(--ink2);font-size:13.5px}
+
+.why{display:grid;gap:12px}
+.why .w{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px;display:flex;gap:12px}
+.why .w svg{color:var(--gold);flex:0 0 auto;margin-top:4px}
+.why h3{font-size:15.5px;margin-bottom:3px}
+.why p{color:var(--ink2);font-size:13.5px}
+
+.quote{background:var(--navy);color:#dbe6ee;border-radius:20px;padding:26px 22px;margin-top:14px}
+.quote p{font-size:15.5px;line-height:1.95}
+.quote .who{margin-top:14px;color:#9fb2c0;font-size:13px;display:flex;align-items:center;gap:9px}
+.quote .who i{width:32px;height:32px;border-radius:8px;background:rgba(201,162,39,.2);color:var(--gold);display:grid;place-items:center;font-style:normal;font-weight:700}
+
+.contact{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.field{margin-bottom:12px}
+label{display:block;font-size:13px;font-weight:600;color:var(--ink2);margin-bottom:6px}
+input,select,textarea{width:100%;border:1px solid var(--line);background:#f7f9fb;border-radius:10px;padding:12px 14px;font-family:inherit;font-size:15px;color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--navy);background:#fff}
+.row2{display:grid;gap:12px}
+.ok{display:none;background:#eef3f7;border:1px solid #cfdae3;color:var(--navy);border-radius:10px;padding:11px 14px;font-size:13.5px}
+.ok.show{display:block}
+
+footer{background:var(--navy);color:#a9bcc9;padding:26px 0;font-size:13px}
+.foot{display:flex;flex-direction:column;gap:10px}
+.foot .brand{font-size:17px}
+.foot nav{display:flex;gap:14px;flex-wrap:wrap}
+
+@media(min-width:760px){
+  .links{display:flex}
+  .head-cta{display:inline-flex}
+  .burger{display:none}
+  .hero{padding:70px 0 0}
+  .svc{grid-template-columns:repeat(2,1fr)}
+  .projects{grid-template-columns:repeat(3,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .why{grid-template-columns:repeat(3,1fr)}
+  .row2{grid-template-columns:1fr 1fr}
+  .foot{flex-direction:row;align-items:center;justify-content:space-between}
+}
+</style>
+</head>
+<body>
+
+<div class="demo-bar"><a href="/sites/">برومبتي</a> · نموذج تجريبي جاهز للتخصيص · <a href="/sites/">شوف كل النماذج</a></div>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top"><span class="m">م</span> مدار</a>
+    <nav class="links"><a href="#services">خدماتنا</a><a href="#projects">مشاريعنا</a><a href="#how">إزاي بنشتغل</a><a href="#contact">تواصل</a></nav>
+    <a class="btn btn-gold head-cta" href="#contact">اطلب عرض سعر</a>
+    <button class="burger" id="burger" aria-label="القائمة"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<div id="top"></div>
+
+<section class="hero">
+  <div class="wrap">
+    <span class="eyebrow">تشطيبات ومقاولات متكاملة</span>
+    <h1>بنشطّب المكان<br><span>ونسلّمه في ميعاده</span></h1>
+    <p>شقق ومكاتب ومحلات. تصميم وتنفيذ وإشراف من أول يوم لحد التسليم، بعقد وميزانية مكتوبة من الأول.</p>
+    <div class="actions">
+      <a class="btn btn-gold" href="#contact">اطلب عرض سعر</a>
+      <a class="btn btn-o" href="#projects">شوف مشاريعنا</a>
+    </div>
+    <div class="stats">
+      <div><b>٢٤٠+</b><small>مشروع منفّذ</small></div>
+      <div><b>١٥ سنة</b><small>خبرة في السوق</small></div>
+      <div><b>٩٨٪</b><small>تسليم في الموعد</small></div>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">خدماتنا</span>
+      <h2>بنشتغل في كل حاجة جوه المكان</h2>
+      <p>كل خدمة بعقد واضح: بنود الشغل، المواد، المدة، والدفعات.</p>
+    </div>
+    <div class="svc">
+      <div class="s">
+        <div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 20V9l8-5 8 5v11"/><path d="M9 20v-6h6v6"/></svg></div>
+        <h3>تشطيب شقق</h3>
+        <p>من المحارة والسيراميك للدهانات والنجارة، مع تصميم داخلي ومتابعة يومية.</p>
+      </div>
+      <div class="s">
+        <div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M9 10v10"/></svg></div>
+        <h3>مكاتب وعيادات</h3>
+        <p>تقسيم مساحات، كهرباء وتكييف، وديكور مناسب لطبيعة الشغل.</p>
+      </div>
+      <div class="s">
+        <div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3 10h18"/><path d="M5 10v10h14V10"/><path d="M8 6h8v4H8z"/></svg></div>
+        <h3>واجهات ومحلات</h3>
+        <p>واجهات كلادينج وحروف بارزة، وإضاءة، وتشطيب يليق بالمحل.</p>
+      </div>
+      <div class="s">
+        <div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M14 4l6 6-9 9H5v-6l9-9Z"/><path d="M4 20h16"/></svg></div>
+        <h3>صيانة وترميم</h3>
+        <p>سباكة وكهرباء ودهانات، وإصلاحات بعد التسليم بضمان.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">مشاريعنا</span>
+      <h2>نماذج من شغلنا</h2>
+      <p>صور المشاريع بتتحط هنا في النسخة الحقيقية، ودي بلوكات توضيحية للنموذج.</p>
+    </div>
+    <div class="projects">
+      <div class="proj"><div class="img">شقة ١٤٠ م²</div><div class="cap"><b>شقة سكني في المعادي</b><span>تشطيب كامل في ٦٥ يوم</span></div></div>
+      <div class="proj"><div class="img">مكتب ٢٠٠ م²</div><div class="cap"><b>مقر إداري في التجمع</b><span>تقسيم وتشطيب في ٤٥ يوم</span></div></div>
+      <div class="proj"><div class="img">محل ٦٠ م²</div><div class="cap"><b>محل تجاري في مدينة نصر</b><span>واجهة وديكور في ٢٠ يوم</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">إزاي بنشتغل</span>
+      <h2>أربع خطوات من غير مفاجآت</h2>
+    </div>
+    <div class="steps">
+      <div class="st"><i></i><div><h3>زيارة ومعاينة</h3><p>بنقيس المكان ونسمع اللي محتاجه، ببلاش.</p></div></div>
+      <div class="st"><i></i><div><h3>عرض سعر مكتوب</h3><p>بنود ومواد ومدد ودفعات، كله على ورق.</p></div></div>
+      <div class="st"><i></i><div><h3>تنفيذ وإشراف</h3><p>مهندس مسؤول عن المشروع، وتقرير أسبوعي بالصور.</p></div></div>
+      <div class="st"><i></i><div><h3>تسليم وضمان</h3><p>تسليم بالبنود، وضمان سنة على الأعمال.</p></div></div>
+    </div>
+
+    <div class="why" style="margin-top:16px">
+      <div class="w"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 7 9 18l-5-5"/></svg><div><h3>ميزانية ثابتة</h3><p>أي بند زيادة بيتكتب ويتوافق عليه قبل التنفيذ.</p></div></div>
+      <div class="w"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 7 9 18l-5-5"/></svg><div><h3>فريق تابع للشركة</h3><p>عمالة وفنيين تابعين لنا، مش مقاولين متغيّرين.</p></div></div>
+      <div class="w"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 7 9 18l-5-5"/></svg><div><h3>تسليم في الموعد</h3><p>جدول زمني لكل مرحلة، ومتابعة أسبوعية بالصور.</p></div></div>
+    </div>
+
+    <div class="quote">
+      <p>«اتفقنا على ميزانية من الأول، وخلصوا الشقة في الميعاد بالظبط. أي حاجة زادت كانت مكتوبة وموافق عليها قبل ما تتعمل.»</p>
+      <div class="who"><i>ع</i><span>عميل، شقة في المعادي</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">تواصل</span>
+      <h2>اطلب عرض سعر</h2>
+      <p>النموذج ده تجريبي، ومش بيبعت لحد. في النسخة بتاعتك الطلب بيوصل على واتساب الشركة.</p>
+    </div>
+    <form id="qf">
+      <div class="row2">
+        <div class="field"><label for="q1">الاسم</label><input id="q1" placeholder="اسمك"></div>
+        <div class="field"><label for="q2">الموبايل</label><input id="q2" placeholder="01X XXXX XXXX" inputmode="tel"></div>
+      </div>
+      <div class="row2">
+        <div class="field"><label for="q3">نوع المشروع</label><select id="q3"><option>شقة سكني</option><option>مكتب</option><option>عيادة</option><option>محل تجاري</option><option>صيانة</option></select></div>
+        <div class="field"><label for="q4">المساحة (م²)</label><input id="q4" placeholder="مثال: ١٢٠" inputmode="numeric"></div>
+      </div>
+      <div class="field"><label for="q5">تفاصيل المشروع</label><textarea id="q5" rows="3" placeholder="المكان، اللي محتاجه، والميزانية التقريبية..."></textarea></div>
+      <button class="btn btn-navy" type="submit" style="width:100%">ابعت الطلب</button>
+      <div class="ok" id="okMsg">تم استلام طلبك. ده نموذج تجريبي، والموقع الحقيقي هيبعت الطلب على واتساب الشركة.</div>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot">
+    <a class="brand" href="#top">مدار</a>
+    <nav><a href="#services">خدماتنا</a><a href="#projects">مشاريعنا</a><a href="#contact">اطلب عرض سعر</a><a href="/sites/">كل النماذج</a></nav>
+    <span>© ٢٠٢٦ برومبتي، كل الحقوق محفوظة. النماذج والتصميمات والكود ملك برومبتي وممنوع نسخها أو إعادة استخدامها أو بيعها من غير إذن مكتوب. <a href="/terms/">الشروط</a><br><a href="/">مكتبة برومبتات عربية: برومبتي</a></span>
+  </div>
+</footer>
+
+<script>
+document.getElementById('burger').addEventListener('click',function(){
+  var l=document.querySelector('.links');var o=l.style.display==='flex';
+  l.style.display=o?'':'flex';l.style.position='absolute';l.style.top='66px';l.style.right='0';l.style.left='0';
+  l.style.flexDirection='column';l.style.background='#0e2436';l.style.padding='18px 22px';l.style.gap='16px';
+});
+document.getElementById('qf').addEventListener('submit',function(e){e.preventDefault();document.getElementById('okMsg').classList.add('show');});
+</script>
+</body>
+</html>

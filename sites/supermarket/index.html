@@ -1,0 +1,315 @@
+<!-- © 2026 برومبتي. كل الحقوق محفوظة. -->
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,follow">
+<title>سوق البلد · سوبر ماركت</title>
+<meta name="description" content="سوق البلد: سوبر ماركت وعروض أسبوعية وتوصيل للمنازل. نموذج موقع جاهز للتخصيص.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --white:#fff; --bg:#f6f8f5; --green:#0f7a3d; --green-d:#0a5a2c; --yellow:#ffc72c;
+  --red:#d62828; --ink:#16241b; --ink2:#4b5c50; --muted:#7d8b81; --line:#e2e9e2;
+  --max:1120px; --r:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Cairo',system-ui,-apple-system,'Segoe UI',sans-serif;background:var(--bg);color:var(--ink);line-height:1.8;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.35;font-weight:800}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 16px}
+.demo-bar{background:var(--ink);color:#dfeee4;font-size:12.5px;font-weight:700;text-align:center;padding:6px 12px}
+.demo-bar a{text-decoration:underline;color:#fff}
+.topline{background:var(--yellow);color:#3a2b00;font-size:12.5px;font-weight:800;text-align:center;padding:6px 12px}
+
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px;gap:10px}
+.brand{display:flex;align-items:center;gap:8px;font-weight:900;font-size:20px;color:var(--green-d)}
+.brand .m{width:32px;height:32px;border-radius:10px;background:var(--green);color:#fff;display:grid;place-items:center}
+.search{display:none;flex:1;max-width:420px;position:relative}
+.search input{width:100%;border:1px solid var(--line);background:#f2f6f2;border-radius:999px;padding:10px 42px 10px 14px;font-family:inherit;font-size:14px}
+.search svg{position:absolute;top:11px;right:14px;color:var(--muted)}
+.tools{display:flex;align-items:center;gap:8px}
+.cart{position:relative;display:grid;place-items:center;width:42px;height:42px;border-radius:12px;border:1px solid var(--line);background:#fff;color:var(--green-d)}
+.cart b{position:absolute;top:-6px;left:-6px;min-width:20px;height:20px;border-radius:999px;background:var(--red);color:#fff;font-size:11.5px;display:none;place-items:center;padding:0 5px}
+.burger{display:inline-flex;flex-direction:column;gap:5px;background:none;border:0;padding:8px}
+.burger span{width:22px;height:2px;background:var(--ink);border-radius:2px}
+
+.hero{background:var(--green);color:#fff;padding:30px 0 34px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;left:-80px;top:-60px;width:280px;height:280px;border-radius:50%;background:rgba(255,255,255,.07)}
+.hero .wrap{position:relative}
+.pill{display:inline-block;background:var(--yellow);color:#3a2b00;border-radius:999px;padding:5px 14px;font-size:12.5px;font-weight:900;margin-bottom:12px}
+h1{font-size:clamp(28px,7vw,46px);margin-bottom:10px;font-weight:900}
+.hero p{color:#d9ecdf;font-size:15.5px;max-width:44ch;margin-bottom:20px}
+.actions{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:12px;padding:12px 20px;font-size:15px;font-weight:800;border:1px solid transparent;cursor:pointer;font-family:inherit;transition:.16s}
+.btn-y{background:var(--yellow);color:#3a2b00}
+.btn-y:hover{background:#ffd75e}
+.btn-w{background:#fff;color:var(--green-d)}
+.btn-o{border-color:rgba(255,255,255,.35);color:#fff;background:transparent}
+.btn-green{background:var(--green);color:#fff}
+.btn-green:hover{background:var(--green-d)}
+.btn-ghost{border-color:var(--line);color:var(--green-d);background:#fff}
+
+section{padding:44px 0}
+.kicker{color:var(--green);font-size:12.5px;font-weight:900;letter-spacing:1px;display:block;margin-bottom:6px}
+h2{font-size:clamp(22px,5.2vw,32px);margin-bottom:8px}
+.sec-head{margin-bottom:22px;display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end;justify-content:space-between}
+.sec-head p{color:var(--ink2);font-size:14px;max-width:52ch}
+
+.cats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.cat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 10px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:6px;transition:.16s}
+.cat:hover{border-color:#bfd9c6;transform:translateY(-2px)}
+.cat .ic{width:42px;height:42px;border-radius:12px;background:#eaf4ec;color:var(--green);display:grid;place-items:center}
+.cat b{font-size:13px}
+.cat small{color:var(--muted);font-size:11px;font-weight:700}
+
+.offers{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.prod{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.prod .ph{height:110px;background:#eef4ee;display:grid;place-items:center;color:var(--green);position:relative;border-bottom:1px solid var(--line)}
+.prod .off{position:absolute;top:8px;right:8px;background:var(--red);color:#fff;font-size:11px;font-weight:900;border-radius:8px;padding:2px 7px}
+.prod .b{padding:12px;display:flex;flex-direction:column;gap:4px;flex:1}
+.prod h3{font-size:13.5px;line-height:1.5}
+.prod .u{color:var(--muted);font-size:11.5px;font-weight:700}
+.prod .row{display:flex;align-items:center;justify-content:space-between;gap:6px;margin-top:auto;padding-top:6px}
+.prod .p{font-weight:900;color:var(--green-d);font-size:15px;line-height:1.2}
+.prod .p s{display:block;color:var(--muted);font-size:11px;font-weight:700}
+.add{border:0;background:var(--green);color:#fff;border-radius:9px;padding:7px 11px;font-family:inherit;font-size:12px;font-weight:800;cursor:pointer;white-space:nowrap}
+.add:active{transform:scale(.97)}
+
+.strip{background:var(--green);color:#fff;padding:12px 0}
+.strip .wrap{display:flex;gap:18px;overflow-x:auto;font-size:12.5px;font-weight:800;scrollbar-width:none}
+.strip .wrap::-webkit-scrollbar{display:none}
+.strip span{white-space:nowrap;display:inline-flex;align-items:center;gap:6px}
+.strip svg{width:15px;height:15px;flex:0 0 auto}
+
+.info{display:grid;gap:10px}
+.ibox{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px}
+.ibox h3{font-size:16px;margin-bottom:4px;display:flex;align-items:center;gap:8px}
+.ibox p{color:var(--ink2);font-size:13.5px}
+.ibox .ic{width:34px;height:34px;border-radius:10px;background:#eaf4ec;color:var(--green);display:grid;place-items:center;flex:0 0 auto}
+
+.order{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.field{margin-bottom:12px}
+label{display:block;font-size:13px;font-weight:800;color:var(--ink2);margin-bottom:6px}
+input,select,textarea{width:100%;border:1px solid var(--line);background:#f7faf7;border-radius:11px;padding:12px 14px;font-family:inherit;font-size:15px;color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--green);background:#fff}
+.row2{display:grid;gap:12px}
+.ok{display:none;background:#eaf4ec;border:1px solid #bfd9c6;color:var(--green-d);border-radius:11px;padding:11px 14px;font-size:13.5px;font-weight:700}
+.ok.show{display:block}
+
+footer{background:var(--ink);color:#c6d6ca;padding:26px 0;font-size:13px}
+.foot{display:flex;flex-direction:column;gap:10px}
+.foot .brand{color:#fff;font-size:17px}
+.foot nav{display:flex;gap:14px;flex-wrap:wrap}
+
+@media(min-width:760px){
+  .search{display:block}
+  .burger{display:none}
+  .hero{padding:46px 0 52px}
+  .cats{grid-template-columns:repeat(6,1fr)}
+  .offers{grid-template-columns:repeat(4,1fr)}
+  .info{grid-template-columns:repeat(3,1fr)}
+  .row2{grid-template-columns:1fr 1fr}
+  .foot{flex-direction:row;align-items:center;justify-content:space-between}
+}
+</style>
+</head>
+<body>
+
+<div class="demo-bar"><a href="/sites/">برومبتي</a> · نموذج تجريبي جاهز للتخصيص · <a href="/sites/">شوف كل النماذج</a></div>
+<div class="topline">توصيل مجاني للطلبات فوق ٢٥٠ ج، من ٩ الصبح لحد ١٢ بالليل</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top"><span class="m"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M4 8h16l-1.4 11a2 2 0 0 1-2 1.7H7.4a2 2 0 0 1-2-1.7L4 8Z"/><path d="M8.5 8a3.5 3.5 0 0 1 7 0"/></svg></span> سوق البلد</a>
+    <div class="search">
+      <input placeholder="دوّر على منتج..." aria-label="بحث">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M16 16l4 4"/></svg>
+    </div>
+    <div class="tools">
+      <a class="cart" href="#offers" aria-label="السلة">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 6h16l-1.5 12a2 2 0 0 1-2 1.8H7.5a2 2 0 0 1-2-1.8L4 6Z"/><path d="M9 6a3 3 0 0 1 6 0"/></svg>
+        <b id="cartCount">٠</b>
+      </a>
+    </div>
+  </div>
+</header>
+
+<div id="top"></div>
+
+<section class="hero">
+  <div class="wrap">
+    <span class="pill">عروض الأسبوع · لحد الخميس</span>
+    <h1>بقالتك على باب البيت<br>بأسعار السوق</h1>
+    <p>خضار وفاكهة طازة كل يوم، ولحوم ودواجن، وبقالة ومنظفات. اطلب من الموقع ويوصلك في ٤٥ دقيقة.</p>
+    <div class="actions">
+      <a class="btn btn-y" href="#offers">شوف العروض</a>
+      <a class="btn btn-o" href="#order">اطلب دلوقتي</a>
+    </div>
+  </div>
+</section>
+
+<section id="cats">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="kicker">الأقسام</span><h2>بتشتري إيه النهاردة؟</h2></div>
+    </div>
+    <div class="cats">
+      <a class="cat" href="#offers"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 21c-4-3-8-6.2-8-10a4 4 0 0 1 8-1 4 4 0 0 1 8 1c0 3.8-4 7-8 10Z"/></svg></div><b>خضار وفاكهة</b><small>من ٥ ج</small></a>
+      <a class="cat" href="#offers"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M5 9h14l-1 11H6L5 9Z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/></svg></div><b>لحوم ودواجن</b><small>من ١٢٠ ج</small></a>
+      <a class="cat" href="#offers"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M8 3h8v5a4 4 0 0 1-8 0V3Z"/><path d="M12 12v9"/><path d="M9 21h6"/></svg></div><b>ألبان وأجبان</b><small>من ٢٠ ج</small></a>
+      <a class="cat" href="#offers"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 9h6M9 13h6"/></svg></div><b>بقالة</b><small>من ٨ ج</small></a>
+      <a class="cat" href="#offers"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M8 3h8v4H8z"/><path d="M7 7h10v14H7z"/><path d="M10 12h4"/></svg></div><b>منظفات</b><small>من ١٥ ج</small></a>
+      <a class="cat" href="#offers"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 8h12l-1 13H7L6 8Z"/><path d="M9 8V5h6v3"/></svg></div><b>مشروبات</b><small>من ٦ ج</small></a>
+    </div>
+  </div>
+</section>
+
+<section id="offers" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="kicker">عروض الأسبوع</span><h2>أقوى العروض لحد الخميس</h2></div>
+      <p>الأسعار توضيحية للنموذج، وبتتحط أسعارك الحقيقية في النسخة بتاعتك.</p>
+    </div>
+    <div class="offers">
+
+      <div class="prod">
+        <div class="ph"><span class="off">٢٠٪ خصم</span><svg width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M12 21c-4-3-8-6.2-8-10a4 4 0 0 1 8-1 4 4 0 0 1 8 1c0 3.8-4 7-8 10Z"/></svg></div>
+        <div class="b"><h3>طماطم بلدي</h3><div class="u">كيلو</div>
+          <div class="row"><div class="p">١٤ ج<s>١٨ ج</s></div><button class="add" type="button">أضف</button></div>
+        </div>
+      </div>
+
+      <div class="prod">
+        <div class="ph"><span class="off">١٥٪ خصم</span><svg width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M5 9h14l-1 11H6L5 9Z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/></svg></div>
+        <div class="b"><h3>فراخ بلدي طازة</h3><div class="u">كيلو كامل</div>
+          <div class="row"><div class="p">١١٥ ج<s>١٣٥ ج</s></div><button class="add" type="button">أضف</button></div>
+        </div>
+      </div>
+
+      <div class="prod">
+        <div class="ph"><span class="off">عرض ٢+١</span><svg width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M8 3h8v5a4 4 0 0 1-8 0V3Z"/><path d="M12 12v9"/><path d="M9 21h6"/></svg></div>
+        <div class="b"><h3>لبن معقّم</h3><div class="u">١ لتر</div>
+          <div class="row"><div class="p">٣٢ ج<s>٤٠ ج</s></div><button class="add" type="button">أضف</button></div>
+        </div>
+      </div>
+
+      <div class="prod">
+        <div class="ph"><span class="off">٢٥٪ خصم</span><svg width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 9h6M9 13h6"/></svg></div>
+        <div class="b"><h3>زيت ذرة</h3><div class="u">١٫٥ لتر</div>
+          <div class="row"><div class="p">١٤٥ ج<s>١٩٠ ج</s></div><button class="add" type="button">أضف</button></div>
+        </div>
+      </div>
+
+      <div class="prod">
+        <div class="ph"><span class="off">١٨٪ خصم</span><svg width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M12 21c-4-3-8-6.2-8-10a4 4 0 0 1 8-1 4 4 0 0 1 8 1c0 3.8-4 7-8 10Z"/></svg></div>
+        <div class="b"><h3>موز مصري</h3><div class="u">كيلو</div>
+          <div class="row"><div class="p">٢٢ ج<s>٢٧ ج</s></div><button class="add" type="button">أضف</button></div>
+        </div>
+      </div>
+
+      <div class="prod">
+        <div class="ph"><span class="off">١٠٪ خصم</span><svg width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M6 8h12l-1 13H7L6 8Z"/><path d="M9 8V5h6v3"/></svg></div>
+        <div class="b"><h3>مياه معدنية</h3><div class="u">٦ × ١٫٥ لتر</div>
+          <div class="row"><div class="p">٤٥ ج<s>٥٠ ج</s></div><button class="add" type="button">أضف</button></div>
+        </div>
+      </div>
+
+      <div class="prod">
+        <div class="ph"><span class="off">٣٠٪ خصم</span><svg width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M8 3h8v4H8z"/><path d="M7 7h10v14H7z"/><path d="M10 12h4"/></svg></div>
+        <div class="b"><h3>سائل غسيل</h3><div class="u">٢ لتر</div>
+          <div class="row"><div class="p">٧٠ ج<s>١٠٠ ج</s></div><button class="add" type="button">أضف</button></div>
+        </div>
+      </div>
+
+      <div class="prod">
+        <div class="ph"><span class="off">عرض ٢+١</span><svg width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 9h6M9 13h6"/></svg></div>
+        <div class="b"><h3>مكرونة</h3><div class="u">٤٠٠ جم</div>
+          <div class="row"><div class="p">١٨ ج<s>٢٢ ج</s></div><button class="add" type="button">أضف</button></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<div class="strip">
+  <div class="wrap">
+    <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M3 7h13v9H3z"/><path d="M16 10h3l2 3v3h-5z"/><circle cx="7" cy="18" r="1.6"/><circle cx="18" cy="18" r="1.6"/></svg> توصيل في ٤٥ دقيقة</span>
+    <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M4 12h16M12 4v16"/></svg> حد أدنى ٢٥٠ ج</span>
+    <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M20 7 9 18l-5-5"/></svg> استرجاع لو المنتج مش عاجبك</span>
+    <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> من ٩ الصبح لحد ١٢ بالليل</span>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="kicker">ليه سوق البلد</span><h2>بقالة من غير ما تنزل</h2></div>
+    </div>
+    <div class="info">
+      <div class="ibox">
+        <h3><span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21c-4-3-8-6.2-8-10a4 4 0 0 1 8-1 4 4 0 0 1 8 1c0 3.8-4 7-8 10Z"/></svg></span> خضار طازة يوميًا</h3>
+        <p>بنجيب الخضار والفاكهة كل يوم الصبح من سوق الجملة، مش مخزّن.</p>
+      </div>
+      <div class="ibox">
+        <h3><span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 7h13v9H3z"/><path d="M16 10h3l2 3v3h-5z"/></svg></span> توصيل سريع</h3>
+        <p>الطلب بيوصل في ٤٥ دقيقة جوه المنطقة، والتوصيل مجاني فوق ٢٥٠ ج.</p>
+      </div>
+      <div class="ibox">
+        <h3><span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18"/></svg></span> دفع عند الاستلام</h3>
+        <p>كاش أو فيزا عند الباب، ومعاك فاتورة بكل حاجة طلبتها.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="order" id="order">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="kicker">اطلب</span><h2>اطلب دلوقتي</h2></div>
+      <p>النموذج ده تجريبي، ومش بيبعت لحد. في النسخة بتاعتك الطلب بيوصل على واتساب المحل.</p>
+    </div>
+    <form id="of">
+      <div class="row2">
+        <div class="field"><label for="o1">الاسم</label><input id="o1" placeholder="اسمك"></div>
+        <div class="field"><label for="o2">الموبايل</label><input id="o2" placeholder="01X XXXX XXXX" inputmode="tel"></div>
+      </div>
+      <div class="row2">
+        <div class="field"><label for="o3">المنطقة</label><select id="o3"><option>المهندسين</option><option>الدقي</option><option>العجوزة</option><option>مدينة نصر</option></select></div>
+        <div class="field"><label for="o4">طريقة الدفع</label><select id="o4"><option>كاش عند الاستلام</option><option>فيزا عند الاستلام</option><option>محفظة إلكترونية</option></select></div>
+      </div>
+      <div class="field"><label for="o5">الطلب</label><textarea id="o5" rows="3" placeholder="اكتب اللي محتاجه..."></textarea></div>
+      <button class="btn btn-green" type="submit" style="width:100%">ابعت الطلب</button>
+      <div class="ok" id="okMsg">تم استلام طلبك. ده نموذج تجريبي، والموقع الحقيقي هيبعت الطلب على واتساب المحل.</div>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot">
+    <a class="brand" href="#top">سوق البلد</a>
+    <nav><a href="#cats">الأقسام</a><a href="#offers">العروض</a><a href="#order">اطلب</a><a href="/sites/">كل النماذج</a></nav>
+    <span>© ٢٠٢٦ برومبتي، كل الحقوق محفوظة. النماذج والتصميمات والكود ملك برومبتي وممنوع نسخها أو إعادة استخدامها أو بيعها من غير إذن مكتوب. <a href="/terms/">الشروط</a><br><a href="/">مكتبة برومبتات عربية: برومبتي</a></span>
+  </div>
+</footer>
+
+<script>
+var c=0;
+document.querySelectorAll('.add').forEach(function(b){
+  b.addEventListener('click',function(){
+    c++;var el=document.getElementById('cartCount');
+    el.style.display='grid';el.textContent=c.toLocaleString('ar-EG');
+    b.textContent='اتضاف ✓';setTimeout(function(){b.textContent='أضف'},1300);
+  });
+});
+document.getElementById('of').addEventListener('submit',function(e){e.preventDefault();document.getElementById('okMsg').classList.add('show');});
+</script>
+</body>
+</html>

@@ -1,0 +1,286 @@
+<!-- © 2026 برومبتي. كل الحقوق محفوظة. -->
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,follow">
+<title>أهل الخير · جمعية خيرية</title>
+<meta name="description" content="أهل الخير: جمعية خيرية، برامج كفالة وسلة غذاء وتعليم. نموذج موقع جاهز للتخصيص.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --teal:#0b5d4f; --teal-d:#08453b; --teal-l:#12766a; --cream:#f8f4ec; --cream2:#efe8da;
+  --terra:#c4703f; --ink:#14261f; --ink2:#4c5f56; --muted:#7f8f87; --line:#e3dbcb;
+  --max:1100px; --r:18px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Cairo',system-ui,-apple-system,'Segoe UI',sans-serif;background:var(--cream);color:var(--ink);line-height:1.85;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:'Amiri',Georgia,serif;line-height:1.4;font-weight:700}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 18px}
+.demo-bar{background:var(--terra);color:#fff;font-size:12.5px;font-weight:700;text-align:center;padding:6px 12px}
+.demo-bar a{text-decoration:underline}
+
+header{position:sticky;top:0;z-index:50;background:rgba(248,244,236,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:66px;gap:12px}
+.brand{display:flex;align-items:center;gap:9px;font-family:'Amiri',serif;font-weight:700;font-size:21px;color:var(--teal-d)}
+.brand .m{width:32px;height:32px;border-radius:50%;background:var(--teal);color:#fff;display:grid;place-items:center;font-size:15px}
+.links{display:none;gap:22px;font-size:14.5px;font-weight:600;color:var(--ink2)}
+.links a:hover{color:var(--teal)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:12px;padding:12px 20px;font-size:15px;font-weight:700;border:1px solid transparent;cursor:pointer;font-family:inherit;transition:.16s}
+.btn-main{background:var(--teal);color:#fff}
+.btn-main:hover{background:var(--teal-d)}
+.btn-terra{background:var(--terra);color:#fff}
+.btn-terra:hover{background:#a95c31}
+.btn-ghost{border-color:var(--line);color:var(--teal-d);background:#fff}
+.head-cta{display:none}
+.burger{display:inline-flex;flex-direction:column;gap:5px;background:none;border:0;padding:8px}
+.burger span{width:22px;height:2px;background:var(--ink);border-radius:2px}
+
+.hero{padding:44px 0 36px}
+.hero-grid{display:grid;gap:24px}
+.eyebrow{display:inline-block;background:var(--cream2);color:var(--teal-d);border-radius:999px;padding:6px 14px;font-size:12.5px;font-weight:700;margin-bottom:14px}
+h1{font-size:clamp(30px,7.4vw,52px);margin-bottom:14px}
+h1 span{color:var(--terra)}
+.lead{color:var(--ink2);font-size:clamp(15px,4vw,17.5px);max-width:42ch;margin-bottom:22px}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:16px}
+.trustline{font-size:12.5px;color:var(--muted)}
+.impact{background:var(--teal);color:#eaf3ef;border-radius:22px;padding:24px}
+.impact h3{font-size:18px;color:#fff;margin-bottom:14px}
+.impact .row{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:11px 0;border-bottom:1px solid rgba(255,255,255,.16);font-size:14px}
+.impact .row:last-child{border:0;padding-bottom:0}
+.impact .row b{font-size:19px;color:#ffd8a8;font-family:'Cairo',sans-serif}
+
+section{padding:46px 0}
+.kicker{color:var(--terra);font-size:12.5px;font-weight:700;letter-spacing:1px;display:block;margin-bottom:8px}
+h2{font-size:clamp(24px,5.4vw,36px);margin-bottom:10px}
+.sec-head{margin-bottom:24px}
+.sec-head p{color:var(--ink2);font-size:15px;max-width:56ch}
+
+.progs{display:grid;gap:12px}
+.p{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:20px;display:flex;flex-direction:column;gap:6px}
+.p .ic{width:42px;height:42px;border-radius:12px;background:var(--cream2);color:var(--teal);display:grid;place-items:center;margin-bottom:8px}
+.p h3{font-size:18px}
+.p p{color:var(--ink2);font-size:13.8px;flex:1}
+.p .cost{margin-top:10px;font-size:13.5px;font-weight:700;color:var(--teal-d);border-top:1px dashed var(--line);padding-top:10px;display:flex;justify-content:space-between;align-items:center}
+.p .cost a{color:var(--terra);font-size:13px}
+
+.nums{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.n{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px;text-align:center}
+.n b{display:block;font-size:26px;color:var(--teal-d);font-family:'Cairo',sans-serif;font-weight:800;line-height:1.2}
+.n small{color:var(--muted);font-size:12.5px;font-weight:600}
+
+.story{background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px}
+.story p{font-size:15.5px;line-height:1.95;color:var(--ink2)}
+.story .who{margin-top:14px;font-size:13px;color:var(--muted);display:flex;align-items:center;gap:9px}
+.story .who i{width:34px;height:34px;border-radius:50%;background:var(--cream2);color:var(--teal-d);display:grid;place-items:center;font-style:normal;font-weight:700}
+
+.donate{background:var(--cream2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.amounts{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.amt{border:1px solid var(--line);background:#fff;border-radius:10px;padding:9px 16px;font-family:inherit;font-size:14px;font-weight:700;color:var(--ink2);cursor:pointer}
+.amt[aria-pressed="true"]{background:var(--teal);border-color:var(--teal);color:#fff}
+.field{margin-bottom:12px}
+label{display:block;font-size:13px;font-weight:700;color:var(--ink2);margin-bottom:6px}
+input,select,textarea{width:100%;border:1px solid var(--line);background:#fff;border-radius:11px;padding:12px 14px;font-family:inherit;font-size:15px;color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--teal)}
+.row2{display:grid;gap:12px}
+.ok{display:none;background:#e8f2ee;border:1px solid #c3ddd4;color:var(--teal-d);border-radius:11px;padding:11px 14px;font-size:13.5px;font-weight:600}
+.ok.show{display:block}
+
+.trans{display:grid;gap:10px}
+.t{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;gap:11px;font-size:13.8px}
+.t svg{color:var(--teal);flex:0 0 auto;margin-top:3px}
+
+footer{background:var(--teal-d);color:#c6ded7;padding:26px 0;font-size:13px}
+.foot{display:flex;flex-direction:column;gap:10px}
+.foot .brand{color:#fff;font-size:17px}
+.foot nav{display:flex;gap:14px;flex-wrap:wrap}
+
+@media(min-width:760px){
+  .links{display:flex}
+  .head-cta{display:inline-flex}
+  .burger{display:none}
+  .hero{padding:64px 0 54px}
+  .hero-grid{grid-template-columns:1.15fr .85fr;align-items:center;gap:40px}
+  .progs{grid-template-columns:repeat(2,1fr)}
+  .nums{grid-template-columns:repeat(4,1fr)}
+  .trans{grid-template-columns:repeat(3,1fr)}
+  .row2{grid-template-columns:1fr 1fr}
+  .foot{flex-direction:row;align-items:center;justify-content:space-between}
+}
+</style>
+</head>
+<body>
+
+<div class="demo-bar"><a href="/sites/">برومبتي</a> · نموذج تجريبي جاهز للتخصيص · <a href="/sites/">شوف كل النماذج</a></div>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top"><span class="m">خ</span> أهل الخير</a>
+    <nav class="links"><a href="#programs">برامجنا</a><a href="#impact">أثرنا</a><a href="#donate">تبرع</a><a href="#volunteer">تطوع</a></nav>
+    <a class="btn btn-terra head-cta" href="#donate">تبرع الآن</a>
+    <button class="burger" id="burger" aria-label="القائمة"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<div id="top"></div>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">جمعية خيرية · نموذج توضيحي</span>
+      <h1>خيرك بيوصل<br><span>لعيال بتستاهل</span></h1>
+      <p class="lead">سلة غذاء، كفالة أيتام، مصاريف تعليم، ورعاية صحية. بنشتغل في القرى والمناطق الأكتر احتياجًا، وبنسجّل كل جنيه.</p>
+      <div class="actions">
+        <a class="btn btn-terra" href="#donate">تبرع الآن</a>
+        <a class="btn btn-ghost" href="#volunteer">انضم كمتطوع</a>
+      </div>
+      <p class="trustline">تقارير سنوية منشورة · مصاريف إدارية ٨٪ · إيصال لكل تبرع</p>
+    </div>
+    <div class="impact">
+      <h3>أثرنا في ٢٠٢٦</h3>
+      <div class="row"><span>سلة غذاء</span><b>٤٬٢٠٠</b></div>
+      <div class="row"><span>أسرة مستفيدة</span><b>١٬٣٥٠</b></div>
+      <div class="row"><span>طالب في التعليم</span><b>٦٨٠</b></div>
+      <div class="row"><span>حالة علاج</span><b>٣١٠</b></div>
+    </div>
+  </div>
+</section>
+
+<section id="programs">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">برامجنا</span>
+      <h2>اختار البرنامج اللي تحب تساهم فيه</h2>
+      <p>الأرقام توضيحية للنموذج، وبتتحدد حسب برامج جمعيتك في النسخة الحقيقية.</p>
+    </div>
+    <div class="progs">
+      <div class="p">
+        <div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M5 9h14l-1 11H6L5 9Z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/></svg></div>
+        <h3>سلة غذاء شهرية</h3>
+        <p>زيت وأرز ومكرونة وسكر وبقوليات، تكفي أسرة من ٤ أفراد لمدة شهر.</p>
+        <div class="cost"><span>٣٥٠ ج / سلة</span><a href="#donate">ساهم ←</a></div>
+      </div>
+      <div class="p">
+        <div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="8" r="3.4"/><path d="M5 21c0-3.9 3.1-6.4 7-6.4s7 2.5 7 6.4"/></svg></div>
+        <h3>كفالة يتيم</h3>
+        <p>كفالة شهرية بتغطي أكل ولبس ومصاريف مدرسة، مع متابعة اجتماعية للأسرة.</p>
+        <div class="cost"><span>٦٠٠ ج / شهر</span><a href="#donate">ساهم ←</a></div>
+      </div>
+      <div class="p">
+        <div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 6h7v14H4z"/><path d="M13 6h7v14h-7z"/><path d="M6 10h3M15 10h3"/></svg></div>
+        <h3>مصاريف تعليم</h3>
+        <p>مصاريف مدرسة وكتب وشنطة لطلبة في مراحل مختلفة، بشرط الحضور والنجاح.</p>
+        <div class="cost"><span>١٬٢٠٠ ج / طالب</span><a href="#donate">ساهم ←</a></div>
+      </div>
+      <div class="p">
+        <div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 21s-7-4.6-7-9.6A4.4 4.4 0 0 1 12 8a4.4 4.4 0 0 1 7 3.4c0 5-7 9.6-7 9.6Z"/></svg></div>
+        <h3>رعاية صحية</h3>
+        <p>عمليات وعلاج وأدوية لحالات محتاجة، بالتنسيق مع مستشفيات شريكة.</p>
+        <div class="cost"><span>حسب الحالة</span><a href="#donate">ساهم ←</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="impact" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">أثرنا بالأرقام</span>
+      <h2>بنقيس اللي بنعمله</h2>
+    </div>
+    <div class="nums">
+      <div class="n"><b>١٤</b><small>سنة في الميدان</small></div>
+      <div class="n"><b>٢٦</b><small>قرية ومنطقة</small></div>
+      <div class="n"><b>١٨٠</b><small>متطوع نشط</small></div>
+      <div class="n"><b>٨٪</b><small>مصاريف إدارية</small></div>
+    </div>
+    <div class="story" style="margin-top:14px">
+      <p>«ابني كان قاعد في البيت سنة كاملة بعد ما ساب المدرسة. الجمعية ساعدتنا في المصاريف، وحد من الفريق قعد معاه لحد ما رجع يكمل. النهاردة في تالتة ثانوي.»</p>
+      <div class="who"><i>أ</i><span>أم لطالب في برنامج التعليم، نموذج شهادة</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="donate" id="donate">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">تبرع</span>
+      <h2>تبرعك بيوصل في نفس الشهر</h2>
+      <p>النموذج ده تجريبي، ومش بيبعت لحد، ومفيش أي دفع حقيقي. في النسخة الحقيقية بيتوصل بمحفظة أو حساب الجمعية.</p>
+    </div>
+    <div class="row2" style="align-items:start">
+      <div>
+        <label>اختار المبلغ</label>
+        <div class="amounts" id="amounts">
+          <button type="button" class="amt" aria-pressed="false">١٠٠ ج</button>
+          <button type="button" class="amt" aria-pressed="true">٢٥٠ ج</button>
+          <button type="button" class="amt" aria-pressed="false">٥٠٠ ج</button>
+          <button type="button" class="amt" aria-pressed="false">١٬٠٠٠ ج</button>
+        </div>
+        <div class="field"><label for="d1">الاسم</label><input id="d1" placeholder="اسمك"></div>
+        <div class="field"><label for="d2">الموبايل</label><input id="d2" placeholder="01X XXXX XXXX" inputmode="tel"></div>
+        <div class="field"><label for="d3">نوع التبرع</label><select id="d3"><option>تبرع لمرة واحدة</option><option>تبرع شهري</option></select></div>
+        <button class="btn btn-terra" id="donBtn" type="button" style="width:100%">تبرع بـ ٢٥٠ ج</button>
+        <div class="ok" id="okMsg" style="margin-top:12px">تم. ده نموذج تجريبي، ومفيش أي دفع حقيقي. الموقع الحقيقي بيتوصل بمحفظة أو حساب الجمعية.</div>
+      </div>
+      <div id="volunteer">
+        <div class="story" style="margin-bottom:12px">
+          <h3 style="font-size:18px;margin-bottom:8px">عايز تتطوع؟</h3>
+          <p style="font-size:14px">بنحتاج مساعدة في التوزيع، والدروس، وتنظيم الأيام الطبية. سيب بياناتك وهنكلمك.</p>
+        </div>
+        <div class="field"><label for="v1">الاسم</label><input id="v1" placeholder="اسمك"></div>
+        <div class="field"><label for="v2">الموبايل</label><input id="v2" placeholder="01X XXXX XXXX" inputmode="tel"></div>
+        <div class="field"><label for="v3">تقدر تساعد في إيه؟</label><select id="v3"><option>توزيع سلال</option><option>دروس تقوية</option><option>أيام طبية</option><option>تنظيم وإدارة</option></select></div>
+        <button class="btn btn-main" id="volBtn" type="button" style="width:100%">ابعت بياناتك</button>
+        <div class="ok" id="okMsg2" style="margin-top:12px">تم. ده نموذج تجريبي، ومش بيبعت لحد.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">شفافية</span>
+      <h2>بتبرعك، إنت شريك في القرار</h2>
+    </div>
+    <div class="trans">
+      <div class="t"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 7 9 18l-5-5"/></svg><span>تقارير سنوية منشورة بالأرقام والمستفيدين.</span></div>
+      <div class="t"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 7 9 18l-5-5"/></svg><span>٨٪ بس مصاريف إدارية، والباقي للبرامج.</span></div>
+      <div class="t"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 7 9 18l-5-5"/></svg><span>إيصال ورسالة تأكيد لكل تبرع.</span></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot">
+    <a class="brand" href="#top">أهل الخير</a>
+    <nav><a href="#programs">برامجنا</a><a href="#donate">تبرع</a><a href="#volunteer">تطوع</a><a href="/sites/">كل النماذج</a></nav>
+    <span>© ٢٠٢٦ برومبتي، كل الحقوق محفوظة. النماذج والتصميمات والكود ملك برومبتي وممنوع نسخها أو إعادة استخدامها أو بيعها من غير إذن مكتوب. <a href="/terms/">الشروط</a><br><a href="/">مكتبة برومبتات عربية: برومبتي</a></span>
+  </div>
+</footer>
+
+<script>
+document.querySelectorAll('.amt').forEach(function(b){
+  b.addEventListener('click',function(){
+    document.querySelectorAll('.amt').forEach(function(x){x.setAttribute('aria-pressed','false')});
+    b.setAttribute('aria-pressed','true');
+    document.getElementById('donBtn').textContent='تبرع بـ '+b.textContent;
+  });
+});
+document.getElementById('donBtn').addEventListener('click',function(){document.getElementById('okMsg').classList.add('show');});
+document.getElementById('volBtn').addEventListener('click',function(){document.getElementById('okMsg2').classList.add('show');});
+document.getElementById('burger').addEventListener('click',function(){
+  var l=document.querySelector('.links');var o=l.style.display==='flex';
+  l.style.display=o?'':'flex';l.style.position='absolute';l.style.top='66px';l.style.right='0';l.style.left='0';
+  l.style.flexDirection='column';l.style.background='#f8f4ec';l.style.padding='18px 22px';l.style.gap='16px';
+});
+</script>
+</body>
+</html>

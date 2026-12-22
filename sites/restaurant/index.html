@@ -1,0 +1,382 @@
+<!-- © 2026 برومبتي. كل الحقوق محفوظة. -->
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,follow">
+<title>حوش النار · مشويات على الفحم</title>
+<meta name="description" content="حوش النار: كباب وكفتة وريش على الفحم. نموذج موقع جاهز للتخصيص.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#14100d; --bg2:#1d1712; --card:#221a14; --line:rgba(245,237,225,.12);
+  --cream:#f5ede1; --muted:#b9a992; --amber:#e3a64b; --ember:#c2452d;
+  --max:1140px; --r:18px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--cream);font-family:'Tajawal',system-ui,-apple-system,'Segoe UI',sans-serif;font-weight:400;line-height:1.75;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:'Amiri',Georgia,serif;font-weight:700;line-height:1.35}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 18px}
+
+/* demo bar */
+.demo-bar{background:var(--amber);color:#241a0c;font-size:13px;font-weight:700;text-align:center;padding:7px 12px;letter-spacing:.2px}
+.demo-bar a{text-decoration:underline}
+
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(20,16,13,.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:14px;height:66px}
+.brand{display:flex;align-items:center;gap:10px;font-family:'Amiri',serif;font-size:22px;font-weight:700}
+.brand svg{width:30px;height:30px;color:var(--amber)}
+.links{display:none;gap:26px;font-size:15px;color:var(--muted)}
+.links a:hover{color:var(--cream)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:999px;padding:12px 22px;font-size:15px;font-weight:700;border:1px solid transparent;cursor:pointer;transition:.18s}
+.btn-main{background:var(--amber);color:#241a0c}
+.btn-main:hover{background:#f0b962}
+.btn-ghost{border-color:var(--line);color:var(--cream);background:transparent}
+.btn-ghost:hover{border-color:var(--amber);color:var(--amber)}
+.head-cta{display:none}
+.burger{display:inline-flex;flex-direction:column;gap:5px;background:none;border:0;padding:8px}
+.burger span{width:22px;height:2px;background:var(--cream);border-radius:2px}
+
+/* hero */
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.42;filter:saturate(1.05)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,16,13,.55) 0%,rgba(20,16,13,.86) 62%,var(--bg) 100%)}
+.hero-inner{position:relative;z-index:2;padding:64px 0 52px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;letter-spacing:1px;color:var(--amber);border:1px solid rgba(227,166,75,.35);border-radius:999px;padding:6px 14px;margin-bottom:18px}
+h1{font-size:clamp(32px,8vw,60px);margin-bottom:14px}
+.hero p.lead{font-size:clamp(16px,4.2vw,19px);color:var(--muted);max-width:34ch;margin-bottom:26px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:26px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;font-size:13.5px;color:var(--muted)}
+.chips span{display:inline-flex;align-items:center;gap:7px;background:rgba(245,237,225,.05);border:1px solid var(--line);border-radius:999px;padding:7px 14px}
+.dot{width:6px;height:6px;border-radius:50%;background:var(--amber);flex:0 0 auto}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stats div{background:var(--bg);padding:22px 14px;text-align:center}
+.stats b{display:block;font-family:'Amiri',serif;font-size:28px;color:var(--amber);line-height:1.2}
+.stats small{color:var(--muted);font-size:13px}
+
+section{padding:56px 0}
+.sec-head{margin-bottom:30px}
+.sec-head .kicker{color:var(--amber);font-size:13px;letter-spacing:1.5px;margin-bottom:8px;display:block}
+h2{font-size:clamp(26px,6vw,40px)}
+.sec-head p{color:var(--muted);margin-top:8px;max-width:52ch}
+
+/* menu */
+.tabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:26px;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{white-space:nowrap;background:transparent;border:1px solid var(--line);color:var(--muted);border-radius:999px;padding:9px 18px;font-family:inherit;font-size:14.5px;font-weight:500;cursor:pointer}
+.tab[aria-selected="true"]{background:var(--amber);border-color:var(--amber);color:#241a0c;font-weight:700}
+.menu-grid{display:grid;gap:14px}
+.dish{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px 18px}
+.dish h3{font-size:19px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.dish p{color:var(--muted);font-size:14px;margin-top:4px;line-height:1.6}
+.price{font-family:'Tajawal',sans-serif;font-weight:700;color:var(--amber);white-space:nowrap;font-size:17px}
+.tag{font-family:'Tajawal',sans-serif;font-size:11px;font-weight:700;background:rgba(194,69,45,.18);color:#ef8f76;border:1px solid rgba(194,69,45,.4);border-radius:6px;padding:2px 7px}
+.panel[hidden]{display:none}
+
+/* band */
+.band{display:grid;gap:0;background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden}
+.band img{width:100%;height:260px;object-fit:cover}
+.band-text{padding:34px 22px}
+.band-text h2{font-size:clamp(24px,5.5vw,34px);margin-bottom:12px}
+.band-text p{color:var(--muted)}
+
+/* features */
+.feats{display:grid;gap:16px}
+.feat{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:24px}
+.feat .ico{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:rgba(227,166,75,.12);color:var(--amber);margin-bottom:14px}
+.feat h3{font-size:20px;margin-bottom:6px}
+.feat p{color:var(--muted);font-size:14.5px}
+
+/* quotes */
+.quotes{display:grid;gap:16px}
+.quote{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:24px}
+.quote p{font-size:15.5px;line-height:1.9}
+.who{display:flex;align-items:center;gap:10px;margin-top:16px;color:var(--muted);font-size:13.5px}
+.who i{width:34px;height:34px;border-radius:50%;background:rgba(227,166,75,.16);color:var(--amber);display:grid;place-items:center;font-style:normal;font-weight:700}
+.stars{color:var(--amber);letter-spacing:2px;font-size:14px;margin-bottom:10px}
+
+/* order form */
+.order{background:var(--bg2);border:1px solid var(--line);border-radius:24px;padding:26px 20px}
+.order h2{margin-bottom:6px}
+.order p.sub{color:var(--muted);margin-bottom:22px;font-size:15px}
+.field{margin-bottom:14px}
+label{display:block;font-size:13.5px;color:var(--muted);margin-bottom:6px}
+input,select,textarea{width:100%;background:#171310;border:1px solid var(--line);color:var(--cream);border-radius:12px;padding:13px 14px;font-family:inherit;font-size:15px}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--amber)}
+.row2{display:grid;gap:14px}
+.ok{display:none;margin-top:14px;background:rgba(227,166,75,.12);border:1px solid rgba(227,166,75,.4);color:var(--amber);border-radius:12px;padding:12px 14px;font-size:14px}
+.ok.show{display:block}
+
+/* branches */
+.branches{display:grid;gap:16px}
+.branch{border:1px solid var(--line);border-radius:var(--r);padding:22px;background:var(--card)}
+.branch h3{font-size:20px;margin-bottom:8px}
+.branch p{color:var(--muted);font-size:14.5px}
+.branch .hours{color:var(--amber);font-size:13.5px;margin-top:10px;display:inline-block;border-top:1px dashed var(--line);padding-top:10px}
+
+footer{border-top:1px solid var(--line);padding:34px 0;color:var(--muted);font-size:13.5px}
+.foot{display:flex;flex-direction:column;gap:14px}
+.foot .brand{font-size:19px;color:var(--cream)}
+.foot nav{display:flex;gap:18px;flex-wrap:wrap}
+
+@media(min-width:760px){
+  .links{display:flex}
+  .head-cta{display:inline-flex}
+  .burger{display:none}
+  .hero-inner{padding:88px 0 72px}
+  .stats{grid-template-columns:repeat(4,1fr)}
+  .menu-grid{grid-template-columns:1fr 1fr}
+  .feats{grid-template-columns:repeat(3,1fr)}
+  .quotes{grid-template-columns:repeat(3,1fr)}
+  .branches{grid-template-columns:1fr 1fr}
+  .row2{grid-template-columns:1fr 1fr}
+  .order{padding:38px 34px}
+  .band{grid-template-columns:1fr 1fr;align-items:center}
+  .band img{height:100%;min-height:340px}
+  .band-text{padding:44px}
+  .foot{flex-direction:row;align-items:center;justify-content:space-between}
+}
+</style>
+</head>
+<body>
+
+<div class="demo-bar"><a href="/sites/">برومبتي</a> · نموذج تجريبي جاهز للتخصيص · <a href="/sites/">شوف كل النماذج</a></div>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2s5 4.5 5 9a5 5 0 0 1-10 0c0-1.6.7-3 1.5-4.2.4 1 1 1.7 1.8 2.2C10 6.5 11 4 12 2Z"/><path d="M8 15c1 1 2.4 1.6 4 1.6s3-.6 4-1.6"/></svg>
+      حوش النار
+    </a>
+    <nav class="links">
+      <a href="#menu">المنيو</a>
+      <a href="#why">ليه إحنا</a>
+      <a href="#reviews">آراء الناس</a>
+      <a href="#branches">فروعنا</a>
+    </nav>
+    <a class="btn btn-main head-cta" href="#order">اطلب دليفري</a>
+    <button class="burger" id="burger" aria-label="القائمة"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<div id="top"></div>
+
+<section class="hero" style="padding:0">
+  <img class="hero-img" src="p-292.jpg" alt="مكونات طازة في المطبخ">
+  <div class="wrap hero-inner">
+    <span class="eyebrow"><span class="dot"></span> مشويات على الفحم · من سنة ١٩٨٧</span>
+    <h1>لحمة على الفحم،<br>وطعم يفكّرك بالبلد</h1>
+    <p class="lead">من الفحم للترابيزة. كباب وكفتة وريش وفراخ، ومعاهم عيش بلدي وسلطات طازة كل يوم الصبح.</p>
+    <div class="hero-actions">
+      <a class="btn btn-main" href="#menu">شوف المنيو</a>
+      <a class="btn btn-ghost" href="#order">احجز ترابيزة</a>
+    </div>
+    <div class="chips">
+      <span><span class="dot"></span> مفتوح من ١١ الصبح لحد ١٢ بالليل</span>
+      <span><span class="dot"></span> توصيل في ٤٥ دقيقة</span>
+      <span><span class="dot"></span> المهندسين · الرحاب</span>
+    </div>
+  </div>
+</section>
+
+<div class="stats">
+  <div><b>٣٨</b><small>سنة في الشغل</small></div>
+  <div><b>٤٧</b><small>طبق في المنيو</small></div>
+  <div><b>٤.٨</b><small>تقييم العملاء</small></div>
+  <div><b>١٢ ألف</b><small>طلب في السنة</small></div>
+</div>
+
+<section id="menu">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">المنيو</span>
+      <h2>كل حاجة بتتحضّر على الفحم</h2>
+      <p>أسعار المنيو دي توضيحية، وبتتغيّر مع التخصيص حسب أسعارك وطريقة حسابك.</p>
+    </div>
+
+    <div class="tabs" role="tablist">
+      <button class="tab" role="tab" aria-selected="true" data-p="grill">المشويات</button>
+      <button class="tab" role="tab" aria-selected="false" data-p="start">المقبلات</button>
+      <button class="tab" role="tab" aria-selected="false" data-p="drink">المشروبات</button>
+      <button class="tab" role="tab" aria-selected="false" data-p="sweet">الحلويات</button>
+    </div>
+
+    <div class="panel menu-grid" id="p-grill">
+      <div class="dish"><div><h3>كباب لحم بلدي <span class="tag">الأكثر طلبًا</span></h3><p>لحمة مفرومة على الفحم، مع عيش بلدي وطحينة.</p></div><span class="price">٣٢٠ ج</span></div>
+      <div class="dish"><div><h3>كفتة مشوية <span class="tag">الأكثر طلبًا</span></h3><p>كفتة متتبّلة بالبقدونس والبصل، وبتتشوي على الطلب.</p></div><span class="price">٢٤٠ ج</span></div>
+      <div class="dish"><div><h3>ريش ضاني</h3><p>ريش طازة متتبّلة بالملح والفلفل وبس.</p></div><span class="price">٣٩٠ ج</span></div>
+      <div class="dish"><div><h3>فراخ مشوية نص</h3><p>نص فرخة متتبّلة بالزبادي والليمون.</p></div><span class="price">٢١٠ ج</span></div>
+      <div class="dish"><div><h3>حمام محشي</h3><p>محشي رز بالكبد والبهارات.</p></div><span class="price">٢٦٠ ج</span></div>
+      <div class="dish"><div><h3>مشكل مشاوي للفردين</h3><p>كباب وكفتة وريش وفراخ في طبق واحد.</p></div><span class="price">٦٢٠ ج</span></div>
+    </div>
+
+    <div class="panel menu-grid" id="p-start" hidden>
+      <div class="dish"><div><h3>طحينة</h3><p>طحينة بلدي بالليمون.</p></div><span class="price">٣٥ ج</span></div>
+      <div class="dish"><div><h3>بابا غنوج</h3><p>باذنجان مشوي على الفحم.</p></div><span class="price">٤٠ ج</span></div>
+      <div class="dish"><div><h3>سلطة بلدي</h3><p>طماطم وخيار وبصل وجرجير.</p></div><span class="price">٣٠ ج</span></div>
+      <div class="dish"><div><h3>ورق عنب</h3><p>١٠ قطع محشية رز بالتوابل.</p></div><span class="price">٩٠ ج</span></div>
+      <div class="dish"><div><h3>محشي كرنب</h3><p>محشي على الطريقة المصرية.</p></div><span class="price">٨٥ ج</span></div>
+      <div class="dish"><div><h3>بطاطس مقلية</h3><p>مقرمشة بالتوابل.</p></div><span class="price">٤٥ ج</span></div>
+    </div>
+
+    <div class="panel menu-grid" id="p-drink" hidden>
+      <div class="dish"><div><h3>شاي بالنعناع</h3><p>براد صغير.</p></div><span class="price">٢٥ ج</span></div>
+      <div class="dish"><div><h3>تمر هندي</h3><p>طازة في الصيف.</p></div><span class="price">٣٠ ج</span></div>
+      <div class="dish"><div><h3>عصير ليمون</h3><p>بالنعناع أو من غير.</p></div><span class="price">٣٥ ج</span></div>
+      <div class="dish"><div><h3>مياه معدنية</h3><p>٦٠٠ مل.</p></div><span class="price">١٠ ج</span></div>
+    </div>
+
+    <div class="panel menu-grid" id="p-sweet" hidden>
+      <div class="dish"><div><h3>أم علي</h3><p>باللبن والمكسرات.</p></div><span class="price">٧٥ ج</span></div>
+      <div class="dish"><div><h3>رز بلبن</h3><p>بالقرفة.</p></div><span class="price">٥٥ ج</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="band">
+  <img src="p-292.jpg" alt="مكونات طازة">
+  <div class="band-text">
+    <h2>بنشتري الصبح، وبنشوي بالطلب</h2>
+    <p>اللحمة بتوصل كل يوم الصبح، والفحم طبيعي مش غاز. مفيش حاجة بتتحضّر قبل ما تطلبها، عشان الطعم يوصلك زي ما طلع من الفحم.</p>
+  </div>
+</div>
+
+<section id="why">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">ليه إحنا</span>
+      <h2>تلات حاجات بنعملها من غير ما نتكلم عنها</h2>
+    </div>
+    <div class="feats">
+      <div class="feat">
+        <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2s2 2.4 2 4a2 2 0 1 1-4 0c0-1.6 2-4 2-4Z"/><path d="M16 2s2 2.4 2 4a2 2 0 1 1-4 0c0-1.6 2-4 2-4Z"/><path d="M4 14h16l-1.5 7h-13L4 14Z"/></svg></div>
+        <h3>فحم طبيعي بس</h3>
+        <p>مفيش غاز ولا شواية كهربا. الطعم بييجي من الفحم والوقت، مش من إضافات.</p>
+      </div>
+      <div class="feat">
+        <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h18M6 7v13h12V7"/><path d="M9 3h6v4H9z"/><path d="M10 12h4M10 16h4"/></svg></div>
+        <h3>لحمة بتوصل يوميًا</h3>
+        <p>بنستلم اللحمة كل يوم الصبح من نفس الجزار بقالنا ٣٨ سنة، وبنرفض أي حاجة مش طازة.</p>
+      </div>
+      <div class="feat">
+        <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+        <h3>التوصيل في وقته</h3>
+        <p>طلبك بيخرج من المطبخ في ٢٥ دقيقة، وبيوصلك في ٤٥ دقيقة أو أقل جوه المنطقة.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="reviews" style="background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">آراء الناس</span>
+      <h2>اللي بييجي مرة، بيرجع</h2>
+    </div>
+    <div class="quotes">
+      <div class="quote">
+        <div class="stars">★★★★★</div>
+        <p>«أحسن كباب أكلته من سنين. العيش البلدي سخن، والطحينة معمولة في المحل. بقيت بطلب كل خميس.»</p>
+        <div class="who"><i>م</i><span>محمود ع.، المهندسين</span></div>
+      </div>
+      <div class="quote">
+        <div class="stars">★★★★★</div>
+        <p>«حجزت ترابيزة لعشرة أشخاص، وجهزوا المكان قبل ميعادنا. الخدمة سريعة والأسعار في المعقول.»</p>
+        <div class="who"><i>س</i><span>سارة ح.، الرحاب</span></div>
+      </div>
+      <div class="quote">
+        <div class="stars">★★★★☆</div>
+        <p>«الفراخ المشوية طرية جدًا. طلبت دليفري ووصل في نص ساعة، والتغليف كان نضيف.»</p>
+        <div class="who"><i>أ</i><span>أحمد ف.، مدينة نصر</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="order">
+  <div class="wrap">
+    <div class="order">
+      <h2>اطلب أو احجز ترابيزة</h2>
+      <p class="sub">اكتب بياناتك وهنكلمك نأكد الطلب. (النموذج ده تجريبي، ومش بيبعت لحد.)</p>
+      <form id="orderForm">
+        <div class="row2">
+          <div class="field"><label for="n1">الاسم</label><input id="n1" placeholder="اسمك"></div>
+          <div class="field"><label for="n2">الموبايل</label><input id="n2" placeholder="01X XXXX XXXX" inputmode="tel"></div>
+        </div>
+        <div class="row2">
+          <div class="field"><label for="n3">نوع الطلب</label>
+            <select id="n3"><option>دليفري</option><option>استلام من الفرع</option><option>حجز ترابيزة</option></select>
+          </div>
+          <div class="field"><label for="n4">عدد الأفراد</label>
+            <select id="n4"><option>١</option><option>٢</option><option>٣</option><option>٤</option><option>أكثر من ٤</option></select>
+          </div>
+        </div>
+        <div class="field"><label for="n5">ملاحظات</label><textarea id="n5" rows="3" placeholder="العنوان أو وقت الحجز..."></textarea></div>
+        <button class="btn btn-main" type="submit" style="width:100%">ابعت الطلب</button>
+        <div class="ok" id="okMsg">تم استلام طلبك. ده نموذج تجريبي، والموقع الحقيقي هيبعت الطلب على واتساب المحل.</div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section id="branches">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">فروعنا</span>
+      <h2>تعالى عندنا في أقرب فرع</h2>
+    </div>
+    <div class="branches">
+      <div class="branch">
+        <h3>فرع المهندسين</h3>
+        <p>شارع سوريا، المهندسين، الدور الأرضي</p>
+        <p class="hours">يوميًا من ١ الضهر لحد ٢ بعد نص الليل</p>
+      </div>
+      <div class="branch">
+        <h3>فرع الرحاب</h3>
+        <p>السوق التجاري، الرحاب، المرحلة الأولى</p>
+        <p class="hours">يوميًا من ١ الضهر لحد ١ بعد نص الليل</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot">
+    <a class="brand" href="#top">حوش النار</a>
+    <nav><a href="#menu">المنيو</a><a href="#order">اطلب</a><a href="#branches">الفروع</a><a href="/sites/">كل النماذج</a></nav>
+    <span>© ٢٠٢٦ برومبتي، كل الحقوق محفوظة. النماذج والتصميمات والكود ملك برومبتي وممنوع نسخها أو إعادة استخدامها أو بيعها من غير إذن مكتوب. <a href="/terms/">الشروط</a><br><a href="/">مكتبة برومبتات عربية: برومبتي</a></span>
+  </div>
+</footer>
+
+<script>
+document.querySelectorAll('.tab').forEach(function(t){
+  t.addEventListener('click',function(){
+    document.querySelectorAll('.tab').forEach(function(x){x.setAttribute('aria-selected','false')});
+    t.setAttribute('aria-selected','true');
+    document.querySelectorAll('.panel').forEach(function(p){p.hidden=true});
+    var p=document.getElementById('p-'+t.dataset.p); if(p) p.hidden=false;
+  });
+});
+document.getElementById('burger').addEventListener('click',function(){
+  var l=document.querySelector('.links');
+  var open=l.style.display==='flex';
+  l.style.display=open?'':'flex';
+  l.style.position='absolute';l.style.top='66px';l.style.right='0';l.style.left='0';
+  l.style.flexDirection='column';l.style.background='#14100d';l.style.padding='18px 22px';
+  l.style.borderBottom='1px solid rgba(245,237,225,.12)';l.style.gap='16px';
+});
+document.getElementById('orderForm').addEventListener('submit',function(e){
+  e.preventDefault();document.getElementById('okMsg').classList.add('show');
+});
+</script>
+</body>
+</html>

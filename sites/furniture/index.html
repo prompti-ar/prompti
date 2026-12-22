@@ -1,0 +1,393 @@
+<!-- © 2026 برومبتي. كل الحقوق محفوظة. -->
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,follow">
+<title>بيت الدار · أثاث ومستلزمات منزل</title>
+<meta name="description" content="بيت الدار: أثاث ومستلزمات منزل، سفرة وصالون وغرف نوم وديكور. نموذج موقع جاهز للتخصيص.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cream:#f7f2ea; --cream2:#efe7db; --white:#fff;
+  --ink:#2b2b26; --ink2:#5c5c52; --muted:#8a8a7d;
+  --olive:#3c4a3e; --olive-d:#2c382e; --terra:#c4703f; --terra-l:#e9d3c2;
+  --line:#e2d9ca; --max:1140px; --r:18px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Almarai',system-ui,-apple-system,'Segoe UI',sans-serif;background:var(--cream);color:var(--ink);line-height:1.85;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.45;font-weight:800}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 18px}
+.demo-bar{background:var(--olive-d);color:#e8efe6;font-size:13px;text-align:center;padding:7px 12px;font-weight:700}
+.demo-bar a{text-decoration:underline;color:#fff}
+
+header{position:sticky;top:0;z-index:50;background:rgba(247,242,234,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:66px;gap:12px}
+.brand{display:flex;align-items:center;gap:9px;font-weight:800;font-size:20px;color:var(--olive-d)}
+.brand svg{width:28px;height:28px;color:var(--terra)}
+.links{display:none;gap:24px;font-size:15px;font-weight:700;color:var(--ink2)}
+.links a:hover{color:var(--olive-d)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:12px;padding:12px 20px;font-size:15px;font-weight:800;border:1px solid transparent;cursor:pointer;font-family:inherit;transition:.18s}
+.btn-main{background:var(--olive);color:#fff}
+.btn-main:hover{background:var(--olive-d)}
+.btn-ghost{border-color:var(--line);color:var(--olive-d);background:var(--white)}
+.btn-ghost:hover{border-color:var(--olive)}
+.head-tools{display:flex;align-items:center;gap:8px}
+.cart{position:relative;display:grid;place-items:center;width:42px;height:42px;border-radius:12px;border:1px solid var(--line);background:var(--white);color:var(--olive-d)}
+.cart b{position:absolute;top:-6px;left:-6px;min-width:20px;height:20px;border-radius:999px;background:var(--terra);color:#fff;font-size:11.5px;display:grid;place-items:center;padding:0 5px;font-weight:800}
+.burger{display:inline-flex;flex-direction:column;gap:5px;background:none;border:0;padding:8px}
+.burger span{width:22px;height:2px;background:var(--ink);border-radius:2px}
+
+.hero{position:relative;overflow:hidden;background:var(--cream2);border-bottom:1px solid var(--line)}
+.hero-inner{padding:44px 0 40px}
+.hero-grid{display:grid;gap:26px}
+.eyebrow{display:inline-block;background:var(--terra-l);color:#8a4520;font-size:12.5px;font-weight:800;border-radius:999px;padding:6px 14px;margin-bottom:14px}
+h1{font-size:clamp(30px,7.4vw,52px);margin-bottom:14px;letter-spacing:-.5px}
+.lead{color:var(--ink2);font-size:clamp(15.5px,4vw,18px);margin-bottom:22px;max-width:40ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:18px}
+.perks{display:flex;flex-wrap:wrap;gap:8px;font-size:13px;font-weight:700;color:var(--ink2)}
+.perks span{background:var(--white);border:1px solid var(--line);border-radius:999px;padding:7px 13px}
+.hero-photo{position:relative;border-radius:22px;overflow:hidden;border:1px solid var(--line)}
+.hero-photo img{width:100%;height:300px;object-fit:cover}
+.hero-photo .badge{position:absolute;bottom:14px;right:14px;background:rgba(255,255,255,.94);border-radius:14px;padding:12px 16px;font-size:13.5px;font-weight:800;color:var(--olive-d);box-shadow:0 10px 30px -18px rgba(0,0,0,.5)}
+.hero-photo .badge small{display:block;color:var(--muted);font-weight:700;font-size:12px}
+
+.strip{background:var(--olive);color:#e6ede4;padding:14px 0}
+.strip .wrap{display:flex;gap:22px;overflow-x:auto;font-size:13.5px;font-weight:700;scrollbar-width:none}
+.strip .wrap::-webkit-scrollbar{display:none}
+.strip span{white-space:nowrap;display:inline-flex;align-items:center;gap:8px}
+.strip svg{width:16px;height:16px;flex:0 0 auto}
+
+section{padding:48px 0}
+.kicker{color:var(--terra);font-size:12.5px;font-weight:800;letter-spacing:1.2px;display:block;margin-bottom:8px}
+h2{font-size:clamp(24px,5.4vw,34px);margin-bottom:8px}
+.sec-head{margin-bottom:24px;display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;justify-content:space-between}
+.sec-head p{color:var(--ink2);font-size:14.5px;max-width:50ch}
+
+.cats{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.cat{border-radius:16px;padding:20px 16px;border:1px solid var(--line);background:var(--white);display:flex;flex-direction:column;gap:10px;min-height:112px;justify-content:center;transition:.18s}
+.cat:hover{transform:translateY(-2px);border-color:#d6c9b6}
+.cat b{font-size:15.5px}
+.cat small{color:var(--muted);font-size:12.5px;font-weight:700}
+.cat .cico{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:var(--cream2);color:var(--olive)}
+
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.prod{background:var(--white);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.prod .thumb{background:var(--cream2);display:grid;place-items:center;padding:18px 10px;color:var(--olive);border-bottom:1px solid var(--line)}
+.prod .thumb svg{width:100%;height:auto;max-width:170px}
+.prod .body{padding:14px;display:flex;flex-direction:column;gap:6px;flex:1}
+.prod h3{font-size:14.5px;line-height:1.5}
+.prod .sub{color:var(--muted);font-size:12px;font-weight:700}
+.prod .foot{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:auto;padding-top:8px}
+.prod .p{font-weight:800;color:var(--olive-d);font-size:15px;line-height:1.3}
+.prod .p s{display:block;color:var(--muted);font-weight:700;font-size:11.5px}
+.add{border:1px solid var(--olive);background:transparent;color:var(--olive-d);border-radius:10px;padding:8px 12px;font-family:inherit;font-size:12.5px;font-weight:800;cursor:pointer;white-space:nowrap}
+.add:hover{background:var(--olive);color:#fff}
+.add:active{transform:scale(.97)}
+
+.big-photo{border-radius:22px;overflow:hidden;border:1px solid var(--line);position:relative;margin-bottom:16px}
+.big-photo img{width:100%;height:260px;object-fit:cover}
+.big-photo .cap{position:absolute;inset:auto 0 0 0;padding:20px;background:linear-gradient(180deg,transparent,rgba(20,24,20,.82));color:#fff}
+.big-photo .cap b{font-size:20px;display:block}
+.big-photo .cap span{font-size:13.5px;opacity:.9}
+
+.info{display:grid;gap:12px}
+.info .box{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:20px}
+.info .box h3{font-size:17px;margin-bottom:6px;display:flex;align-items:center;gap:8px}
+.info .box p{color:var(--ink2);font-size:14px}
+.info .box .ico{width:36px;height:36px;border-radius:10px;background:var(--cream2);color:var(--olive);display:grid;place-items:center;flex:0 0 auto}
+
+.contact{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.form{display:grid;gap:12px}
+.field label{display:block;font-size:13px;font-weight:800;color:var(--ink2);margin-bottom:6px}
+input,select,textarea{width:100%;border:1px solid var(--line);background:var(--cream);border-radius:12px;padding:13px 14px;font-family:inherit;font-size:15px;color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--olive);background:#fff}
+.row2{display:grid;gap:12px}
+.ok{display:none;background:#e7efe6;border:1px solid #c9dcc6;color:#2f4a30;border-radius:12px;padding:12px 14px;font-size:13.5px;font-weight:700}
+.ok.show{display:block}
+
+footer{background:var(--olive-d);color:#cfd9cd;padding:30px 0;font-size:13px}
+.foot{display:flex;flex-direction:column;gap:12px}
+.foot .brand{color:#fff;font-size:18px}
+.foot nav{display:flex;gap:16px;flex-wrap:wrap}
+
+@media(min-width:760px){
+  .links{display:flex}
+  .burger{display:none}
+  .hero-grid{grid-template-columns:1fr 1fr;align-items:center;gap:40px}
+  .hero-photo img{height:440px}
+  .cats{grid-template-columns:repeat(4,1fr)}
+  .grid{grid-template-columns:repeat(3,1fr)}
+  .info{grid-template-columns:repeat(3,1fr)}
+  .row2{grid-template-columns:1fr 1fr}
+  .form{max-width:640px}
+  .foot{flex-direction:row;align-items:center;justify-content:space-between}
+}
+</style>
+</head>
+<body>
+
+<div class="demo-bar"><a href="/sites/">برومبتي</a> · نموذج تجريبي جاهز للتخصيص · <a href="/sites/">شوف كل النماذج</a></div>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg>
+      بيت الدار
+    </a>
+    <nav class="links">
+      <a href="#cats">الأقسام</a>
+      <a href="#products">المنتجات</a>
+      <a href="#collection">التشكيلة</a>
+      <a href="#delivery">التوصيل</a>
+    </nav>
+    <div class="head-tools">
+      <a class="btn btn-main" href="#products" style="display:none" id="shopBtn">اتفرج على المنتجات</a>
+      <a class="cart" href="#products" aria-label="السلة">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7h12l-1.4 11a2 2 0 0 1-2 1.8H9.4a2 2 0 0 1-2-1.8L6 7Z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
+        <b id="cartCount" style="display:none">٠</b>
+      </a>
+      <button class="burger" id="burger" aria-label="القائمة"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div id="top"></div>
+
+<section class="hero" style="padding:0">
+  <div class="wrap hero-inner">
+    <div class="hero-grid">
+      <div>
+        <span class="eyebrow">أثاث ومستلزمات منزل</span>
+        <h1>بيتك يستاهل أوضة<br>تليق بيه</h1>
+        <p class="lead">سفرة، صالون، غرف نوم وديكور، بأسعار في المتناول، وتقسيط لحد ١٢ شهر، وتوصيل وتركيب لحد باب البيت.</p>
+        <div class="hero-actions">
+          <a class="btn btn-main" href="#products">شوف المنتجات</a>
+          <a class="btn btn-ghost" href="#contact">احجز معاينة في المعرض</a>
+        </div>
+        <div class="perks">
+          <span>توصيل وتركيب</span>
+          <span>تقسيط ١٢ شهر</span>
+          <span>استبدال ١٤ يوم</span>
+        </div>
+      </div>
+      <div class="hero-photo">
+        <img src="p-625.jpg" alt="تشكيلة سفرة في المعرض">
+        <div class="badge">تشكيلة السفرة الجديدة<small>خصم لحد ٢٥٪</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="strip">
+  <div class="wrap">
+    <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 7h13v9H3z"/><path d="M16 10h3l2 3v3h-5z"/><circle cx="7" cy="18" r="1.6"/><circle cx="18" cy="18" r="1.6"/></svg> توصيل مجاني جوه المدينة</span>
+    <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 20V9l8-5 8 5v11"/><path d="M9 20v-6h6v6"/></svg> تركيب في نفس اليوم</span>
+    <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18"/></svg> تقسيط بدون فوايد</span>
+    <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 7 9 18l-5-5"/></svg> ضمان سنة على الخشب</span>
+  </div>
+</div>
+
+<section id="cats">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="kicker">الأقسام</span><h2>ابدأ من القسم اللي محتاجه</h2></div>
+    </div>
+    <div class="cats">
+      <a class="cat" href="#products"><div class="cico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M3 13h18M5 13V9a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v4M6 13v5M18 13v5"/></svg></div><div><b>سفرة</b><small>٨ قطع</small></div></a>
+      <a class="cat" href="#products"><div class="cico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 12V8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v4M4 12h16v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-5Z"/></svg></div><div><b>صالون</b><small>٦ قطع</small></div></a>
+      <a class="cat" href="#products"><div class="cico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M3 18v-6h18v6M3 18v2M21 18v2M6 12V8a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v4"/></svg></div><div><b>غرف نوم</b><small>٥ قطع</small></div></a>
+      <a class="cat" href="#products"><div class="cico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M12 3v3M8 6h8l-2 4H10L8 6Z"/><path d="M12 10v8M9 20h6"/></svg></div><div><b>ديكور</b><small>١٢ قطعة</small></div></a>
+    </div>
+  </div>
+</section>
+
+<section id="products" style="background:var(--cream2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="kicker">المنتجات</span><h2>مختارين بعناية</h2></div>
+      <p>الأسعار توضيحية للنموذج، وبتتغيّر بأسعارك الحقيقية في النسخة بتاعتك.</p>
+    </div>
+    <div class="grid">
+
+      <div class="prod">
+        <div class="thumb">
+          <svg viewBox="0 0 120 90" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 44h84"/><path d="M24 44v26M96 44v26"/>
+            <path d="M24 44l6-14h60l6 14"/>
+            <path d="M36 58h48"/><path d="M30 70h60"/>
+          </svg>
+        </div>
+        <div class="body">
+          <h3>سفرة خشب زان ٦ كراسي</h3>
+          <div class="sub">زان طبيعي · لون بني</div>
+          <div class="foot"><div class="p">١٨٬٩٠٠ ج<s>٢٢٬٥٠٠ ج</s></div><button class="add" type="button">أضف للسلة</button></div>
+        </div>
+      </div>
+
+      <div class="prod">
+        <div class="thumb">
+          <svg viewBox="0 0 120 90" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14 52V34a6 6 0 0 1 6-6h80a6 6 0 0 1 6 6v18"/>
+            <path d="M14 52h92v16H14z"/>
+            <path d="M20 68v8M100 68v8"/>
+            <path d="M24 40h32v12H24zM64 40h32v12H64z"/>
+          </svg>
+        </div>
+        <div class="body">
+          <h3>ركنة صالون ٥ مقاعد</h3>
+          <div class="sub">قماش ضد البقع · رمادي</div>
+          <div class="foot"><div class="p">٢٤٬٥٠٠ ج</div><button class="add" type="button">أضف للسلة</button></div>
+        </div>
+      </div>
+
+      <div class="prod">
+        <div class="thumb">
+          <svg viewBox="0 0 120 90" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 46V26a6 6 0 0 1 6-6h20v26"/>
+            <path d="M18 46h84v20H18z"/>
+            <path d="M24 66v10M96 66v10"/>
+            <path d="M52 40h22v6H52z"/>
+          </svg>
+        </div>
+        <div class="body">
+          <h3>سرير ١٦٠×٢٠٠ مع مرتبة</h3>
+          <div class="sub">خشب موسكي · متاح ٣ ألوان</div>
+          <div class="foot"><div class="p">١٢٬٩٠٠ ج<s>١٤٬٥٠٠ ج</s></div><button class="add" type="button">أضف للسلة</button></div>
+        </div>
+      </div>
+
+      <div class="prod">
+        <div class="thumb">
+          <svg viewBox="0 0 120 90" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 14h76v62H22z"/><path d="M22 34h76M22 54h76"/>
+            <path d="M32 20v8M40 20v8M48 20v8M60 40v8M70 40v8M32 60v8M40 60v8"/>
+          </svg>
+        </div>
+        <div class="body">
+          <h3>مكتبة حائط ٥ رفوف</h3>
+          <div class="sub">١٨٠ سم · خشب MDF</div>
+          <div class="foot"><div class="p">٦٬٧٥٠ ج</div><button class="add" type="button">أضف للسلة</button></div>
+        </div>
+      </div>
+
+      <div class="prod">
+        <div class="thumb">
+          <svg viewBox="0 0 120 90" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M46 16h28l10 22H36l10-22Z"/>
+            <path d="M60 38v34"/>
+            <path d="M42 78h36"/>
+            <path d="M60 72v6"/>
+          </svg>
+        </div>
+        <div class="body">
+          <h3>أباجورة أرضية قماش</h3>
+          <div class="sub">إضاءة دافية · ١٦٠ سم</div>
+          <div class="foot"><div class="p">١٬٤٥٠ ج</div><button class="add" type="button">أضف للسلة</button></div>
+        </div>
+      </div>
+
+      <div class="prod">
+        <div class="thumb">
+          <svg viewBox="0 0 120 90" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 34h76v10H22z"/>
+            <path d="M30 44v26M90 44v26"/>
+            <path d="M38 54h44"/>
+          </svg>
+        </div>
+        <div class="body">
+          <h3>ترابيزة قهوة رخام</h3>
+          <div class="sub">١٠٠×٦٠ سم · أرجل خشب</div>
+          <div class="foot"><div class="p">٣٬٢٠٠ ج<s>٣٬٩٠٠ ج</s></div><button class="add" type="button">أضف للسلة</button></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="collection">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="kicker">التشكيلة</span><h2>الأوضة كاملة في نظرة واحدة</h2></div>
+    </div>
+    <div class="big-photo">
+      <img src="p-625.jpg" alt="تشكيلة سفرة كاملة">
+      <div class="cap"><b>تشكيلة «الدار»: سفرة ٦ كراسي</b><span>السفرة + ٦ كراسي + نيش حائط = ٢٦٬٤٠٠ ج بدل ٣٠٬١٠٠ ج</span></div>
+    </div>
+    <div class="info">
+      <div class="box">
+        <h3><span class="ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 7h13v9H3z"/><path d="M16 10h3l2 3v3h-5z"/></svg></span> توصيل وتركيب</h3>
+        <p>توصيل مجاني جوه المدينة، والتركيب في نفس اليوم. بره المدينة بيتحسب على حسب المسافة.</p>
+      </div>
+      <div class="box">
+        <h3><span class="ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18"/></svg></span> تقسيط لحد ١٢ شهر</h3>
+        <p>بفيزا أو ميزة، بدون فوايد على الأوض الكاملة. الموافقة بتاخد ٢٤ ساعة.</p>
+      </div>
+      <div class="box">
+        <h3><span class="ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 7 9 18l-5-5"/></svg></span> استبدال ١٤ يوم</h3>
+        <p>لو المقاس مش مناسب، بنستبدله خلال ١٤ يوم بشرط إنه يكون في حالته.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="kicker">تواصل</span><h2>احجز معاينة أو اسأل عن قطعة</h2></div>
+      <p>النموذج ده تجريبي، ومش بيبعت لحد. في النسخة بتاعتك الطلب بيوصل على واتساب المحل.</p>
+    </div>
+    <form class="form" id="orderForm">
+      <div class="row2">
+        <div class="field"><label for="f1">الاسم</label><input id="f1" placeholder="اسمك"></div>
+        <div class="field"><label for="f2">الموبايل</label><input id="f2" placeholder="01X XXXX XXXX" inputmode="tel"></div>
+      </div>
+      <div class="field"><label for="f3">بتسأل عن إيه؟</label>
+        <select id="f3"><option>معاينة في المعرض</option><option>سفرة</option><option>صالون</option><option>غرفة نوم</option><option>ديكور</option></select>
+      </div>
+      <div class="field"><label for="f4">ملاحظات</label><textarea id="f4" rows="2" placeholder="المقاس اللي محتاجه أو أي تفاصيل..."></textarea></div>
+      <button class="btn btn-main" type="submit">ابعت الطلب</button>
+      <div class="ok" id="okMsg">تم استلام طلبك. ده نموذج تجريبي، والموقع الحقيقي هيبعت الطلب على واتساب المحل.</div>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot">
+    <a class="brand" href="#top">بيت الدار</a>
+    <nav><a href="#products">المنتجات</a><a href="#collection">التشكيلة</a><a href="#contact">تواصل</a><a href="/sites/">كل النماذج</a></nav>
+    <span>© ٢٠٢٦ برومبتي، كل الحقوق محفوظة. النماذج والتصميمات والكود ملك برومبتي وممنوع نسخها أو إعادة استخدامها أو بيعها من غير إذن مكتوب. <a href="/terms/">الشروط</a><br><a href="/">مكتبة برومبتات عربية: برومبتي</a></span>
+  </div>
+</footer>
+
+<script>
+var cart=0;
+document.querySelectorAll('.add').forEach(function(b){
+  b.addEventListener('click',function(){
+    cart++;
+    var cc=document.getElementById('cartCount');cc.style.display='grid';cc.textContent=cart.toLocaleString('ar-EG');
+    b.textContent='اتضافت ✓';
+    setTimeout(function(){b.textContent='أضف للسلة'},1400);
+  });
+});
+document.getElementById('burger').addEventListener('click',function(){
+  var l=document.querySelector('.links');
+  var open=l.style.display==='flex';
+  l.style.display=open?'':'flex';
+  l.style.position='absolute';l.style.top='66px';l.style.right='0';l.style.left='0';
+  l.style.flexDirection='column';l.style.background='#f7f2ea';l.style.padding='18px 22px';
+  l.style.borderBottom='1px solid #e2d9ca';l.style.gap='16px';
+});
+document.getElementById('orderForm').addEventListener('submit',function(e){
+  e.preventDefault();document.getElementById('okMsg').classList.add('show');
+});
+</script>
+</body>
+</html>
