@@ -78,7 +78,7 @@
       <div class="pblock-head"><span>البرومبت (إنجليزي، انسخه زي ما هو)</span><button class="copy-btn" type="button">نسخ</button></div>
       <pre class="pblock-text" dir="ltr">You are a senior motion designer building a 15-second opening title for a short film. Concept: [CONCEPT, e.g. "dust becomes letters becomes a street"]. Commit to the concept and name it in one line before you start.
 FORMAT: one HTML file, 1920x1080, 24fps. Every style is computed from time inside window.seek(t). No CSS transitions, no timers, no state carried between frames.
-TYPE: one Arabic display face loaded from a local font file (Cairo Black or IBM Plex Sans Arabic Bold), plus one mono face for small labels. The title is Arabic and RTL: put dir="rtl" on the container, and wrap every Latin word or number in <bdi dir="ltr">. Animate whole words or whole lines, never single Arabic letters, and never split a letter from its dots.
+TYPE: one Arabic display face loaded from a local font file (Cairo Black or IBM Plex Sans Arabic Bold), plus one mono face for small labels. The title is Arabic and RTL: put dir="rtl" on the container, and wrap every Latin word or number in &lt;bdi dir="ltr"&gt;. Animate whole words or whole lines, never single Arabic letters, and never split a letter from its dots.
 PALETTE: background [BG HEX], accent [ACCENT HEX], off-white for type. No other hues.
 ARC: 0-3s darkness with one moving light. 3-8s the title assembles out of the concept's material. 8-12s hold with a slow 1.00 to 1.03 push-in. 12-15s fade to black, last frame fully black.
 BANNED: particle bursts, glows, lens flares, camera shake, RGB split, crossfades, generic gradients, bouncy easing.
@@ -107,7 +107,7 @@ Render one still per beat first and check the Arabic letter joins before the ful
       <div class="pblock-head"><span>البرومبت (إنجليزي، انسخه زي ما هو)</span><button class="copy-btn" type="button">نسخ</button></div>
       <pre class="pblock-text" dir="ltr">Animate a single statistic as a 5-second motion graphic: the number [NUMBER] with the label [ARABIC LABEL].
 FORMAT: one HTML file, 1080x1920 vertical, 60fps, deterministic from window.seek(t).
-The number counts up with an ease-out curve that lands exactly at 00:00:04.00, then holds for one second. Use tabular figures or a mono face so the width never jumps while counting. The label sits under the number, dir="rtl", one line maximum, and any Latin unit or percent sign is wrapped in <bdi dir="ltr">. One accent underline draws in on the landing beat.
+The number counts up with an ease-out curve that lands exactly at 00:00:04.00, then holds for one second. Use tabular figures or a mono face so the width never jumps while counting. The label sits under the number, dir="rtl", one line maximum, and any Latin unit or percent sign is wrapped in &lt;bdi dir="ltr"&gt;. One accent underline draws in on the landing beat.
 COLORS: background [BG HEX], text [TEXT HEX], accent [ACCENT HEX]. Nothing else.
 BANNED: particle bursts, glows, lens flares, camera shake, RGB split, crossfades, generic gradients, bouncy easing.
 Output 5 stills, one per second, before the render.</pre>
@@ -121,7 +121,7 @@ Output 5 stills, one per second, before the render.</pre>
       <div class="pblock-head"><span>البرومبت (إنجليزي، انسخه زي ما هو)</span><button class="copy-btn" type="button">نسخ</button></div>
       <pre class="pblock-text" dir="ltr">Build a 20-second end-credits sequence for a short film.
 FORMAT: one HTML file, 1920x1080, 24fps, deterministic from window.seek(t).
-CONTENT: [ROLE]: [NAME] pairs, [N] lines. Arabic labels with Latin names where needed. Any Latin name or number inside an Arabic line goes in <bdi dir="ltr">.
+CONTENT: [ROLE]: [NAME] pairs, [N] lines. Arabic labels with Latin names where needed. Any Latin name or number inside an Arabic line goes in &lt;bdi dir="ltr"&gt;.
 LAYOUT: right-aligned RTL column, generous leading, one thin rule above the block, no boxes and no cards. Constant slow scroll, slow enough to read each line in at least 2.5 seconds. The block enters from the bottom and exits fully before the last frame.
 TYPE: one Arabic text face and one Latin face for names, matched optical size. PALETTE: [BG HEX], [TEXT HEX], one accent for the role labels only.
 BANNED: particle bursts, glows, lens flares, camera shake, RGB split, crossfades, generic gradients, bouncy easing, any motion that competes with reading.
@@ -140,7 +140,7 @@ Before the render, list every line with its on-screen duration and confirm none 
       <pre class="pblock-text" dir="ltr">Create a 10-second product UI motion piece for a mobile app called [APP], showing [FEATURE].
 FORMAT: one HTML file, 1080x1920, 60fps, deterministic. The interface is drawn in HTML and CSS, not a screen recording.
 Show three screens in sequence: [SCREEN 1], [SCREEN 2], [SCREEN 3]. Each screen enters with a single purposeful move (slide, scale or mask), never two at once, and transitions land on a 120 BPM grid. A tap indicator appears only where the user actually taps.
-UI text is Arabic, dir="rtl", numbers in <bdi dir="ltr">. Animate whole rows and whole cards, never individual Arabic letters.
+UI text is Arabic, dir="rtl", numbers in &lt;bdi dir="ltr"&gt;. Animate whole rows and whole cards, never individual Arabic letters.
 Keep the UI honest: no fake metrics, no lorem ipsum, no features beyond [FEATURE].
 PALETTE: [BG HEX] background, [SURFACE HEX] cards, [ACCENT HEX] for one action only.
 BANNED: particle bursts, glows, lens flares, camera shake, RGB split, crossfades, generic gradients, bouncy easing, fake 3D device mockups.
@@ -155,7 +155,7 @@ Render one still per beat and check that every line is legible at 100%.</pre>
       <div class="pblock-head"><span>البرومبت (إنجليزي، انسخه زي ما هو)</span><button class="copy-btn" type="button">نسخ</button></div>
       <pre class="pblock-text" dir="ltr">Animate a product card for [PRODUCT] as a 6-second loop for social.
 FORMAT: one HTML file, 1080x1080, 60fps, loopable, deterministic.
-CONTENT: product name in Arabic (dir="rtl"), price [PRICE] with the currency in <bdi dir="ltr">, and one benefit line of six words maximum. Use a placeholder rectangle where the product photo goes and mark it in a code comment.
+CONTENT: product name in Arabic (dir="rtl"), price [PRICE] with the currency in &lt;bdi dir="ltr"&gt;, and one benefit line of six words maximum. Use a placeholder rectangle where the product photo goes and mark it in a code comment.
 MOTION: the card builds in three moves on a 120 BPM grid: card surface, then image, then text. One accent shape travels between the price and the image. Nothing else moves.
 TYPE: one Arabic face for the name, one for the body, tabular figures for the price.
 PALETTE: [BG HEX], [SURFACE HEX], [ACCENT HEX], [TEXT HEX].
@@ -172,7 +172,7 @@ Output 3 stills before the full render.</pre>
       <pre class="pblock-text" dir="ltr">Make a 12-second dashboard motion graphic for [COMPANY OR TOPIC] using this data: [DATA].
 FORMAT: one HTML file, 1920x1080, 60fps, deterministic from window.seek(t).
 LAYOUT: a 12-column grid. One big number top-right for RTL reading order, three KPI tiles under it, one line chart filling the lower half, and a small legend. The chart draws left to right in 3 seconds while the axis labels fade in. The KPI numbers count up and land together on the downbeat. One tile gets an accent border for the last 2 seconds.
-LABELS: Arabic, dir="rtl", numbers in <bdi dir="ltr">, tabular figures.
+LABELS: Arabic, dir="rtl", numbers in &lt;bdi dir="ltr"&gt;, tabular figures.
 PALETTE: [BG HEX], [SURFACE HEX], [ACCENT HEX], [TEXT HEX].
 Every number shown must come from the data I gave you. Do not invent values.
 BANNED: particle bursts, glows, lens flares, camera shake, RGB split, crossfades, generic gradients, bouncy easing, 3D pie charts.
@@ -190,7 +190,7 @@ Before the render, print the values you used.</pre>
       <div class="pblock-head"><span>البرومبت (إنجليزي، انسخه زي ما هو)</span><button class="copy-btn" type="button">نسخ</button></div>
       <pre class="pblock-text" dir="ltr">Turn these numbers into an 8-second animated bar chart: [DATA WITH LABELS].
 FORMAT: one HTML file, 1080x1350, 60fps, deterministic.
-Sort the bars [descending] and keep them sorted. Each bar grows from zero with a staggered ease-out; the largest one lands first and gets the accent color. Value labels appear only after their bar lands, in tabular figures. Category labels are Arabic, dir="rtl", one line each, and any Latin text or number goes in <bdi dir="ltr">.
+Sort the bars [descending] and keep them sorted. Each bar grows from zero with a staggered ease-out; the largest one lands first and gets the accent color. Value labels appear only after their bar lands, in tabular figures. Category labels are Arabic, dir="rtl", one line each, and any Latin text or number goes in &lt;bdi dir="ltr"&gt;.
 Title: [ARABIC TITLE], one line. One baseline only, no gridlines. No legend if the colors are self-explanatory. No 3D.
 PALETTE: [BG HEX], [TEXT HEX], [ACCENT HEX], [NEUTRAL HEX].
 BANNED: particle bursts, glows, lens flares, camera shake, RGB split, crossfades, generic gradients, bouncy easing.
@@ -206,7 +206,7 @@ Before rendering, show me a still of the final frame and the exact values.</pre>
       <pre class="pblock-text" dir="ltr">Animate a process diagram that explains [PROCESS] in [N] steps.
 FORMAT: one HTML file, 1920x1080, 60fps, deterministic.
 The diagram is drawn in code: [N] nodes in a right-to-left flow, connected by lines that draw in order, with one accent node marking the step that matters most. Each node appears with its label as the line reaches it. After the last node lands, nothing moves except one slow pulse on the accent node.
-LABELS: Arabic, dir="rtl", two lines maximum per node, numbers in <bdi dir="ltr">. One line weight, one corner radius, one arrow style.
+LABELS: Arabic, dir="rtl", two lines maximum per node, numbers in &lt;bdi dir="ltr"&gt;. One line weight, one corner radius, one arrow style.
 PALETTE: [BG HEX], [LINE HEX], [TEXT HEX], [ACCENT HEX].
 BANNED: particle bursts, glows, lens flares, camera shake, RGB split, crossfades, generic gradients, bouncy easing, clip-art icons.
 Before the render, give me the node order and the second each node lands.</pre>
@@ -223,7 +223,7 @@ Before the render, give me the node order and the second each node lands.</pre>
       <div class="pblock-head"><span>البرومبت (إنجليزي، انسخه زي ما هو)</span><button class="copy-btn" type="button">نسخ</button></div>
       <pre class="pblock-text" dir="ltr">Make a 5-second looping channel bumper for a channel called [NAME] about [TOPIC].
 FORMAT: one HTML file, 1920x1080, 60fps, loopable, deterministic.
-The name is Arabic, dir="rtl", in one bold display weight. A short Latin tagline may sit under it in a mono face, wrapped in <bdi dir="ltr">.
+The name is Arabic, dir="rtl", in one bold display weight. A short Latin tagline may sit under it in a mono face, wrapped in &lt;bdi dir="ltr"&gt;.
 STRUCTURE: 0-1s an empty [BG HEX] frame with one thin rule. 1-3s the name wipes in word by word with a mask, each word landing on a beat at 120 BPM. 3-4.5s one accent bar sweeps under the name and the tagline types in. 4.5-5s everything settles back to the first frame so it loops.
 PALETTE: [BG HEX], [TEXT HEX], [ACCENT HEX].
 BANNED: particle bursts, glows, lens flares, camera shake, RGB split, crossfades, generic gradients, bouncy easing, stock whoosh transitions.
