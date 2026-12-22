@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080B10">
+<title>ازاي اصطب هذه الاداة | برومبتي</title>
+<meta name="description" content="الأداة اللي بتشتغل بـ MCP بتتسطّب في الأداة اللي هتستخدمها، مش في المتصفح، والخطوات بتختلف حسب نظامك.">
+<link rel="canonical" href="https://prompti.pages.dev/questions/install-mcp-tool/">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="برومبتي">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:url" content="https://prompti.pages.dev/questions/install-mcp-tool/">
+<meta property="og:title" content="ازاي اصطب هذه الاداة | برومبتي">
+<meta property="og:description" content="الأداة اللي بتشتغل بـ MCP بتتسطّب في الأداة اللي هتستخدمها، مش في المتصفح، والخطوات بتختلف حسب نظامك.">
+<meta property="og:image" content="https://prompti.pages.dev/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ازاي اصطب هذه الاداة | برومبتي">
+<meta name="twitter:description" content="الأداة اللي بتشتغل بـ MCP بتتسطّب في الأداة اللي هتستخدمها، مش في المتصفح، والخطوات بتختلف حسب نظامك.">
+<meta name="twitter:image" content="https://prompti.pages.dev/assets/og-image.png">
+<link rel="stylesheet" href="../../assets/fonts.css">
+<link rel="stylesheet" href="../../assets/tokens.css">
+<link rel="stylesheet" href="../../assets/styles.css">
+<link rel="stylesheet" href="../../assets/pages.css">
+<link rel="stylesheet" href="../../questions/questions.css">
+</head>
+<body>
+<div class="bg"><div class="bg-glow bg-glow-a"></div><div class="bg-glow bg-glow-b"></div><div class="bg-grid"></div></div>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../../" aria-label="برومبتي — الصفحة الرئيسية">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7.5A2.5 2.5 0 0 1 6.5 5h4.2c.8 0 1.6.3 2.2.9l.6.6c.6.6 1.4.9 2.2.9h2.8A2.5 2.5 0 0 1 21 9.9v7.6A2.5 2.5 0 0 1 18.5 20h-12A2.5 2.5 0 0 1 4 17.5v-10Z"/><path d="M8.5 13.5h7M8.5 16h4"/></svg></span>
+      <span class="brand-name">برومبتي</span>
+    </a>
+    <nav class="top-nav" aria-label="أقسام الموقع">
+      <a href="../../">المكتبة</a>
+      <a href="../../packs/">باكات جاهزة</a>
+      <a href="../../articles/">مقالات</a>
+      <a href="../../tasks/">مهام جاهزة</a>
+      <a href="../../tools/">أدوات</a>
+      <a href="../../ai-tools/">أدوات الذكاء الاصطناعي</a>
+      <a href="../../image-tools/">أدوات الصور</a>
+      <a href="../../instinct/">برومبتات إنستكت</a>
+      <a href="../../claude-skills/">مهارات كلود</a>
+      <a href="../../questions/" class="is-active">أسئلة الناس</a>
+      <a href="../../youtube/">قناة يوتيوب</a>
+      <a href="../../courses/">كورسات مجانية</a>
+      <a href="../../content-guide/">دليل المحتوى</a>
+      <a href="../../income/">إزاي تزود دخلك</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap page">
+  <nav class="crumbs"><a href="../../">الرئيسية</a><span>/</span><a href="../">أسئلة الناس</a><span>/</span><span>تسطيب أداة MCP</span></nav>
+  <h1 class="page-title qs-q">ازاي اصطب هذه الاداة</h1>
+  <p class="page-lede">الأداة اللي بتشتغل بـ MCP بتتسطّب في الأداة اللي هتستخدمها، مش في المتصفح، والخطوات بتختلف حسب نظامك.</p>
+
+  <div class="qs-facts">
+    <div><span>المجال</span><b>أدوات ومصطلحات</b></div>
+    <div><span>نوع السؤال</span><b>خطوات</b></div>
+    <div><span>المطلوب منك</span><b>نسخ البرومبت + تفاصيلك</b></div>
+  </div>
+
+  <h2 class="qs-h2">الإجابة باختصار</h2>
+  <div class="qs-answer">
+    <p>أدوات MCP مش برامج بتفتحها وتشتغل لوحدها: هي سيرفر صغير الأداة (زي Claude Code) بتوصله بإعدادات.</p>
+    <p>الخطوات العامة: تسطّب المتطلب (غالبًا Node أو Python)، تحط سطر الإعداد في ملف الإعدادات، تعيد تشغيل الأداة، وتتأكد إنها شايفة السيرفر.</p>
+    <p>أهم حاجة تتأكد منها: هل الأداة بتشتغل على نظامك؟ كتير من الأدوات بتشتغل على ويندوز أو ماك بس، أو مش على الموبايل.</p>
+  </div>
+
+  <h2 class="qs-h2">البرومبت الجاهز</h2>
+  <div class="pblock">
+    <div class="pblock-head"><span>برومبت عربي جاهز</span><button class="copy-btn" type="button" data-copy-target="#prompt">نسخ</button></div>
+    <pre class="pblock-text" id="prompt">إنت مساعد تقني بيمشي الناس خطوة خطوة، بالمصري.
+
+عايز أسطّب أداة MCP اسمها [اسم الأداة]، ونظام التشغيل: [ويندوز / ماك / لينكس]، والأداة اللي هستخدمها: [Claude Code / Claude Desktop / غيرها].
+
+اعمل الآتي:
+1. اسألني سؤالين بس لو محتاج توضيح، وبعدها ابدأ.
+2. قوللي المتطلبات الأول (نسخة Node أو Python، أي حاجة تانية) وإزاي أتأكد إنها موجودة.
+3. امشيني في التسطيب خطوة خطوة، واشرح إيه اللي المفروض أشوفه بعد كل خطوة.
+4. وضّح شكل ملف الإعدادات النهائي، وأي سطر بيتغير فيه مسار أو مفتاح.
+5. قوللي إزاي أتأكد إن كل حاجة شغالة، وإزاي أشيلها لو حصلت مشكلة.
+
+قواعد: متخترعش مسارات أو أسماء ملفات، ولو مش متأكد قوللي «اتأكد من صفحة الأداة» واسألني أوصاف الشاشة، ومتطلبش مني أحط أي مفتاح سري في الشات.</pre>
+  </div>
+
+  <h2 class="qs-h2">إزاي تستخدمه</h2>
+  <ol class="qs-steps">
+      <li>اكتب اسم الأداة ونظامك.</li>
+      <li>اتأكد من المتطلبات قبل التسطيب.</li>
+      <li>اعمل اختبار صغير بعد التسطيب، وشيلها لو لخبطت حاجة.</li>
+  </ol>
+
+  <section class="callout">
+    <h2>حاجات تخلي النتيجة أحسن</h2>
+    <ul>
+      <li>اقرا صفحة الأداة الرسمية قبل أي تحميل.</li>
+      <li>خلي نسخة من ملف الإعدادات قبل ما تعدّل فيه.</li>
+      <li>الأداة اللي مش شغالة على نظامك، دوّر على بديل بدل ما تلف حولها.</li>
+    </ul>
+  </section>
+
+  <section class="callout">
+    <h2>أسئلة قريبة من دي</h2>
+    <div class="related"><a href="../what-is-repo/">يعني ايه ريبو؟</a><a href="../what-does-install-mean/">ما معنى سطبهولي؟</a><a href="../link-safety-check/">هل اللينك ده تضمن إنه مش مخترق؟</a><a href="../mobile-version/">هل في من الأداة دي نسخة للموبايل</a><a href="../word-to-markdown/">ازى اعملها Markdown تتعامل بالورد او ازى</a></div>
+    <p class="qs-more">شوف كمان: <a href="../">كل الأسئلة</a> — <a href="../what-is-repo/">يعني ايه ريبو؟</a><a href="../claude-github-connection/">كيف اربط claude ب github؟</a><a href="../install-claude-skills/">كيف احملها؟</a><a href="../skills-not-safe/">شوفت بوست إن بعض المهارات مش أمان وخوفت أستخدمها</a></p>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <span class="footer-brand">برومبتي</span>
+    <span class="footer-note">برومبتات عربية مجانية للنسخ</span>
+    <span class="footer-links">
+      <a class="footer-link" href="https://t.me/prompti_ar" target="_blank" rel="noopener">قناة تليجرام</a>
+      <a class="footer-link" href="https://t.me/prompti_ar_bot" target="_blank" rel="noopener">بوت تليجرام</a>
+      <a class="footer-link" href="../../claude-skills/">مهارات كلود</a>
+      <a class="footer-link" href="../../questions/">أسئلة الناس</a>
+      <a class="footer-link" href="../../instinct/">برومبتات إنستكت</a>
+      <a class="footer-link" href="../../income/">إزاي تزود دخلك</a>
+      <a class="footer-link" href="../../privacy/">سياسة الخصوصية</a>
+      <a class="footer-link" href="../../terms/">شروط الاستخدام</a>
+    </span>
+  </div>
+  <div class="wrap footer-legal"><p class="footer-copy">© 2026 برومبتي — جميع الحقوق محفوظة. المحتوى ممنوع نقله أو إعادة نشره بدون إذن.</p></div>
+</footer>
+<script src="../../questions/questions.js" defer></script>
+</body>
+</html>
