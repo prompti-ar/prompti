@@ -82,3 +82,10 @@
   .pblock-text{font-size:12.6px;line-height:1.95}
   .qs-q{font-size:22px}
 }
+
+/* أكواد لاتينية جوه نص عربي: اتجاهها من الشمال ومفصولة عن العربي */
+.qs-answer code,.page-lede code,.qs-card-desc code,.callout code{
+  direction:ltr;unicode-bidi:isolate;display:inline-block;
+  font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.5px;
+  color:var(--text);background:rgba(237,228,211,.07);border-radius:3px;padding:1px 5px;
+}
