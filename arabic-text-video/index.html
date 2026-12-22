@@ -76,7 +76,10 @@
     <p class="pitem-desc">غلط: الجملة من غير اتجاه ولا عزل:</p>
     <div class="pblock">
       <div class="pblock-head"><span>HTML</span><button class="copy-btn" type="button">نسخ</button></div>
-      <pre class="pblock-text" dir="ltr">&lt;div class="title"&gt;المشروع خلص 50% في 2026&lt;/div&gt;</pre>
+      <pre class="pblock-text" dir="ltr">&lt;!-- no dir, no bdi --&gt;
+&lt;div class="title"&gt;
+  المشروع خلص 50% في 2026
+&lt;/div&gt;</pre>
     </div>
     <p class="pitem-desc">صح: اتجاه على الحاوية، وعزل حوالين النسبة والسنة:</p>
     <div class="pblock">
@@ -93,8 +96,10 @@
     <p class="pitem-desc">غلط: كل حرف في عنصر لوحده:</p>
     <div class="pblock">
       <div class="pblock-head"><span>HTML</span><button class="copy-btn" type="button">نسخ</button></div>
-      <pre class="pblock-text" dir="ltr">&lt;!-- متعملش كده --&gt;
-&lt;span&gt;ط&lt;/span&gt;&lt;span&gt;ا&lt;/span&gt;&lt;span&gt;ب&lt;/span&gt;&lt;span&gt;و&lt;/span&gt;&lt;span&gt;ر&lt;/span&gt;</pre>
+      <pre class="pblock-text" dir="ltr">&lt;!-- wrong: one element per Arabic letter --&gt;
+&lt;span&gt;ط&lt;/span&gt;
+&lt;span&gt;ا&lt;/span&gt;
+&lt;span&gt;ب&lt;/span&gt;</pre>
     </div>
     <p class="pitem-desc">صح: الكلمة كاملة في عنصر واحد، والحركة على الكلمة:</p>
     <div class="pblock">
