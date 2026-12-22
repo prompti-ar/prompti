@@ -20,7 +20,24 @@ window.SEARCH_TERMS = {
     /* منتج — 01 + 09 + 24 + 25 */
     { "منتج": 3, "منتجات": 3, "بدون خلفية": 2, "تصوير منتجات": 3, "تجميل": 1, "عطر": 1, "عناية بالبشرة": 1 },
     /* بروفايل — 14 + 41 */
-    { "بروفايل": 3, "لينكد ان": 3, "linkedin": 3, "احترافية": 2, "للواتس": 2, "للفيس": 2, "تيك توك": 2, "انستا": 2 }
+    { "بروفايل": 3, "لينكد ان": 3, "linkedin": 3, "احترافية": 2, "للواتس": 2, "للفيس": 2, "تيك توك": 2, "انستا": 2 },
+    /* ---- سوشيال ميديا: كلمات شائعة في بحث جوجل وكتابة الناس على المنصات (مضافة ٢٢ ديسمبر ٢٠٢٦) ---- */
+    { "كابشن": 3, "كابشنز": 3, "كلام البوست": 3, "نص البوست": 2, "وصف البوست": 2, "caption": 3 },
+    { "بوست": 3, "بوستات": 3, "منشور": 3, "منشورات": 3, "post": 2 },
+    { "ريلز": 3, "ريل": 3, "فيديو قصير": 3, "فيديوهات قصيرة": 2, "reels": 3 },
+    { "ستوري": 3, "ستوريز": 3, "ستوري انستقرام": 3, "stories": 3, "هايلايتس": 2, "هايلايت": 2 },
+    { "هاشتاج": 3, "هاشتاجات": 3, "هاشتاق": 3, "hashtag": 3, "hashtags": 3 },
+    { "خطة محتوى": 3, "خطه محتوي": 3, "جدول محتوى": 3, "كونتنت": 2, "content plan": 3 },
+    { "ثريد": 3, "thread": 3, "تويتر": 2, "twitter": 2 },
+    { "انستجرام": 3, "انستقرام": 3, "انستا": 2, "instagram": 3 },
+    { "فيسبوك": 3, "فيس بوك": 3, "facebook": 3, "صفحة فيسبوك": 3, "بيدج": 2 },
+    { "تيك توك": 3, "تيكتوك": 3, "tiktok": 3 },
+    { "لينكدإن": 3, "لينكدان": 3, "linkedin": 3 },
+    { "مؤثر": 3, "انفلونسر": 3, "influencer": 3 },
+    { "أزمة": 3, "سمعة": 3, "انتقاد": 2, "crisis": 3 },
+    { "بايو": 3, "bio": 3, "وصف الحساب": 2 },
+    { "تفاعل": 2, "انجاجمنت": 3, "engagement": 3, "كومنتات": 2, "تعليقات": 2 }
+
   ],
 
   /* وسوم بكلام الناس لكل برومبت في قسم التصوير */
@@ -35,6 +52,46 @@ window.SEARCH_TERMS = {
     "photo-background-clean": ["بدون خلفية", "بخلفية بيضاء", "تنظيف خلفية", "خلفية منتج", "remove background"],
     "photo-cv-headshot": ["بروفايل", "لينكد ان", "صورة شخصية احترافية", "headshot", "linkedin photo"],
     "photo-event": ["تغطية فعالية", "حفلة", "مؤتمر", "event photo"],
-    "photo-lighting-plan": ["اضاءة", "استوديو", "خطة إضاءة", "lighting setup"]
+    "photo-lighting-plan": ["اضاءة", "استوديو", "خطة إضاءة", "lighting setup"],
+    /* ---- سوشيال ميديا ---- */
+    "social-caption": ["كابشن", "كابشن انستقرام", "كابشن بوست", "كلام بوست", "نص البوست", "caption", "instagram caption"],
+    "social-hooks": ["هوك", "هوكات", "أول جملة", "بداية فيديو", "ريلز", "hook", "reel hook"],
+    "social-hashtags": ["هاشتاج", "هاشتاجات", "هاشتاق", "هاشتاجات انستقرام", "هاشتاجات فيسبوك", "hashtags"],
+    "social-month-plan": ["خطة محتوى", "خطة محتوي شهرية", "جدول محتوى", "كونتنت بلان", "content plan", "content calendar"],
+    "social-carousel": ["كاروسيل", "شرائح", "بوست شرائح", "carousel", "slides"],
+    "social-story-series": ["ستوري", "ستوريز", "ستوري انستقرام", "سلسلة ستوري", "stories"],
+    "social-thread": ["ثريد", "تويتر", "thread", "twitter thread"],
+    "social-replies": ["ردود تعليقات", "رد على كومنت", "الرد على الكومنتات", "replies", "comments"],
+    "social-reply-bank": ["ردود جاهزة", "بنك ردود", "قوالب ردود", "reply templates"],
+    "social-bio": ["بايو", "بايو انستقرام", "وصف الحساب", "bio", "instagram bio"],
+    "social-profile-audit": ["تحسين الحساب", "تدقيق بروفايل", "profile audit"],
+    "social-highlight-plan": ["هايلايتس", "هايلايت انستقرام", "highlights"],
+    "social-pinned-post": ["بوست مثبت", "pinned post"],
+    "social-pinned-comment": ["تعليق مثبت", "pinned comment"],
+    "social-post-checklist": ["قبل النشر", "تشيك ليست", "checklist"],
+    "social-live-plan": ["بث مباشر", "لايف", "live", "livestream"],
+    "social-ugc-brief": ["محتوى من العملاء", "بريف تصوير", "ugc"],
+    "social-influencer-brief": ["مؤثر", "انفلونسر", "influencer brief"],
+    "social-crisis-reply": ["أزمة", "سمعة", "رد على انتقاد", "crisis"],
+    "social-content-pillars": ["أعمدة المحتوى", "استراتيجية محتوى", "content pillars"],
+    "social-idea-bank": ["أفكار بوستات", "أفكار محتوى", "content ideas"],
+    "social-facebook-page-setup": ["صفحة فيسبوك", "تجهيز صفحة", "facebook page"],
+    "social-post-from-photo": ["كابشن صورة", "بوست من صورة", "post from photo"],
+    "social-dm-intro": ["رسالة خاص", "dm", "رسائل خاصة"],
+    "social-dm-followup": ["متابعة عميل", "رسالة متابعة", "follow up dm"],
+    "social-linkedin-post": ["بوست لينكدإن", "linkedin post"],
+    "social-testimonial-post": ["بوست شهادة", "رأي عميل", "testimonial"],
+    "social-giveaway": ["مسابقة", "giveaway", "كونكور"],
+    "social-trend-adapt": ["ترند", "trend"],
+    "social-viral-breakdown": ["بوست فيرال", "viral"],
+    "social-story-polls": ["استطلاع", "poll"],
+    "social-community-post": ["بوست تفاعل", "نقاش"],
+    "social-behind-scenes": ["كواليس", "behind the scenes"],
+    "social-repurpose": ["إعادة استخدام المحتوى", "repurpose"],
+    "social-month-review": ["تحليل أداء", "أرقام الحساب", "analytics"],
+    "social-launch-teaser": ["تشويق", "teaser", "إطلاق"],
+    "social-collab-post": ["تعاون", "collab"],
+    "social-series-format": ["سلسلة", "series"],
+    "social-from-questions": ["أسئلة العملاء", "content from questions"]
   }
 };
