@@ -35,6 +35,8 @@
 
 ## صفحات مفيدة
 - [المكتبة كاملة](https://prompti.pages.dev/)
+- [برومبتات موشن جرافيك](https://prompti.pages.dev/motion/): ١٢ برومبت موشن جاهز للنسخ: تايتلات، لوجو ريفيل، بامبر قناة، تحريك واجهات، ورسوم بيانات.
+- [نص عربي سليم في الفيديو](https://prompti.pages.dev/arabic-text-video/): أربع قواعد للـ RTL ومنع تقطيع الحروف العربية، بأمثلة كود.
 - [مهام جاهزة](https://prompti.pages.dev/tasks/)
 - [أدوات الذكاء الاصطناعي](https://prompti.pages.dev/tools/)
 - [كورسات مجانية](https://prompti.pages.dev/courses/)

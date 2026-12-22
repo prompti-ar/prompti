@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#16130F">
+<title>نص عربي سليم في الفيديو: ٤ قواعد للـ RTL ومنع تقطيع الحروف | برومبتي</title>
+<meta name="description" content="ليه الحروف العربية بتتكسر في فيديوهات الذكاء الاصطناعي، وإزاي تطلع نص عربي سليم: اتجاه RTL، عزل الكلمات اللاتينية والأرقام بـ bdi، منع تقطيع الحروف، وخط عربي محمّل محلي. أمثلة كود جاهزة للنسخ.">
+<meta name="keywords" content="نص عربي في الفيديو, نص عربي سليم, RTL, تقطيع الحروف العربية, bdi, خط عربي فيديو, موشن جرافيك عربي, تايتل عربي">
+<link rel="canonical" href="https://prompti.pages.dev/arabic-text-video/">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="برومبتي">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:url" content="https://prompti.pages.dev/arabic-text-video/">
+<meta property="og:title" content="نص عربي سليم في الفيديو: ٤ قواعد للـ RTL ومنع تقطيع الحروف | برومبتي">
+<meta property="og:description" content="اتجاه RTL، عزل الأرقام والكلمات اللاتينية، منع تقطيع الحروف، وخط عربي محمّل محلي. أربع قواعد وأمثلة كود تطلع نص عربي سليم في أي فيديو.">
+<meta property="og:image" content="https://prompti.pages.dev/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="نص عربي سليم في الفيديو: ٤ قواعد للـ RTL ومنع تقطيع الحروف | برومبتي">
+<meta name="twitter:description" content="اتجاه RTL، عزل الأرقام والكلمات اللاتينية، منع تقطيع الحروف، وخط عربي محمّل محلي. أربع قواعد وأمثلة كود تطلع نص عربي سليم في أي فيديو.">
+<meta name="twitter:image" content="https://prompti.pages.dev/assets/og-image.png">
+<link rel="stylesheet" href="../assets/fonts.css"><link rel="preload" href="../assets/fonts/plex-arabic-arabic-600.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../assets/fonts/playfair-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../assets/fonts/baloo-bhaijaan-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/tokens.css">
+<link rel="stylesheet" href="../assets/styles.css">
+<link rel="stylesheet" href="../assets/pages.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "نص عربي سليم في الفيديو: ٤ قواعد للـ RTL ومنع تقطيع الحروف", "inLanguage": "ar", "url": "https://prompti.pages.dev/arabic-text-video/", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@type": "Organization", "name": "برومبتي"}, "publisher": {"@type": "Organization", "name": "برومبتي", "url": "https://prompti.pages.dev/"}, "mainEntityOfPage": "https://prompti.pages.dev/arabic-text-video/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "ar", "mainEntity": [{"@type": "Question", "name": "ليه الحروف العربية بتتكسر في فيديوهات الذكاء الاصطناعي؟", "acceptedAnswer": {"@type": "Answer", "text": "لأن موديلات الفيديو بترسم الكلام كصورة، مش بتكتبه كنص. الرسم بيخمّن شكل الحرف، فبيوصل الحروف غلط أو يفصلها أو يخترع حرف جديد. الحل إن النص يتكتب كود HTML والمتصفح يشكّله، وبعدها تترندر الصفحة فيديو فريم فريم."}}, {"@type": "Question", "name": "ينفع أكتب نص عربي في برومبت Veo أو Kling؟", "acceptedAnswer": {"@type": "Answer", "text": "ينفع تكتبه، بس النتيجة مش مضمونة، لأن الموديل بيرسم الحروف. لو النص مهم في الفيديو، اعمله بالكود: اكتب التايتل أو الكابشن في HTML، وحط المتغير في طبقة فوق الصورة، وارندر الاتنين مع بعض."}}, {"@type": "Question", "name": "أي خط عربي أستخدم في الفيديو؟", "acceptedAnswer": {"@type": "Answer", "text": "خط سميك وواضح للعناوين زي Cairo أو IBM Plex Sans Arabic، والاتنين مجانيين برخصة OFL. المهم تحمّل الخط من ملف محلي جوه المشروع بـ @font-face، مش من رابط خارجي، عشان الرندر ما يفشلش وما يتغيرش شكله."}}, {"@type": "Question", "name": "إزاي أتأكد إن النص العربي سليم قبل الرندر الكامل؟", "acceptedAnswer": {"@type": "Answer", "text": "ارندر ستيل واحد لكل ثانية، وافتح الصور واحدة واحدة. بص على وصلات الحروف، والياء في آخر الكلمة، والأرقام جوه الجملة، والمسافات حوالين الكلمات اللاتينية. لو فيه حرف متقطع أو رقم اتقلب، صلّحه قبل الرندر الكامل."}}, {"@type": "Question", "name": "عنصر bdi محتاج مكتبة أو CSS؟", "acceptedAnswer": {"@type": "Answer", "text": "لأ. bdi عنصر HTML عادي بيعزل الجزء اللي جواه عن اتجاه الجملة اللي حواليه، وكل المتصفحات بتدعمه من غير أي CSS ولا مكتبة. حطه حوالين أي رقم أو نسبة أو كلمة إنجليزي جوه جملة عربية."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://prompti.pages.dev/"}, {"@type": "ListItem", "position": 2, "name": "نص عربي سليم في الفيديو", "item": "https://prompti.pages.dev/arabic-text-video/"}]}</script>
+</head>
+<body>
+<div class="bg" aria-hidden="true"><span class="bg-glow bg-glow-a"></span><span class="bg-glow bg-glow-b"></span><span class="bg-grid"></span></div>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../" aria-label="الصفحة الرئيسية">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7.5A2.5 2.5 0 0 1 6.5 5h4.2c.8 0 1.6.3 2.2.9l.6.6c.6.6 1.4.9 2.2.9h2.8A2.5 2.5 0 0 1 21 9.9v7.6A2.5 2.5 0 0 1 18.5 20h-12A2.5 2.5 0 0 1 4 17.5v-10Z"/><path d="M8.5 13.5h7M8.5 16h4"/></svg></span>
+      <span class="brand-name">برومبتي</span>
+    </a>
+    <nav class="top-nav" aria-label="أقسام الموقع">
+      <a href="../">المكتبة</a>
+      <a href="../packs/">باكات جاهزة</a>
+      <a href="../tasks/">مهام جاهزة</a>
+      <a href="../tools/">أدوات</a>
+      <a href="../ai-tools/">أدوات الذكاء الاصطناعي</a>
+      <a href="../image-tools/">أدوات الصور</a>
+      <a href="../motion/">موشن جرافيك</a>
+      <a href="../arabic-text-video/" class="is-active" aria-current="page">نص عربي في الفيديو</a>
+      <a href="../instinct/">برومبتات إنستكت</a>
+      <a href="../claude-skills/">مهارات كلود</a><a href="../compare/">مقارنات</a><a href="../agents/">وكلاء وMCP</a>
+      <a href="../youtube/">قناة يوتيوب</a>
+      <a href="../courses/">كورسات مجانية</a>
+      <a href="../content-guide/">دليل المحتوى</a>
+      <a href="../courses/programming-security/">برمجة وأمن</a>
+      <a href="../income/">إزاي تزود دخلك</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap page">
+  <nav class="crumbs" aria-label="مسار التنقل"><a href="../">الرئيسية</a><span>/</span><span>نص عربي سليم في الفيديو</span></nav>
+  <h1 class="page-title">إزاي تطلع نص عربي سليم في الفيديو</h1>
+  <p class="page-lede">أي حد جرّب يحط نص عربي في فيديو ذكاء اصطناعي شاف نفس المنظر: حروف مقطعة، أو الكلمة مقلوبة، أو رقم في نص عربي قافز لمكان غلط. المشكلة مش في اللغة، المشكلة إن الموديل بيرسم الحروف كصورة بدل ما يكتبها كنص. الحل إنك تكتب النص كود، والمتصفح هو اللي يشكّل الحروف. القواعد الأربعة اللي تحت هي كل اللي محتاجه.</p>
+  <div class="facts"><div><span>المشكلة</span><b>موديلات الفيديو بترسم الحروف العربية كصورة، فبتكسر الوصلات والتشكيل</b></div><div><span>الحل</span><b>نص مكتوب HTML، والمتصفح بيشكّله، وبعدها رندر فريم فريم لـ MP4</b></div><div><span>اللي هتكسبه</span><b>حروف موصولة، ترتيب مضبوط، وأرقام في مكانها</b></div><div><span>بيشتغل مع</span><b>HyperFrames، Remotion، Playwright، أو أي رندر HTML</b></div></div>
+
+  <section class="callout">
+    <h2>الخلاصة في أربع سطور</h2>
+    <ul>
+      <li><b>الاتجاه:</b> dir="rtl" على الحاوية، و&lt;bdi dir="ltr"&gt; حوالين أي كلمة إنجليزي أو رقم أو نسبة.</li>
+      <li><b>ممنوع تقطيع الحروف:</b> حرّك الكلمة كاملة أو استخدم ماسك على السطر، مش حرف حرف.</li>
+      <li><b>الياء المصرية:</b> ى بدون نقط في الكلمات اللي بتتكتب كده، وبصيغة واحدة في الفيديو كله.</li>
+      <li><b>رندر ثابت:</b> كل حركة دالة في الوقت، عشوائية seeded، وخط عربي محمّل من ملف محلي.</li>
+    </ul>
+  </section>
+
+  <section class="step"><div class="step-head"><span class="step-num">1</span><h2>الاتجاه: RTL على الحاوية، وbdi حوالين اللاتيني والأرقام</h2></div>
+    <p>لما تحط dir="rtl" على الحاوية، المتصفح بيرتّب الكلمات والجمل من اليمين للشمال. المشكلة إن الأرقام والنسب والكلمات اللاتينية ليها اتجاهها الخاص، وفي جملة عربية المتصفح ساعات بيحطها في مكان غلط أو يقلب ترتيب حاجتين جنب بعض. عنصر bdi بيعزل الجزء اللي جواه ويعالجه لوحده، فبيرجع مكانه الصح جوه الجملة.</p>
+    <p class="pitem-desc">غلط: الجملة من غير اتجاه ولا عزل:</p>
+    <div class="pblock">
+      <div class="pblock-head"><span>HTML</span><button class="copy-btn" type="button">نسخ</button></div>
+      <pre class="pblock-text" dir="ltr">&lt;div class="title"&gt;المشروع خلص 50% في 2026&lt;/div&gt;</pre>
+    </div>
+    <p class="pitem-desc">صح: اتجاه على الحاوية، وعزل حوالين النسبة والسنة:</p>
+    <div class="pblock">
+      <div class="pblock-head"><span>HTML</span><button class="copy-btn" type="button">نسخ</button></div>
+      <pre class="pblock-text" dir="ltr">&lt;div class="title" dir="rtl"&gt;
+  المشروع خلص &lt;bdi dir="ltr"&gt;50%&lt;/bdi&gt; في &lt;bdi dir="ltr"&gt;2026&lt;/bdi&gt;
+&lt;/div&gt;</pre>
+    </div>
+    <p class="step-why">القاعدة العملية: أي رقم، نسبة، سعر، تاريخ، إيميل، أو كلمة إنجليزي جوه جملة عربية، حوالينها bdi. ولو البلوك كله إنجليزي جوه صفحة عربية، حط dir="ltr" على البلوك نفسه.</p>
+  </section>
+
+  <section class="step"><div class="step-head"><span class="step-num">2</span><h2>ممنوع تقطيع الحروف العربية</h2></div>
+    <p>الحروف العربية متوصلة، وشكل الحرف بيتغير حسب مكانه في الكلمة. أول ما تقسّم الكلمة لـ spans حرف حرف عشان تحرّكهم واحد واحد، المتصفح بيشكّل كل حرف لوحده، فبتطلع حروف مقطعة أو الكلمة بتتقري بالمقلوب. دي أشهر غلطة في تايتلات الموشن.</p>
+    <p class="pitem-desc">غلط: كل حرف في عنصر لوحده:</p>
+    <div class="pblock">
+      <div class="pblock-head"><span>HTML</span><button class="copy-btn" type="button">نسخ</button></div>
+      <pre class="pblock-text" dir="ltr">&lt;!-- متعملش كده --&gt;
+&lt;span&gt;ط&lt;/span&gt;&lt;span&gt;ا&lt;/span&gt;&lt;span&gt;ب&lt;/span&gt;&lt;span&gt;و&lt;/span&gt;&lt;span&gt;ر&lt;/span&gt;</pre>
+    </div>
+    <p class="pitem-desc">صح: الكلمة كاملة في عنصر واحد، والحركة على الكلمة:</p>
+    <div class="pblock">
+      <div class="pblock-head"><span>HTML</span><button class="copy-btn" type="button">نسخ</button></div>
+      <pre class="pblock-text" dir="ltr">&lt;div class="line" dir="rtl"&gt;
+  &lt;span class="word"&gt;الحكاية&lt;/span&gt;
+  &lt;span class="word"&gt;بتبدأ&lt;/span&gt;
+&lt;/div&gt;
+
+&lt;style&gt;
+  .line{display:flex;gap:28px;direction:rtl}
+  .word{display:inline-block;will-change:transform,opacity}
+&lt;/style&gt;</pre>
+    </div>
+    <p class="pitem-desc">ولو عايز إحساس الكتابة حرف حرف من غير تقطيع، استخدم ماسك على السطر كله:</p>
+    <div class="pblock">
+      <div class="pblock-head"><span>JS: ماسك على السطر مش على الحرف</span><button class="copy-btn" type="button">نسخ</button></div>
+      <pre class="pblock-text" dir="ltr">// p من 0 لـ 1
+line.style.clipPath = "inset(0 " + (100 - p * 100) + "% 0 0)";</pre>
+    </div>
+    <p class="step-why">الحركة المسموحة على الكلمة: transform، opacity، clip-path، filter. الحركة الممنوعة: تغيير letter-spacing بحيث تفصل الحروف، أو تحريك حرف جوه الكلمة، أو تركيب كل حرف في عنصر مطلق.</p>
+  </section>
+
+  <section class="step"><div class="step-head"><span class="step-num">3</span><h2>الياء المصرية بدون نقط، وصيغة واحدة في الفيديو كله</h2></div>
+    <p>في المصري في كلمات بتتكتب بالياء من غير نقط في آخرها (ى)، زي «على» و«إلى» و«دنيا» و«مستشفى». المشكلة إن الموديل ساعات بيبدّل ى بـ ي في نفس الجملة، أو العكس، وده في تايتل كبير بيبان كغلطة إملائية مش تفصيلة.</p>
+    <p class="step-why">الحل بسيط: اكتب النص في ملف نصي عادي الأول، راجعه سطر سطر، وبعدها حطه في الكود. واختار صيغة واحدة للكلمة وامشي عليها في الفيديو كله: نفس الكلمة بنفس الرسم في التايتل والكريدتس والكابشن.</p>
+  </section>
+
+  <section class="step"><div class="step-head"><span class="step-num">4</span><h2>رندر ثابت: تايم لاين، عشوائية seeded، وخط محمّل محلي</h2></div>
+    <p>عشان الفيديو يطلع زي ما شفته بالظبط، كل حاجة لازم تكون محسوبة من الوقت، مش من أحداث. الحركة بتتكتب دالة في t، والمتصفح بيتنادى عليها في كل فريم.</p>
+    <div class="pblock">
+      <div class="pblock-head"><span>JS: الحركة دالة في الوقت</span><button class="copy-btn" type="button">نسخ</button></div>
+      <pre class="pblock-text" dir="ltr">// ممنوع CSS transitions و setInterval و Math.random
+window.seek = function (t) {
+  words.forEach(function (w, i) {
+    var p = Math.min(1, Math.max(0, (t - i * 0.12) / 0.6));
+    var e = 1 - Math.pow(1 - p, 3);           // ease-out
+    w.style.opacity = e;
+    w.style.transform = "translateY(" + (1 - e) * 40 + "px)";
+  });
+};
+
+// عشوائية seeded: نفس النتيجة في كل رندر
+function mulberry32(a) {
+  return function () {
+    a |= 0; a = a + 0x6D2B79F5 | 0;
+    var t = Math.imul(a ^ a >>> 15, 1 | a);
+    t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t;
+    return ((t ^ t >>> 14) >>> 0) / 4294967296;
+  };
+}</pre>
+    </div>
+    <p class="pitem-desc">والخط: ملف woff2 جوه المشروع، مش رابط من الإنترنت. لو الرندر مالقاش الخط، المتصفح بيستخدم خط تاني والنتيجة بتتغير من مرة لمرة.</p>
+    <div class="pblock">
+      <div class="pblock-head"><span>CSS: خط عربي محلي</span><button class="copy-btn" type="button">نسخ</button></div>
+      <pre class="pblock-text" dir="ltr">@font-face{
+  font-family:"Cairo";
+  src:url("./fonts/cairo-700.woff2") format("woff2");
+  font-weight:700;
+  font-display:block;   /* متستناش خط بديل */
+}
+.title{font-family:"Cairo",sans-serif;font-weight:700}</pre>
+    </div>
+  </section>
+
+  <section class="callout">
+    <h2>مثال كامل يشتغل: صفحة HTML فيها تايتل عربي سليم</h2>
+    <p style="margin:0 0 12px;color:var(--muted);font-size:14px;line-height:1.9">احفظه ملف .html جنبه مجلد fonts فيه خط Cairo، وافتحه في المتصفح. بعدها نادي seek(t) من اللي بيحرّك الفريمات (Playwright أو HyperFrames).</p>
+    <div class="pblock">
+      <div class="pblock-head"><span>title.html</span><button class="copy-btn" type="button">نسخ</button></div>
+      <pre class="pblock-text" dir="ltr">&lt;!doctype html&gt;
+&lt;html lang="ar" dir="rtl"&gt;
+&lt;head&gt;
+&lt;meta charset="utf-8"&gt;
+&lt;style&gt;
+  @font-face{
+    font-family:"Cairo";
+    src:url("./fonts/cairo-700.woff2") format("woff2");
+    font-weight:700;font-display:block;
+  }
+  html,body{margin:0;background:#0A0A0A;overflow:hidden}
+  .stage{width:1920px;height:1080px;display:flex;align-items:center;justify-content:center}
+  .line{display:flex;gap:32px;direction:rtl;
+        font-family:"Cairo",sans-serif;font-weight:700;
+        font-size:150px;color:#F5F5F5}
+  .word{display:inline-block;will-change:transform,opacity}
+&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;div class="stage"&gt;
+  &lt;div class="line" dir="rtl"&gt;
+    &lt;span class="word"&gt;الحكاية&lt;/span&gt;
+    &lt;span class="word"&gt;بتبدأ&lt;/span&gt;
+    &lt;span class="word"&gt;&lt;bdi dir="ltr"&gt;07:40&lt;/bdi&gt;&lt;/span&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+&lt;script&gt;
+  var words = document.querySelectorAll(".word");
+  window.seek = function (t) {
+    words.forEach(function (w, i) {
+      var p = Math.min(1, Math.max(0, (t - i * 0.12) / 0.6));
+      var e = 1 - Math.pow(1 - p, 3);
+      w.style.opacity = e;
+      w.style.transform = "translateY(" + (1 - e) * 40 + "px)";
+    });
+  };
+&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+    </div>
+  </section>
+
+  <section class="callout">
+    <h2>قايمة تحقق قبل الرندر</h2>
+    <ul>
+      <li>الحاوية عليها dir="rtl"، وكل رقم أو نسبة أو كلمة لاتينية حوالينها bdi.</li>
+      <li>مفيش span لكل حرف، ولا letter-spacing سالب بيفصل الحروف.</li>
+      <li>الكلمات اللي فيها ى مكتوبة بصيغة واحدة في كل الصفحات.</li>
+      <li>الخط من ملف محلي، والـ font-display مضبوط، ومفيش طلب شبكة وقت الرندر.</li>
+      <li>مفيش CSS animation ولا setInterval؛ كل حركة بتتحسب من t.</li>
+      <li>العشوائية seeded، ومفيش Math.random في الكود.</li>
+      <li>رندرت ستيل لكل ثانية وبصّيت على وصلات الحروف بنفسك.</li>
+      <li>جرّبت ٥ ثواني الأول قبل الرندر الكامل.</li>
+    </ul>
+  </section>
+
+  <section class="callout">
+    <h2>أخطاء شائعة</h2>
+    <ul>
+      <li><b>تحريك كل حرف لوحده.</b> أشهر سبب للحروف المقطعة، والحل حركة على مستوى الكلمة.</li>
+      <li><b>الاعتماد على خط النظام.</b> لو الخط مش محمّل جوه المشروع، الرندر بيطلع بخط مختلف على جهاز تاني.</li>
+      <li><b>أرقام من غير عزل.</b> النسبة أو التاريخ بيتقلبوا أو يقفزوا لمكان غلط في الجملة العربية.</li>
+      <li><b>حركة مربوطة بالأحداث.</b> transitions وsetInterval بتخلي كل رندر مختلف، والمونتاج بيبوظ.</li>
+      <li><b>نص طويل في تايتل.</b> لو محتاج جملة كاملة، اكسرها سطرين وحد أقصى ٧ كلمات في السطر.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>أسئلة شائعة</h2>
+    <dl class="faq">
+      <dt>ليه الحروف العربية بتتكسر في فيديوهات الذكاء الاصطناعي؟</dt>
+      <dd>لأن موديلات الفيديو بترسم الكلام كصورة، مش بتكتبه كنص. الرسم بيخمّن شكل الحرف، فبيوصل الحروف غلط أو يفصلها أو يخترع حرف جديد. الحل إن النص يتكتب كود HTML والمتصفح يشكّله، وبعدها تترندر الصفحة فيديو فريم فريم.</dd>
+      <dt>ينفع أكتب نص عربي في برومبت Veo أو Kling؟</dt>
+      <dd>ينفع تكتبه، بس النتيجة مش مضمونة، لأن الموديل بيرسم الحروف. لو النص مهم في الفيديو، اعمله بالكود: اكتب التايتل أو الكابشن في HTML، وحط المتغير في طبقة فوق الصورة، وارندر الاتنين مع بعض.</dd>
+      <dt>أي خط عربي أستخدم في الفيديو؟</dt>
+      <dd>خط سميك وواضح للعناوين زي Cairo أو IBM Plex Sans Arabic، والاتنين مجانيين برخصة OFL. المهم تحمّل الخط من ملف محلي جوه المشروع بـ @font-face، مش من رابط خارجي، عشان الرندر ما يفشلش وما يتغيرش شكله.</dd>
+      <dt>إزاي أتأكد إن النص العربي سليم قبل الرندر الكامل؟</dt>
+      <dd>ارندر ستيل واحد لكل ثانية، وافتح الصور واحدة واحدة. بص على وصلات الحروف، والياء في آخر الكلمة، والأرقام جوه الجملة، والمسافات حوالين الكلمات اللاتينية. لو فيه حرف متقطع أو رقم اتقلب، صلّحه قبل الرندر الكامل.</dd>
+      <dt>عنصر bdi محتاج مكتبة أو CSS؟</dt>
+      <dd>لأ. bdi عنصر HTML عادي بيعزل الجزء اللي جواه عن اتجاه الجملة اللي حواليه، وكل المتصفحات بتدعمه من غير أي CSS ولا مكتبة. حطه حوالين أي رقم أو نسبة أو كلمة إنجليزي جوه جملة عربية.</dd>
+    </dl>
+  </section>
+
+  <p class="see-also see-also-block">جاهز تطبق؟ <a href="../motion/">١٢ برومبت موشن جرافيك جاهز للنسخ</a></p>
+  <p class="see-also see-also-block">محتاج برومبتات فيديو وسكربتات؟ <a href="../prompts/video/">برومبتات فيديو: سكربتات وقوائم لقطات</a></p>
+  <p class="updated">آخر تحديث: ٢٣ ديسمبر ٢٠٢٦</p>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <span class="footer-brand">برومبتي</span>
+    <span class="footer-note">برومبتات عربية مجانية للنسخ</span>
+    <span class="footer-links">
+      <a class="footer-link" href="https://t.me/prompti_ar" target="_blank" rel="noopener">قناة تليجرام</a>
+      <a class="footer-link" href="https://t.me/prompti_ar_bot" target="_blank" rel="noopener">بوت تليجرام</a>
+      <a class="footer-link" href="../motion/">موشن جرافيك</a>
+      <a class="footer-link" href="../arabic-text-video/">نص عربي في الفيديو</a>
+      <a class="footer-link" href="../instinct/">برومبتات إنستكت</a>
+      <a class="footer-link" href="../youtube/">قناة يوتيوب</a>
+      <a class="footer-link" href="../income/">إزاي تزود دخلك</a>
+      <a class="footer-link" href="../privacy/">سياسة الخصوصية</a>
+      <a class="footer-link" href="../terms/">شروط الاستخدام</a>
+    </span>
+  </div>
+  <div class="wrap footer-legal"><p class="footer-copy">© 2026 برومبتي — جميع الحقوق محفوظة. المحتوى ممنوع نقله أو إعادة نشره بدون إذن.</p></div>
+</footer>
+<script src="../assets/pages.js" defer></script>
+</body>
+</html>
