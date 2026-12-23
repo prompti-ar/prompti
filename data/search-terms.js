@@ -36,7 +36,20 @@ window.SEARCH_TERMS = {
     { "مؤثر": 3, "انفلونسر": 3, "influencer": 3 },
     { "أزمة": 3, "سمعة": 3, "انتقاد": 2, "crisis": 3 },
     { "بايو": 3, "bio": 3, "وصف الحساب": 2 },
-    { "تفاعل": 2, "انجاجمنت": 3, "engagement": 3, "كومنتات": 2, "تعليقات": 2 }
+    { "تفاعل": 2, "انجاجمنت": 3, "engagement": 3, "كومنتات": 2, "تعليقات": 2 },
+
+    /* ---- خدمة عملاء: كلام الناس اللي بتدور بيه على رد جاهز (مضافة ٢٣ ديسمبر ٢٠٢٦) ---- */
+    { "خدمة عملاء": 3, "خدمه العملاء": 3, "خدمة العملاء": 3, "customer service": 3 },
+    { "شكوى": 3, "شكوي": 3, "شكاوى": 3, "بيشتكي": 2, "زعلان": 2, "complaint": 3 },
+    { "استرجاع": 3, "استرجاع فلوس": 3, "ارجاع": 2, "ريفاند": 3, "refund": 3, "return": 2 },
+    { "استبدال": 3, "تبديل": 2, "exchange": 2 },
+    { "عميل غضبان": 3, "عميل زعلان": 3, "عميل متعصب": 2, "angry customer": 3 },
+    { "رد على تقييم": 3, "تقييم جوجل": 3, "ريفيو": 3, "google review": 3, "review reply": 3 },
+    { "ردود جاهزة": 3, "قوالب ردود": 3, "canned replies": 3, "reply templates": 3 },
+    { "أوردر متأخر": 3, "الشحن اتأخر": 3, "late order": 3, "delivery delay": 3 },
+    { "ضمان": 2, "بره الضمان": 3, "warranty": 3 },
+    { "واتساب": 2, "رد واتساب": 3, "whatsapp reply": 3 },
+    { "تسليم حالة": 3, "تسليم وردية": 3, "shift handover": 3, "handover": 3 }
 
   ],
 
@@ -92,6 +105,19 @@ window.SEARCH_TERMS = {
     "social-launch-teaser": ["تشويق", "teaser", "إطلاق"],
     "social-collab-post": ["تعاون", "collab"],
     "social-series-format": ["سلسلة", "series"],
-    "social-from-questions": ["أسئلة العملاء", "content from questions"]
+    "social-from-questions": ["أسئلة العملاء", "content from questions"],
+    /* ---- خدمة عملاء ---- */
+    "support-public-complaint": ["رد على شكوى", "شكوى على فيسبوك", "عميل بيشتكي", "رد على بوست", "سمعة", "public complaint", "complaint reply"],
+    "support-chatbot-script": ["شات بوت", "ردود بوت", "أسئلة المتجر", "بوت واتساب", "chatbot", "faq bot"],
+    "support-refund-request": ["استرجاع فلوس", "طلب استرجاع", "ريفاند", "سياسة الاسترجاع", "استبدال", "refund request", "return request"],
+    "support-late-order": ["أوردر متأخر", "الشحن اتأخر", "اعتذار للعميل", "تعويض عميل", "late delivery", "delay apology"],
+    "support-defective-product": ["منتج فيه عيب", "منتج باظ", "استبدال منتج", "شكوى جودة", "defective product", "replacement"],
+    "support-review-reply": ["رد على تقييم", "تقييم جوجل", "ريفيو", "جوجل ماب", "تقييم سلبي", "review reply", "google review"],
+    "support-whatsapp-faq": ["ردود واتساب", "ردود جاهزة", "أسئلة متكررة", "قوالب ردود", "whatsapp replies", "faq answers"],
+    "support-angry-call": ["عميل غضبان", "مكالمة شكوى", "سكربت مكالمة", "تهدئة عميل", "angry customer", "call script"],
+    "support-warranty-out": ["ضمان", "بره الضمان", "رفض طلب", "قول لأ للعميل", "warranty expired", "refuse politely"],
+    "support-rewrite-reply": ["إعادة صياغة رد", "رد جاف", "نبرة الرد", "رد محترف", "rewrite reply", "tone"],
+    "support-complaints-digest": ["تحليل شكاوى", "شكاوى الشهر", "السبب الجذري", "تقرير خدمة عملاء", "complaints report", "root cause"],
+    "support-handover": ["تسليم حالة", "تسليم وردية", "ملخص عميل", "case handover", "shift handover"]
   }
 };
