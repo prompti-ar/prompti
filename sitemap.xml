@@ -138,6 +138,16 @@
   <url><loc>https://prompti.pages.dev/prompts/data/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/data/data-excel-formula</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/data/data-clean-before-analysis</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://prompti.pages.dev/prompts/data/data-pivot-table</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://prompti.pages.dev/prompts/data/data-kpi-dashboard</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://prompti.pages.dev/prompts/data/data-chart-choice</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://prompti.pages.dev/prompts/data/data-survey-analysis</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://prompti.pages.dev/prompts/data/data-sql-query</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://prompti.pages.dev/prompts/data/data-storytelling</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://prompti.pages.dev/prompts/data/data-monthly-sales-report</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://prompti.pages.dev/prompts/data/data-sheets-automation</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://prompti.pages.dev/prompts/data/data-forecast-simple</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://prompti.pages.dev/prompts/data/data-messy-list-to-table</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/ops/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/ops/ops-written-procedure</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/ops/ops-pre-delivery-check</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
