@@ -39,6 +39,21 @@
 <link rel="stylesheet" href="assets/premium.css">
 <link rel="stylesheet" href="assets/subscribe.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://prompti.pages.dev/#website", "name": "برومبتي", "alternateName": ["Prompti", "prompti-ar"], "url": "https://prompti.pages.dev/", "inLanguage": "ar", "description": "مكتبة 611 برومبت عربي جاهز للنسخ في 26 قسم لشات جي بي تي وكلود وجيميني: تصوير، فيديو، كتابة، تسويق، تصميم، برمجة، شغل ودراسة. مجاني بدون تسجيل ولا اشتراك.", "publisher": {"@id": "https://prompti.pages.dev/#org"}}, {"@type": "Organization", "@id": "https://prompti.pages.dev/#org", "name": "برومبتي", "alternateName": ["Prompti", "prompti-ar"], "url": "https://prompti.pages.dev/", "sameAs": ["https://github.com/prompti-ar"]}]}</script>
+<style>
+/* زرار البرومبت العكسي في الهيرو */
+.reverse-cta{display:flex;align-items:center;gap:12px;margin-top:12px;padding:13px 15px;border-radius:12px;
+  background:linear-gradient(180deg,#E8D9A8,#C9A227);color:#16130F;text-decoration:none;
+  box-shadow:0 18px 40px -30px rgba(201,162,39,.95);border:1px solid rgba(22,19,15,.25)}
+.reverse-cta:hover{filter:brightness(1.06)}
+.reverse-cta:focus-visible{outline:2px solid #EDE4D3;outline-offset:3px}
+.reverse-cta-ico{flex:0 0 auto;display:inline-flex;width:34px;height:34px;align-items:center;justify-content:center;border-radius:10px;background:rgba(22,19,15,.12)}
+.reverse-cta-ico svg{width:19px;height:19px}
+.reverse-cta-copy{display:flex;flex-direction:column;line-height:1.45;min-width:0}
+.reverse-cta-copy strong{font-size:14.5px;font-weight:700}
+.reverse-cta-copy small{font-size:12.5px;opacity:.82}
+.reverse-cta-go{margin-inline-start:auto;background:#16130F;color:#E8D9A8;border-radius:999px;padding:8px 14px;font-size:12.5px;font-weight:700;white-space:nowrap}
+@media(max-width:520px){.reverse-cta{padding:11px 12px;gap:9px}.reverse-cta-copy strong{font-size:13.5px}.reverse-cta-copy small{font-size:11.5px}.reverse-cta-go{padding:7px 11px;font-size:11.5px}}
+</style>
 </head>
 <body>
 <div class="bg" aria-hidden="true">
@@ -147,6 +162,14 @@
         <input id="searchInput" type="search" autocomplete="off" placeholder="ابحث: لوجو، إعلان، ريل، إيميل…" aria-label="ابحث في البرومبتات">
         <label class="search-go" for="searchInput">ابحث</label>
       </div>
+      <a class="reverse-cta" href="reverse/" aria-label="اعرف البرومبت العكسي — ارفع صورة وخد البرومبت">
+        <span class="reverse-cta-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="8.5" cy="9.5" r="1.6"/><path d="M21 15l-4.5-4.5L7 20"/></svg></span>
+        <span class="reverse-cta-copy">
+          <strong>اعرف البرومبت العكسي</strong>
+          <small>ارفع أي صورة، وخد البرومبت اللي يعمل زيها. مجاني.</small>
+        </span>
+        <span class="reverse-cta-go">جرّبه</span>
+      </a>
       <div class="tg-cta">
         <div class="tg-text">
           <p class="tg-title">برومبت جديد كل يوم على تليجرام</p>
