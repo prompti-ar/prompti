@@ -87,3 +87,4 @@
 - `cdp-shot.mjs` — سكرين شوت ديسكتوب وموبايل.
 
 بيشتغلوا بـ Chrome في وضع headless، من غير أي مكتبات خارجية: `node build/test-ui.mjs`.
+https://prompti.pages.dev
