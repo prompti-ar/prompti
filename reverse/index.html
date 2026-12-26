@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>اعرف البرومبت العكسي · برومبتي</title>
+<meta name="description" content="ارفع صورة، والموقع يرجّعلك برومبت إنجليزي يوصفها، تقدر تستخدمه في أي مولّد صور. مجاني.">
+<link rel="stylesheet" href="/assets/fonts.css">
+<style>
+  :root{
+    --bg:#16130F; --card:#1F1A14; --line:#2A241B; --txt:#EDE4D3; --dim:#A79D8C;
+    --gold:#C9A227; --gold-soft:#E8D9A8; --err:#E2836A;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--txt);line-height:1.8;font-family:"Segoe UI",Tahoma,system-ui,sans-serif}
+  .wrap{max-width:720px;margin:0 auto;padding:18px 18px 56px}
+  .top{display:flex;justify-content:space-between;align-items:center;font-size:.85rem;margin-bottom:14px}
+  .top a{color:var(--gold-soft);text-decoration:none}
+  header{text-align:center;margin:8px 0 22px}
+  h1{font-size:1.5rem;margin:0 0 8px;color:var(--gold-soft)}
+  header p{color:var(--dim);margin:0;font-size:.95rem}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:14px}
+  .drop{border:2px dashed var(--line);border-radius:12px;padding:24px 14px;text-align:center;cursor:pointer}
+  .drop:hover{border-color:var(--gold)}
+  .drop strong{display:block;margin-bottom:6px}
+  .drop span{color:var(--dim);font-size:.85rem}
+  input[type=file]{display:none}
+  #preview{display:none;max-width:100%;border-radius:10px;margin-top:14px;max-height:260px}
+  button{font-family:inherit;font-size:1rem;border:0;border-radius:10px;padding:14px 18px;cursor:pointer;width:100%;font-weight:700}
+  #go{background:var(--gold);color:#16130F;margin-top:14px}
+  #go:disabled{background:#2A241B;color:#6b6355;cursor:not-allowed}
+  #copy{background:var(--gold-soft);color:#16130F;margin-top:12px;display:none}
+  .terms{font-size:.86rem;color:var(--dim)}
+  .terms summary{cursor:pointer;color:var(--txt);font-weight:700;margin-bottom:8px}
+  .terms ul{padding-inline-start:18px;margin:8px 0}
+  .terms li{margin-bottom:6px}
+  .agree{display:flex;gap:10px;align-items:flex-start;margin-top:12px;font-size:.9rem;color:var(--txt)}
+  .agree input{margin-top:7px;width:18px;height:18px;accent-color:var(--gold)}
+  #out{display:none;white-space:pre-wrap;background:#120F0B;border:1px solid var(--line);border-radius:10px;padding:14px;font-family:ui-monospace,Consolas,monospace;font-size:.92rem;direction:ltr;text-align:left;color:var(--gold-soft)}
+  .msg{border-radius:10px;padding:12px 14px;font-size:.92rem;margin-top:12px;display:none}
+  .msg.err{display:block;background:#2A1A14;border:1px solid #4A2A1F;color:#F0BBA8}
+  .msg.info{display:block;background:#1B1810;border:1px solid #3A3222;color:var(--gold-soft)}
+  .hint{font-size:.82rem;color:var(--dim);margin-top:10px}
+  .badge{display:inline-block;background:#1B1810;border:1px solid var(--line);border-radius:999px;padding:4px 10px;font-size:.78rem;color:var(--dim);margin:0 4px 6px 0}
+  footer{text-align:center;color:var(--dim);font-size:.82rem;margin-top:24px}
+  a{color:var(--gold-soft)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a href="/">→ رجوع لبرومبتي</a>
+    <span class="badge">مجاني</span>
+  </div>
+
+  <header>
+    <h1>اعرف البرومبت العكسي</h1>
+    <p>ارفع صورة، وهنرجّعلك برومبت إنجليزي يوصفها. انسخه وحطه في أي مولّد صور.</p>
+  </header>
+
+  <div class="card">
+    <div class="drop" id="drop">
+      <strong>اضغط واختار صورة</strong>
+      <span>JPG أو PNG أو WebP · بنصغّرها قبل التحليل</span>
+    </div>
+    <input type="file" id="file" accept="image/png,image/jpeg,image/webp">
+    <img id="preview" alt="الصورة اللي اخترتها">
+    <button id="go" disabled>حوّل الصورة لبرومبت</button>
+    <div class="hint">٣ محاولات في اليوم للزائر · الخدمة مجانية بحد يومي</div>
+    <div class="msg" id="msg"></div>
+  </div>
+
+  <div class="card">
+    <details class="terms">
+      <summary>شروط الاستخدام (اقرأها قبل ما ترفع)</summary>
+      <ul>
+        <li>ممنوع ترفع صورة فيها وش أو جسم حد حقيقي، لا ليك ولا لحد تاني. الأداة دي للصور العامة والتصميمات والمناظر، مش للناس.</li>
+        <li>ممنوع ترفع شغل فنان تاني وتستخدم الناتج كأنه شغلك.</li>
+        <li>ممنوع صور أطفال، ولا صور فيها عنف أو محتوى مسيء أو جنسي.</li>
+        <li>الصورة بتتحلل لحظياً وبس: مش بنخزنها، ومش بنستخدمها في تدريب أي موديل، وبتتمسح بمجرد ما النتيجة تظهر.</li>
+        <li>الناتج تقريب تقديري، مش البرومبت الأصلي اللي عمل الصورة. ممكن ينقصه تفاصيل، وممكن يزوّد تفاصيل مش موجودة.</li>
+        <li>المسؤولية عليك انت في طريقة استخدامك للناتج وفي أي صورة تعملها بيه.</li>
+        <li>الخدمة مجانية وليها حد يومي. لما يخلص بنقولك تعالى بكرة، ومش بنخزن طلبك.</li>
+        <li>إحنا بنقدر نوقف الخدمة أو نعدلها في أي وقت، ولو خالفت الشروط بنوقف استخدامك.</li>
+      </ul>
+      <label class="agree"><input type="checkbox" id="agree"> <span>قريت الشروط وموافق عليها، والصورة اللي هرفعها مش فيها حد حقيقي ومش شغل فنان تاني.</span></label>
+    </details>
+  </div>
+
+  <div class="card" id="resultCard" style="display:none">
+    <strong>البرومبت:</strong>
+    <div id="out"></div>
+    <button id="copy">انسخ البرومبت</button>
+    <div class="hint">ده وصف قريب من الصورة، مش نسخة منها. جرّبه، وبعدين عدّل عليه.</div>
+  </div>
+
+  <footer>
+    <span class="badge">مفيش تخزين للصور</span><span class="badge">تحليل لحظي</span><span class="badge">مفيش تسجيل</span>
+    <div style="margin-top:12px"><a href="https://prompti.pages.dev/">prompti.pages.dev</a></div>
+  </footer>
+</div>
+
+<script>
+const API = "https://prompti-reverse.ahmedelshamy14.workers.dev/api/reverse";
+const MAX_SIDE = 1024;
+const Q = 0.85;
+const el = (id) => document.getElementById(id);
+let dataUrl = null;
+
+function showMsg(text, kind){
+  const m = el("msg");
+  m.className = "msg " + kind;
+  m.textContent = text;
+}
+function clearMsg(){ el("msg").className = "msg"; el("msg").textContent = ""; }
+function refreshGo(){ el("go").disabled = !(dataUrl && el("agree").checked); }
+
+el("drop").addEventListener("click", () => el("file").click());
+el("agree").addEventListener("change", refreshGo);
+
+el("file").addEventListener("change", (e) => {
+  const f = e.target.files && e.target.files[0];
+  if (!f) return;
+  clearMsg();
+  if (!/^image\/(png|jpe?g|webp)$/.test(f.type)) {
+    showMsg("الملف ده مش صورة مدعومة. جرّب JPG أو PNG أو WebP.", "err");
+    return;
+  }
+  const reader = new FileReader();
+  reader.onload = () => {
+    const img = new Image();
+    img.onload = () => {
+      const scale = Math.min(1, MAX_SIDE / Math.max(img.width, img.height));
+      const w = Math.round(img.width * scale), h = Math.round(img.height * scale);
+      const c = document.createElement("canvas");
+      c.width = w; c.height = h;
+      const ctx = c.getContext("2d");
+      ctx.drawImage(img, 0, 0, w, h);
+      dataUrl = c.toDataURL("image/jpeg", Q);
+      el("preview").src = dataUrl;
+      el("preview").style.display = "block";
+      refreshGo();
+    };
+    img.onerror = () => showMsg("مش قادرين نقرا الصورة دي. جرّب صورة تانية.", "err");
+    img.src = reader.result;
+  };
+  reader.readAsDataURL(f);
+});
+
+el("go").addEventListener("click", async () => {
+  if (!dataUrl) return;
+  el("go").disabled = true;
+  el("go").textContent = "بنجهّز البرومبت...";
+  clearMsg();
+  el("resultCard").style.display = "none";
+  try {
+    const res = await fetch(API, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ image: dataUrl })
+    });
+    const data = await res.json().catch(() => ({}));
+    if (!res.ok) {
+      showMsg(data.message || "حصلت مشكلة. جرّب تاني بعد شوية.", "err");
+    } else {
+      el("out").textContent = data.prompt;
+      el("resultCard").style.display = "block";
+      if (typeof data.remaining_visitor === "number") {
+        showMsg("فاضلك " + data.remaining_visitor + " محاولات النهاردة.", "info");
+      }
+      el("resultCard").scrollIntoView({behavior:"smooth", block:"center"});
+    }
+  } catch (err) {
+    showMsg("النت مش واصل. اتأكد من الاتصال وجرّب تاني.", "err");
+  } finally {
+    el("go").textContent = "حوّل الصورة لبرومبت";
+    refreshGo();
+  }
+});
+
+el("copy").addEventListener("click", async () => {
+  const txt = el("out").textContent;
+  try {
+    await navigator.clipboard.writeText(txt);
+    el("copy").textContent = "اتنسخ ✓";
+    setTimeout(() => (el("copy").textContent = "انسخ البرومبت"), 1800);
+  } catch (e) {
+    const r = document.createRange();
+    r.selectNodeContents(el("out"));
+    const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+    showMsg("حدد النص وانسخه باليد.", "info");
+  }
+});
+</script>
+</body>
+</html>
