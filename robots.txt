@@ -3,3 +3,4 @@ Allow: /
 Disallow: /reviews-admin/
 
 Sitemap: https://prompti.pages.dev/sitemap.xml
+Sitemap: https://prompti.pages.dev/sitemap-full.xml
