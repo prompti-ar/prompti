@@ -168,7 +168,12 @@ el("go").addEventListener("click", async () => {
       el("copy").style.display = "block";
       el("resultCard").style.display = "block";
       if (typeof data.remaining_visitor === "number") {
-        showMsg("فاضلك " + data.remaining_visitor + " محاولات النهاردة.", "info");
+        const n = data.remaining_visitor;
+        const t = n === 0 ? "دي كانت آخر محاولة النهاردة."
+          : n === 1 ? "فاضلك محاولة واحدة النهاردة."
+          : n === 2 ? "فاضلك محاولتين النهاردة."
+          : "فاضلك " + n + " محاولات النهاردة.";
+        showMsg(t, "info");
       }
       el("resultCard").scrollIntoView({behavior:"smooth", block:"center"});
     }
