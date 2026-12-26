@@ -36,6 +36,7 @@
     "data/s-ops.js",
     "data/s-ecommerce.js",
     "data/s-realestate.js",
+    "data/s-music.js",
     "data/search-terms.js"];
   var started = false;
 
