@@ -201,3 +201,71 @@
   js.defer = true;
   document.head.appendChild(js);
 })();
+
+/* ============================================================
+   «جرّبه» — يفتح شات جي بي تي أو كلود بالبرومبت جاهز في المحادثة،
+   وجيميني بينسخ البرومبت ويفتح المحادثة (جيميني مبيقراش البرومبت من اللينك).
+   ============================================================ */
+(function tryIt() {
+  "use strict";
+  var pres = document.querySelectorAll(".pblock-text");
+  if (pres.length !== 2) return;
+  var arPre = document.querySelector('.pblock-text:not([dir="ltr"])');
+  var block = document.querySelector(".pblock");
+  if (!arPre || !block || !block.parentNode) return;
+  if (document.querySelector(".tryrow")) return;
+
+  var row = document.createElement("div");
+  row.className = "tryrow";
+  row.innerHTML = '<span class="tryrow-label">جرّبه من هنا:</span>' +
+    '<button class="try-btn" type="button" data-engine="chatgpt">شات جي بي تي</button>' +
+    '<button class="try-btn" type="button" data-engine="claude">كلود</button>' +
+    '<button class="try-btn" type="button" data-engine="gemini">جيميني</button>';
+  var note = document.createElement("p");
+  note.className = "try-note";
+  note.textContent = "البرومبت بيتفتح جاهز في المحادثة — راجعه واضغط إرسال. جيميني بيتنسخ لك البرومبت وتلزقه.";
+  block.parentNode.insertBefore(row, block.nextSibling);
+  row.parentNode.insertBefore(note, row.nextSibling);
+
+  function currentText() {
+    return (arPre.textContent || "").trim();
+  }
+
+  function copyText(text) {
+    if (navigator.clipboard && window.isSecureContext) {
+      return navigator.clipboard.writeText(text).catch(function () { legacy(text); });
+    }
+    legacy(text);
+    return Promise.resolve();
+  }
+  function legacy(text) {
+    var ta = document.createElement("textarea");
+    ta.value = text;
+    ta.setAttribute("readonly", "");
+    ta.style.position = "fixed";
+    ta.style.top = "-1000px";
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand("copy"); } catch (e) {}
+    document.body.removeChild(ta);
+  }
+
+  row.addEventListener("click", function (e) {
+    var btn = e.target.closest(".try-btn");
+    if (!btn) return;
+    var text = currentText();
+    if (!text) return;
+    var engine = btn.getAttribute("data-engine");
+    if (engine === "gemini") {
+      copyText(text);
+      btn.textContent = "اتنسخ — الصقه في جيميني";
+      setTimeout(function () { btn.textContent = "جيميني"; }, 2600);
+      window.open("https://gemini.google.com/app", "_blank", "noopener");
+      return;
+    }
+    var url = engine === "claude"
+      ? "https://claude.ai/new?q=" + encodeURIComponent(text)
+      : "https://chatgpt.com/?q=" + encodeURIComponent(text);
+    window.open(url, "_blank", "noopener");
+  });
+})();

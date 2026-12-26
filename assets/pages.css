@@ -275,3 +275,23 @@
 /* سطر روابط المقالات تحت صفحات الأقسام */
 .related-links{margin:16px 0 0;text-align:center;font-size:13px;color:var(--muted)}
 .related-links a{color:var(--text);text-decoration:underline;text-underline-offset:3px}
+
+/* ---- قائمة الخانات المتغيرة في صفحة البرومبت ---- */
+.varlist{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.varlist li{
+  background:rgba(237,228,211,.05);border:1px solid var(--line);
+  border-radius:var(--prompti-radius-xs);padding:6px 12px;font-size:13px;color:var(--muted);
+}
+.varlist b{font-weight:500;color:var(--text)}
+
+/* ---- صف «جرّبه» تحت البرومبت ---- */
+.tryrow{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:12px 0 2px}
+.tryrow-label{font-size:12px;color:var(--dim)}
+.try-btn{
+  appearance:none;cursor:pointer;font:inherit;font-size:12px;font-weight:600;
+  color:var(--text);background:rgba(237,228,211,.06);border:1px solid var(--line-strong);
+  border-radius:var(--prompti-radius-xs);padding:6px 12px;transition:background .15s ease,transform .12s ease;
+}
+.try-btn:hover{background:rgba(237,228,211,.12)}
+.try-btn:active{transform:translateY(1px)}
+.try-note{font-size:11.5px;color:var(--dim);margin:6px 0 0}

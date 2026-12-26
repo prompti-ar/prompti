@@ -89,6 +89,21 @@
     });
   });
 
+  /* ---------- نوايا المهام: جملة كاملة تتحول لاستعلام مفهوم ---------- */
+  var INTENTS = ((TERMS && TERMS.intents) || []).map(function (it) {
+    return { p: (it.p || []).map(norm), q: it.q || "" };
+  });
+  function applyIntents(q) {
+    var n = norm(q);
+    if (!n) return q;
+    for (var i = 0; i < INTENTS.length; i++) {
+      for (var j = 0; j < INTENTS[i].p.length; j++) {
+        if (INTENTS[i].p[j] && n.indexOf(INTENTS[i].p[j]) !== -1) return INTENTS[i].q;
+      }
+    }
+    return q;
+  }
+
   var STOP = {};
   ["في", "على", "من", "الى", "مع", "عن", "او", "و", "هو", "هي", "ده", "دي", "اللي"].forEach(function (w) { STOP[norm(w)] = 1; });
 
@@ -204,6 +219,7 @@
       '<div class="row-body">' +
         "<h3>" + esc(p.title_ar) + "</h3>" +
         '<p class="desc">' + esc(p.desc_ar) + "</p>" +
+        '<a class="card-page" href="/prompts/' + p.section + "/" + p.id + '.html">صفحة البرومبت كاملة</a>' +
         '<div class="prompt">' +
           '<pre class="prompt-text p-ar" dir="rtl">' + esc(p.ar) + "</pre>" +
           '<pre class="prompt-text p-en" dir="ltr" hidden>' + esc(p.en) + "</pre>" +
@@ -547,7 +563,7 @@
   }
 
   function render() {
-    var rawTokens = norm(state.q).split(/\s+/).filter(Boolean);
+    var rawTokens = norm(applyIntents(state.q)).split(/\s+/).filter(Boolean);
     var tokens = rawTokens.filter(function (t) { return !STOP[t]; });
     if (!tokens.length) tokens = rawTokens;
     var exact = [], near = [];
@@ -557,6 +573,9 @@
       var total = 0, all = true;
       for (var t = 0; t < tokens.length; t++) {
         var hit = promptScore(index[i], tokens[t]);
+        if (!hit && tokens[t].indexOf("ال") === 0 && tokens[t].length > 4) {
+          hit = promptScore(index[i], tokens[t].slice(2));
+        }
         if (!hit) all = false;
         total += hit;
       }
