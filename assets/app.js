@@ -219,7 +219,7 @@
       '<div class="row-body">' +
         "<h3>" + esc(p.title_ar) + "</h3>" +
         '<p class="desc">' + esc(p.desc_ar) + "</p>" +
-        '<a class="card-page" href="/prompts/' + p.section + "/" + p.id + '.html">صفحة البرومبت كاملة</a>' +
+        '<a class="card-page" href="/prompts/' + p.section + "/" + p.id + '">صفحة البرومبت كاملة</a>' +
         '<div class="prompt">' +
           '<pre class="prompt-text p-ar" dir="rtl">' + esc(p.ar) + "</pre>" +
           '<pre class="prompt-text p-en" dir="ltr" hidden>' + esc(p.en) + "</pre>" +
