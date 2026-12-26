@@ -164,6 +164,8 @@ el("go").addEventListener("click", async () => {
       showMsg(data.message || "حصلت مشكلة. جرّب تاني بعد شوية.", "err");
     } else {
       el("out").textContent = data.prompt;
+      el("out").style.display = "block";
+      el("copy").style.display = "block";
       el("resultCard").style.display = "block";
       if (typeof data.remaining_visitor === "number") {
         showMsg("فاضلك " + data.remaining_visitor + " محاولات النهاردة.", "info");
