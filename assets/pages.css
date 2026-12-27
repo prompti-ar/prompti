@@ -19,6 +19,7 @@
 }
 .facts span{display:block;font-size:11.5px;color:var(--dim);margin-bottom:6px}
 .facts b{font-weight:500;font-size:14px;line-height:1.8;color:var(--text)}
+.facts a{color:var(--text);text-decoration:underline;text-underline-offset:3px}
 .inline-list{margin:0;padding-inline-start:18px}
 .inline-list li{margin:2px 0}
 
@@ -118,6 +119,9 @@
   margin:0 0 6px;font-size:18.5px;font-weight:600;letter-spacing:-.2px;
   display:flex;gap:10px;align-items:baseline;color:var(--text);
 }
+.pitem h2 a{color:inherit;text-decoration:none}
+.pitem h2 a:hover{text-decoration:underline;text-underline-offset:3px}
+.pitem-more a{color:var(--text)}
 .pitem-n{font-family:var(--font-num),'Apple Color Emoji','Segoe UI Emoji','Noto Color Emoji','Noto Emoji';font-size:13px;color:var(--text);font-weight:500;flex:0 0 auto;letter-spacing:.5px}
 .pitem-desc{margin:0 0 12px;color:var(--muted);font-size:14px;line-height:1.9}
 .pen{margin-top:10px}
