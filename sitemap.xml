@@ -278,11 +278,8 @@
   <url><loc>https://prompti.pages.dev/prompts/career/career-rejection</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/career/career-search-plan</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/career/career-networking-dm</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/career/career-star-stories</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/career/career-questions-to-ask</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/career/career-offer-compare</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/career/career-promotion-case</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/career/career-ats-check</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/career/career-relocate</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/career/career-freelance</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/career/career-side-project</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -292,7 +289,6 @@
   <url><loc>https://prompti.pages.dev/prompts/career/career-personal-brand</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/career/career-employment-contract</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/career/career-linkedin-headline</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/career/career-cv-summary</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/career/career-weakness</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/career/career-thankyou</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/career/career-offer-reply</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -376,20 +372,7 @@
   <url><loc>https://prompti.pages.dev/prompts/commerce/commerce-apartment-listing</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/commerce/commerce-installment-plan</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/commerce/commerce-whatsapp-broadcast</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/data/data-excel-formula</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/data/data-clean-before-analysis</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/data/data-pivot-table</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/data/data-kpi-dashboard</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/data/data-chart-choice</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/data/data-survey-analysis</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/data/data-sql-query</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/data/data-storytelling</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/data/data-monthly-sales-report</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/data/data-sheets-automation</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/data/data-forecast-simple</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/data/data-messy-list-to-table</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/design/design-brand-direction</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/design/design-logo</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/design/design-social-post</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/design/design-critique</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/design/design-mini-system</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -402,7 +385,6 @@
   <url><loc>https://prompti.pages.dev/prompts/design/design-handoff</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/design/design-palette</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/design/design-type-scale</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/design/design-poster</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/design/design-menu</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/design/design-packaging</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/design/design-business-card</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -425,24 +407,12 @@
   <url><loc>https://prompti.pages.dev/prompts/design/design-chart-style</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/design/design-print-checklist</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/design/design-wedding-card</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/ecommerce/ecommerce-product-description</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/ecommerce/ecommerce-product-image-prompt</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/finance/finance-simple-model</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/finance/finance-cash-flow-risk</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/finance/finance-product-cost-pricing</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/health/health-doctor-visit</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/health/health-lab-results</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/health/health-meds-schedule</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/health/health-symptom-log</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/health/health-report-summary</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/health/health-insurance-claim</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/health/health-appointment-request</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/health/health-food-plan</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/health/health-caregiver-plan</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/health/health-second-opinion</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/hr/hr-cv-screening</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/hr/hr-offer-letter</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/hr/hr-reference-check</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/image-edit/image-edit-depth-of-field</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/image-edit/image-edit-lens-blur</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/image-edit/image-edit-background-replace</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -493,12 +463,6 @@
   <url><loc>https://prompti.pages.dev/prompts/image-edit/image-edit-youtube-thumbnail</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/image-edit/image-edit-mood-portrait</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/image-edit/image-edit-cinematic-selfie</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/legal/legal-contract-risk-review</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/legal/legal-simple-nda</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/legal/legal-freelance-agreement</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/marketing/mkt-campaign-plan</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/marketing/mkt-ad-copy</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/marketing/mkt-landing-page</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/marketing/mkt-launch-sequence</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/marketing/mkt-agency-brief</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/marketing/mkt-competitor</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -515,7 +479,6 @@
   <url><loc>https://prompti.pages.dev/prompts/marketing/mkt-welcome-sequence</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/marketing/mkt-cold-call-script</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/marketing/mkt-pricing-page</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/marketing/mkt-objections</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/marketing/mkt-referral</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/marketing/mkt-local-ads</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/marketing/mkt-webinar-invite</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -541,8 +504,6 @@
   <url><loc>https://prompti.pages.dev/prompts/marketing/mkt-google-business</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/marketing/mkt-price-increase</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/marketing/mkt-ramadan-campaign</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/ops/ops-written-procedure</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/ops/ops-pre-delivery-check</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/photo/photo-3d-background</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/photo/photo-beach-scene</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/photo/photo-desert-scene</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -551,8 +512,6 @@
   <url><loc>https://prompti.pages.dev/prompts/photo/photo-cartoon-style</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/photo/photo-watermark</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/photo/photo-car-listing</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/photo/photo-product-studio</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/photo/photo-retouch</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/photo/photo-prompt-builder</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/photo/photo-store-batch</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/photo/photo-portrait-character</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -563,14 +522,9 @@
   <url><loc>https://prompti.pages.dev/prompts/photo/photo-multi-format</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/photo/photo-alt-text</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/photo/photo-style-transfer</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/photo/photo-id-photo</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/photo/photo-cv-headshot</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/photo/photo-document-scan</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/photo/photo-interior-fix</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/photo/photo-jewelry-macro</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/photo/photo-clothing-flatlay</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/photo/photo-restore-old</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/photo/photo-print-ready</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/photo/photo-color-series</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/photo/photo-burst-pick</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/photo/photo-reverse-prompt</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -586,17 +540,6 @@
   <url><loc>https://prompti.pages.dev/prompts/photo/photo-event</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/photo/photo-moodboard</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/photo/photo-crop-social</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/photo/photo-upscale</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/realestate/realestate-compare-units</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/realestate/realestate-viewing-checklist</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/sales/sales-cold-outreach</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/sales/sales-quote-that-holds</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/sales/sales-price-objection</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/sales/sales-quiet-lead-followup</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/seo/seo-buying-keywords</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/seo/seo-content-brief</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/seo/seo-onpage-audit</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/seo/seo-local-business</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/social/social-month-plan</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/social/social-hooks</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/social/social-caption</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -650,8 +593,6 @@
   <url><loc>https://prompti.pages.dev/prompts/study/study-lesson-presentation</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/study/study-concept-map</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/study/study-gap-analysis</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/study/study-study-guide</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/study/study-book-summary</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/study/study-essay-feedback</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/study/study-notes-method</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/study/study-research-question</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -673,42 +614,12 @@
   <url><loc>https://prompti.pages.dev/prompts/study/study-teach-back</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/study/study-exam-day</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/study/study-thanaweya-plan</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/support/support-public-complaint</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/support/support-chatbot-script</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/support/support-refund-request</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/support/support-late-order</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/support/support-defective-product</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/support/support-review-reply</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/support/support-whatsapp-faq</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/support/support-angry-call</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/support/support-warranty-out</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/support/support-rewrite-reply</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/support/support-complaints-digest</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/support/support-handover</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/teaching/teaching-lesson-plan</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/teaching/teaching-exam-and-key</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/teaching/teaching-project-based-lesson</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/teaching/teaching-explain-simply</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/teaching/teaching-question-bank</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/teaching/teaching-grading-feedback</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/teaching/teaching-term-plan</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/teaching/teaching-parent-message</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/teaching/teaching-struggling-students</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/teaching/teaching-class-activity</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/teaching/teaching-slides-outline</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/teaching/teaching-study-guide</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/travel/travel-itinerary</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/travel/travel-packing</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/travel/travel-budget</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/travel/travel-visa-docs</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/travel/travel-hotel-questions</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/travel/travel-family-kids</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/travel/travel-backup-plan</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/travel/travel-local-food</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/travel/travel-cancel-request</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/travel/travel-first-day</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/video/video-reel-script</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/video/video-ai-shotlist</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/video/video-cut-long</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/video/video-youtube-outline</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/video/video-ad-15s</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -719,8 +630,6 @@
   <url><loc>https://prompti.pages.dev/prompts/video/video-world-scene</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/video/video-product-shotlist</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/video/video-course-lesson</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/video/video-ugc-ad</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/video/video-hook-variants</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/video/video-broll-list</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/video/video-srt-clean</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/video/video-chapters</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -739,7 +648,6 @@
   <url><loc>https://prompti.pages.dev/prompts/video/video-vertical-crop</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/video/video-shorts-series</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/video/video-faq-video</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/video/video-60s-product</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/video/video-translate-subs</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/video/video-live-replay</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/video/video-script-fix</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
