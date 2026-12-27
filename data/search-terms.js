@@ -61,8 +61,19 @@ window.SEARCH_TERMS = {
     { "أوردر متأخر": 3, "الشحن اتأخر": 3, "late order": 3, "delivery delay": 3 },
     { "ضمان": 2, "بره الضمان": 3, "warranty": 3 },
     { "واتساب": 2, "رد واتساب": 3, "whatsapp reply": 3 },
-    { "تسليم حالة": 3, "تسليم وردية": 3, "shift handover": 3, "handover": 3 }
+    { "تسليم حالة": 3, "تسليم وردية": 3, "shift handover": 3, "handover": 3 },
 
+    /* ---- فيديو: كلام الناس اللي بتدوّر بيه على برومبت فيديو (مضافة ٢٧ ديسمبر ٢٠٢٦) ---- */
+    { "فيديو": 3, "فيديوهات": 3, "مقطع": 2, "فيديو قصير": 3, "video": 3, "برومبت فيديو": 3, "برومبتات فيديو": 3, "video prompt": 3 },
+    { "تحويل صورة لفيديو": 3, "صورة لفيديو": 3, "تحريك صورة": 3, "صورة متحركة": 3, "image to video": 3, "animate photo": 3 },
+    { "حركة كاميرا": 3, "حركة الكاميرا": 3, "سينمائي": 3, "لقطة سينمائية": 3, "camera move": 3, "cinematic": 3 },
+    { "افاتار": 3, "أفاتار": 3, "شخصية بتتكلم": 3, "ليپ سينك": 3, "شخصية تتكلم": 3, "talking avatar": 3, "talking head": 3, "lip sync": 3 },
+    { "قبل وبعد": 3, "before after": 3, "قبل و بعد": 3, "تحول": 2, "transformation": 3 },
+    { "360": 3, "دوران": 3, "دوران منتج": 3, "فيديو منتج": 3, "product video": 3, "360 spin": 3 },
+    { "كرتون": 3, "كرتون اطفال": 3, "رسوم متحركة": 3, "قصة اطفال": 3, "cartoon": 3, "kids video": 3 },
+    { "تحريك لوجو": 3, "انيميشن لوجو": 3, "لوجو متحرك": 3, "logo animation": 3, "logo intro": 3 },
+    { "فيديو تدريب": 3, "تدريب موظفين": 3, "شرح داخلي": 3, "onboarding video": 3, "training video": 3 },
+    { "فيو": 3, "veo": 3, "كلينج": 3, "kling": 3, "رانواي": 3, "runway": 3, "سورا": 3, "sora": 3 },
   ],
 
   /* وسوم بكلام الناس لكل برومبت في قسم التصوير */
@@ -143,7 +154,16 @@ window.SEARCH_TERMS = {
     "support-warranty-out": ["ضمان", "بره الضمان", "رفض طلب", "قول لأ للعميل", "warranty expired", "refuse politely"],
     "support-rewrite-reply": ["إعادة صياغة رد", "رد جاف", "نبرة الرد", "رد محترف", "rewrite reply", "tone"],
     "support-complaints-digest": ["تحليل شكاوى", "شكاوى الشهر", "السبب الجذري", "تقرير خدمة عملاء", "complaints report", "root cause"],
-    "support-handover": ["تسليم حالة", "تسليم وردية", "ملخص عميل", "case handover", "shift handover"]
+    "support-handover": ["تسليم حالة", "تسليم وردية", "ملخص عميل", "case handover", "shift handover"],
+    /* ---- فيديو (٢٧ ديسمبر ٢٠٢٦) ---- */
+    "video-image-to-video": ["تحويل صورة لفيديو", "تحريك صورة", "صورة لفيديو", "image to video", "animate photo"],
+    "video-camera-move": ["حركة كاميرا", "سينمائي", "لقطة سينمائية", "camera move", "cinematic"],
+    "video-talking-avatar": ["افاتار", "شخصية بتتكلم", "ليپ سينك", "talking avatar", "lip sync"],
+    "video-before-after": ["قبل وبعد", "تحول", "before after", "transformation"],
+    "video-product-360": ["فيديو منتج", "360", "دوران منتج", "product video", "360 spin"],
+    "video-kids-cartoon": ["كرتون اطفال", "رسوم متحركة", "قصة اطفال", "kids cartoon", "cartoon video"],
+    "video-logo-animation": ["تحريك لوجو", "انيميشن لوجو", "لوجو متحرك", "logo animation", "logo intro"],
+    "video-training-video": ["فيديو تدريب", "شرح موظفين", "تدريب موظفين", "training video", "onboarding video"],
   }
 };
 

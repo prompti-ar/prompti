@@ -969,3 +969,198 @@ window.PROMPTS.push({
   ar: "صمّم خطة دخل واقعية لقناتي على يوتيوب، من غير اعتماد كامل على الإعلانات. النيش [النيش]، عدد المشتركين [العدد الحالي]، متوسط المشاهدات الشهرية [المشاهدات]، الجمهور [وصف الجمهور]، مكان إقامتي [البلد]، ومهاراتي أو منتجاتي وخدماتي الممكنة [التفاصيل]. قيّم مصادر الدخل المناسبة: الرعايات، والتسويق بالعمولة، والمنتجات الرقمية، والخدمات، والعضويات. لكل مصدر اشرح شروط الأهلية الحالية التي تنطبق على بلدي بالرجوع لمصدر رسمي وتاريخ التحقق، وافصل بين شروط يوتيوب وشروط الطرف الثالث، وهل يمكن البدء فيه قبل الانضمام لبرنامج شركاء يوتيوب، وما يلزم تجهيزه وخطوات الوصول للشركاء المحتملين. اعمل سيناريوهات دخل متحفظة بافتراضات واضحة، واذكر إيه اللي مش معروف أو محتاج بيانات إضافية. ممنوع ضمان أرباح أو اختراع أرقام، وما تتواصلش مع أي شريك نيابة عني.",
   en: "YouTube niche: [NICHE]. Current subscribers: [NUMBER]. Average monthly views: [VIEWS]. Audience: [AUDIENCE DESCRIPTION]. My country of residence: [COUNTRY]. Skills, products, or services I could offer: [DETAILS]. Design a realistic income plan for my channel that does not rely entirely on ads. Assess suitable sources: sponsorships, affiliate marketing, digital products, services, and memberships. For each source, explain current eligibility requirements that apply in my country using an official source and verification date, distinguish YouTube requirements from third-party terms, whether it can start before joining the YouTube Partner Program, what I need to prepare, and practical steps for reaching potential partners. Give conservative income scenarios with clear assumptions and state what is unknown or needs more data. Do not guarantee earnings or invent numbers, and do not contact any partner on my behalf."
 });
+
+window.PROMPTS.push(
+{
+  "id": "video-image-to-video",
+  "section": "video",
+  "title_ar": "تحويل صورة لفيديو",
+  "title_en": "Image to video",
+  "desc_ar": "يحوّل صورة ثابتة لمقطع 5 ثواني بحركة واحدة واضحة، من غير ما يغيّر شكل اللي في الصورة.",
+  "desc_en": "Turns a still photo into a five-second clip with one clear motion, without changing what is in the frame.",
+  "tags_ar": [
+    "صورة لفيديو",
+    "تحريك صورة",
+    "فيو",
+    "كلينج",
+    "فيديو قصير"
+  ],
+  "tags_en": [
+    "image to video",
+    "animate photo",
+    "veo",
+    "kling",
+    "short clip"
+  ],
+  "ar": "عندي صورة [وصف الصورة في سطر: مين أو إيه اللي فيها، والمكان، والإضاءة، وزاوية الكادر].\nاكتب برومبت فيديو مدته [5] ثواني يحوّل الصورة دي لحركة طبيعية.\nالتفاصيل:\n1. ابدأ بوصف الصورة زي ما هي، عشان الموديل يلتزم بالكادر الموجود.\n2. حدد حركة واحدة بس: [الحركة: الشخص يبص للكاميرا / البخار يطلع / الكاميرا تقرب ببطء].\n3. الحركة تكون بطيئة وناعمة، تبدأ من أول فريم وتكمل لآخر فريم.\n4. ممنوع أي تغيير في الوش أو الهدوم أو شكل المنتج، ونفس الإضاءة ونفس الخلفية.\n5. حدد المدة (5 ثواني)، وإيقاع الحركة (ناعم)، وثبات الكادر (كاميرا ثابتة أو حركة خفيفة).\nمثال: صورة كوباية قهوة على ترابيزة خشب + «البخار يطلع لفوق بهدوء والكاميرا تقرب سنتيمترات بسيطة».\nممنوع: حركة سريعة تخرج العنصر من الكادر، أو إضافة عناصر جديدة، أو تحريك الوش بشكل يغيّر الملامح.",
+  "en": "I have a photo of [ONE-LINE DESCRIPTION: who or what is in it, the place, the light, and the framing].\nWrite a [5]-second video prompt that turns this photo into natural motion.\nDetails:\n1. Open with a description of the photo as it is, so the model stays inside the existing frame.\n2. Ask for one motion only: [MOTION: the person looks at the camera / steam rises / the camera pushes in slowly].\n3. Keep the motion slow and smooth, starting on the first frame and continuing to the last.\n4. Do not change the face, the clothes or the product shape; keep the same light and the same background.\n5. State the duration (5 seconds), the pace (gentle), and camera stability (locked off or a slight move).\nExample: a coffee cup on a wooden table + \"steam rises calmly and the camera pushes in a few centimetres\".\nForbidden: fast motion that pushes the subject out of frame, added objects, or a face move that changes the features."
+},
+{
+  "id": "video-camera-move",
+  "section": "video",
+  "title_ar": "حركة كاميرا سينمائية",
+  "title_en": "Cinematic camera move",
+  "desc_ar": "يكتب وصف حركة كاميرا واحد بالمسافة والاتجاه والمدة، بدل كلمة «سينمائي» اللي مش بتقول للموديل حاجة.",
+  "desc_en": "Writes one camera move with distance, direction and duration instead of the word cinematic, which tells a model nothing.",
+  "tags_ar": [
+    "حركة كاميرا",
+    "سينمائي",
+    "لقطة",
+    "كاميرا",
+    "فيديو"
+  ],
+  "tags_en": [
+    "camera move",
+    "cinematic",
+    "shot",
+    "camera",
+    "video"
+  ],
+  "ar": "عايز لقطة فيديو فيها [وصف المشهد].\nاكتب لي وصف حركة كاميرا واحد دقيق.\nالتفاصيل:\n1. اختار نوع الحركة من دول: [دخل بطيء / خروج بطيء / بان أفقي / تيلت لفوق / دوران حول العنصر / هاند هيلد / كاميرا ثابتة].\n2. اكتب الحركة بالمسافة والاتجاه والمدة: «الكاميرا تقرب [متر] ناحية [العنصر] على مدى [5] ثواني».\n3. حدد العدسة: [زاوية واسعة / 50mm / 85mm]، وقل تأثيرها على الإحساس في سطر.\n4. إيقاع الحركة: تبدأ هادية وتثبت في آخر ثانية، من غير اهتزاز عشوائي.\n5. اقفل الكادر: العنصر الأساسي يفضل في نفس المكان من الفريم طول الحركة.\nمثال: «دخل بطيء ناحية وش الشخص من مسافة متر على 5 ثواني، عدسة 50mm، الكاميرا على ترايبود».\nممنوع: أكتر من حركة في نفس اللقطة، أو حركة كاميرا مع تحريك العنصر في نفس الوقت.",
+  "en": "I want a video shot of [SCENE DESCRIPTION].\nWrite one precise camera move for it.\nDetails:\n1. Pick the move: [slow push in / slow pull out / horizontal pan / tilt up / orbit around the subject / handheld / locked off].\n2. Write it with distance, direction and duration: \"the camera pushes in [ONE METRE] toward [SUBJECT] over [5] seconds\".\n3. State the lens: [wide / 50mm / 85mm] and one line on how it changes the feel.\n4. Pace it: starts gentle and settles in the last second, with no random shake.\n5. Lock the frame: the main subject stays in the same place in frame for the whole move.\nExample: \"a slow push toward the face from one metre over 5 seconds, 50mm lens, camera on a tripod\".\nForbidden: more than one move in a single shot, or a camera move and subject movement at the same time."
+},
+{
+  "id": "video-talking-avatar",
+  "section": "video",
+  "title_ar": "أفاتار بيتكلم",
+  "title_en": "Talking avatar",
+  "desc_ar": "برومبت لشخصية بتقول النص بصوت طبيعي، بحركة شفايف متظبطة وتعبير وش مش مبالغ فيه.",
+  "desc_en": "A prompt for a character delivering your script with synced lips and a face that does not overact.",
+  "tags_ar": [
+    "أفاتار",
+    "شخصية بتتكلم",
+    "ليپ سينك",
+    "تعليق صوتي",
+    "فيديو"
+  ],
+  "tags_en": [
+    "avatar",
+    "talking head",
+    "lip sync",
+    "voiceover",
+    "video"
+  ],
+  "ar": "عايز فيديو لشخصية [الوصف: راجل أو ست، السن، اللبس، الخلفية] بتقول النص ده: [النص].\nاكتب برومبت لتحريك الشخصية وهي بتتكلم.\nالتفاصيل:\n1. وصف ثابت للشخصية في أول سطر: الملامح، اللبس، مكان الكادر، الإضاءة.\n2. اطلب إن الشفايف تتحرك مع الصوت بالظبط، من غير تأخير ولا تسريع.\n3. تعبير الوش طبيعي: رمشة عين كل [3] ثواني، حركة راس بسيطة، حركة إيد واحدة بالكتير.\n4. الكادر: [نص الجسم / من الصدر لفوق]، والعينين في مستوى الكاميرا.\n5. الصوت: [صوت راجل أو ست، لهجة مصرية، سرعة هادية]، ومن غير موسيقى في الخلفية.\nمثال: «ست بتتكلم في كادر من الصدر لفوق، خلفية مكتب مشوشة، إضاءة ناعمة من الشمال».\nممنوع: حركة شفايف مش متظبطة مع الصوت، أو تعبير مبالغ فيه، أو تغيير ملامح الشخصية بين اللقطات.",
+  "en": "I want a video of a character [DESCRIPTION: man or woman, age, outfit, background] saying this script: [SCRIPT].\nWrite the prompt that animates the character speaking.\nDetails:\n1. Fix the character in the first line: features, outfit, framing, lighting.\n2. Ask for lips that follow the audio exactly, with no lag and no speed-up.\n3. Keep the face natural: a blink every [3] seconds, a slight head move, at most one hand gesture.\n4. Framing: [half body / chest up], eyes level with the camera.\n5. Voice: [male or female, Egyptian dialect, calm pace], no background music.\nExample: \"a woman speaking in a chest-up frame, blurred office background, soft light from the left\".\nForbidden: lips out of sync with the audio, overacting, or the character's features changing between shots."
+},
+{
+  "id": "video-before-after",
+  "section": "video",
+  "title_ar": "فيديو قبل وبعد",
+  "title_en": "Before and after video",
+  "desc_ar": "يخطط تحوّل من حالة لحالة بنفس الكادر والنور، عشان الفرق يبان من غير مونتاج مضروب.",
+  "desc_en": "Plans a transformation from one state to another in the same frame and light, so the difference reads without cheap editing tricks.",
+  "tags_ar": [
+    "قبل وبعد",
+    "تحول",
+    "فيديو خدمة",
+    "إعلان",
+    "مقارنة"
+  ],
+  "tags_en": [
+    "before and after",
+    "transformation",
+    "service video",
+    "ad",
+    "comparison"
+  ],
+  "ar": "عايز فيديو قبل وبعد لـ[الخدمة أو التغيير].\nاكتب لي خطة الفيديو والبرومبت.\nالتفاصيل:\n1. حدد الحالة الأولى (قبل) والحالة التانية (بعد) في سطرين واضحين.\n2. نفس الكادر ونفس الزاوية ونفس الإضاءة في الاتنين، والفرق في الحالة بس.\n3. الانتقال: [قطع مباشر / انتقال ناعم بنفس الحركة / سحب بالإيد على الشاشة].\n4. المدة الكلية [8] ثواني: 3 قبل، 1 انتقال، 4 بعد.\n5. النص على الشاشة: سطر واحد قبل وسطر واحد بعد، أقل من 5 كلمات لكل واحد.\nمثال: «غرفة قبل الترتيب وبعد الترتيب من نفس الركن، إضاءة النهار من نفس الشباك».\nممنوع: تغيير الزاوية أو الإضاءة بين اللقطتين، أو تحسين صورة «قبل» عشان الفرق يبان أكبر.",
+  "en": "I want a before-and-after video for [SERVICE OR CHANGE].\nWrite the plan and the prompt.\nDetails:\n1. Define state one (before) and state two (after) in two clear lines.\n2. Same frame, same angle, same light in both; the only difference is the state.\n3. Transition: [hard cut / smooth match move / hand swipe across the screen].\n4. Total length [8] seconds: 3 before, 1 transition, 4 after.\n5. On-screen text: one line before and one line after, under five words each.\nExample: \"a room before tidying and after tidying from the same corner, daylight from the same window\".\nForbidden: changing angle or light between the two shots, or polishing the before shot so the difference looks bigger."
+},
+{
+  "id": "video-product-360",
+  "section": "video",
+  "title_ar": "فيديو منتج 360",
+  "title_en": "360 product video",
+  "desc_ar": "دوران كامل للمنتج بخلفية ونور ثابتين، مناسب للمتاجر والإعلانات.",
+  "desc_en": "A full product spin with fixed background and light, made for stores and ads.",
+  "tags_ar": [
+    "منتج",
+    "360",
+    "دوران",
+    "متجر",
+    "إعلان منتج"
+  ],
+  "tags_en": [
+    "product",
+    "360",
+    "spin",
+    "store",
+    "product ad"
+  ],
+  "ar": "عايز فيديو دوران 360 درجة لمنتج [اسم المنتج ووصفه].\nاكتب البرومبت.\nالتفاصيل:\n1. وصف المنتج بالتفاصيل المهمة: الشكل، اللون، المادة، وأي كتابة عليه.\n2. المنتج في نص الكادر، والكاميرا في مستواه، والخلفية [بيضاء / رمادي فاتح / سطح خشب].\n3. الحركة: دوران كامل 360 درجة في [8] ثواني، بسرعة ثابتة من غير تسريع ولا وقفة.\n4. النور ثابت طول الدوران، من غير انعكاس قوي يخفي التفاصيل، وظل خفيف تحت المنتج.\n5. الكادر ثابت، والمنتج مايخرجش من الفريم ولا يتغير حجمه.\nمثال: «ساعة بإيد جلد بني، خلفية رمادي فاتح، دوران كامل في 8 ثواني».\nممنوع: تغيير شكل المنتج أو الكتابة عليه أثناء الدوران، أو انعكاس يغطي نص اللوجو.",
+  "en": "I want a 360-degree spin video of [PRODUCT NAME AND DESCRIPTION].\nWrite the prompt.\nDetails:\n1. Describe the product with what matters: shape, colour, material, any text on it.\n2. Product centred, camera at its level, background [white / light grey / wooden surface].\n3. Motion: a full 360 in [8] seconds at a constant speed, no acceleration and no pause.\n4. Light stays constant through the spin, with no hot reflection hiding detail, and a soft shadow underneath.\n5. Locked frame: the product never leaves the frame and never changes size.\nExample: \"a watch with a brown leather strap, light grey background, a full spin in 8 seconds\".\nForbidden: the product shape or printed text changing mid-spin, or a reflection covering the logo text."
+},
+{
+  "id": "video-kids-cartoon",
+  "section": "video",
+  "title_ar": "فيديو كرتون للأطفال",
+  "title_en": "Kids cartoon video",
+  "desc_ar": "قصة قصيرة لطفل بأسلوب كرتوني هادي، بمشاهد قصيرة وحوار بسيط ومعلومة في الآخر.",
+  "desc_en": "A short story for a child in a calm cartoon style, with short scenes, simple dialogue and one takeaway.",
+  "tags_ar": [
+    "كرتون",
+    "أطفال",
+    "قصة",
+    "فيديو تعليمي",
+    "رسوم متحركة"
+  ],
+  "tags_en": [
+    "cartoon",
+    "kids",
+    "story",
+    "educational video",
+    "animation"
+  ],
+  "ar": "عايز فيديو كرتون للأطفال مدته [60] ثانية عن [الموضوع أو القيمة: المشاركة / النضافة / الصدق]، للسن [3-6].\nالتفاصيل:\n1. قصة في 5 مشاهد بالكتير، كل مشهد [8] ثواني، وفيه حركة واحدة واضحة.\n2. شخصية طفل واحدة + شخصية مساعدة (ماما أو صاحب)، شكلهم بسيط ولطيف ومش مخيف.\n3. حوار قصير جدًا: جملة أو جملتين لكل مشهد، بكلام سهل وواضح.\n4. الألوان دافية والحركة هادية، ومن غير مطاردات ولا أصوات عالية.\n5. آخر مشهد: المعلومة اللي عايزين الطفل يفتكرها في جملة واحدة.\n6. اطلع مع القصة: وصف كل مشهد كبرومبت للصورة أو الفيديو، والنص اللي يتقال في كل مشهد.\nمثال: «طفل بيساعد أخوه الصغير يلمّ اللعب، 5 مشاهد، أوضة ألوانها دافية».\nممنوع: مشاهد مخيفة، أو حركة سريعة، أو كلام صعب على السن ده.",
+  "en": "I want a [60]-second cartoon video for children about [TOPIC OR VALUE: sharing / hygiene / honesty] for ages [3-6].\nDetails:\n1. A story in no more than five scenes, [8] seconds each, with one clear action per scene.\n2. One child character plus a helper (a parent or a friend); simple, friendly, not scary.\n3. Very short dialogue: one or two lines per scene, in plain easy words.\n4. Warm colours, calm motion, no chases and no loud sounds.\n5. Final scene: the one thing the child should remember, in a single sentence.\n6. Also output: a prompt describing each scene for image or video generation, and the line spoken in each.\nExample: \"a child helping a younger sibling tidy the toys, five scenes, warm-coloured bedroom\".\nForbidden: frightening scenes, fast motion, or words too hard for the age."
+},
+{
+  "id": "video-logo-animation",
+  "section": "video",
+  "title_ar": "تحريك اللوجو",
+  "title_en": "Logo animation",
+  "desc_ar": "حركة قصيرة للوجو في أول الفيديو أو آخره، بمسافة ومدة مضبوطة، من غير تغيير تصميمه.",
+  "desc_en": "A short logo move for the start or end of a video, with set distance and timing, without altering the design.",
+  "tags_ar": [
+    "لوجو",
+    "أنيميشن",
+    "براند",
+    "انتقال",
+    "فيديو"
+  ],
+  "tags_en": [
+    "logo",
+    "animation",
+    "brand",
+    "intro",
+    "video"
+  ],
+  "ar": "عايز أنيميشن قصير للوجو [اسم البراند ووصف اللوجو] مدته [3] ثواني.\nالتفاصيل:\n1. وصف اللوجو زي ما هو: الشكل واللون والخط، وممنوع تغيير تصميمه.\n2. حركة الدخول: [ظهور من التلاشي / سحب من تحت / تكبير خفيف] في [1] ثانية.\n3. ثبات اللوجو [1.5] ثانية في نص الكادر، بحجم واضح على الموبايل.\n4. حركة الخروج: [تلاشي / انسحاب لفوق] في [0.5] ثانية.\n5. الخلفية [سادة غامقة / شفافة]، وإضاءة ناعمة، ومن غير موسيقى أو بصوت خفيف جدًا.\nمثال: «لوجو دائري أبيض على خلفية سودا، ظهور بتلاشي وتكبير 5%، ثبات 1.5 ثانية».\nممنوع: تغيير ألوان اللوجو أو خطه، أو حركة فيها دوران كامل أو ارتداد مبالغ فيه.",
+  "en": "I want a short animation for the [BRAND NAME] logo described as [LOGO DESCRIPTION], [3] seconds long.\nDetails:\n1. Describe the logo exactly as it is: shape, colour, typeface; the design must not change.\n2. Entrance: [fade in / slide up / slight scale up] over [1] second.\n3. Hold the logo for [1.5] seconds centred, at a size that reads on a phone.\n4. Exit: [fade out / slide up away] over [0.5] seconds.\n5. Background [solid dark / transparent], soft light, no music or very quiet sound.\nExample: \"a white circular logo on black, fades in with a five percent scale up, holds for 1.5 seconds\".\nForbidden: changing the logo colours or typeface, a full spin, or a bouncy overshoot."
+},
+{
+  "id": "video-training-video",
+  "section": "video",
+  "title_ar": "فيديو تدريب للموظفين",
+  "title_en": "Staff training video",
+  "desc_ar": "فيديو شرح داخلي خطوة بخطوة، بيتقاس عليه إن الموظف فهم ولا لأ.",
+  "desc_en": "An internal how-to video in numbered steps, with a check that the employee actually got it.",
+  "tags_ar": [
+    "تدريب",
+    "موظفين",
+    "شرح داخلي",
+    "خطوات",
+    "فيديو"
+  ],
+  "tags_en": [
+    "training",
+    "staff",
+    "internal how-to",
+    "steps",
+    "video"
+  ],
+  "ar": "عايز فيديو تدريب داخلي مدته [5] دقايق عن [العملية أو الأداة]، للموظفين الجدد في [القسم].\nالتفاصيل:\n1. ابدأ بالنتيجة: إيه اللي الموظف هيقدر يعمله بعد الفيديو.\n2. قسّم العملية لـ[5-7] خطوات مرقمة، كل خطوة في مشهد واحد وشاشة واحدة.\n3. كل خطوة: اللي بيتعمل، الأزرار أو الشاشات اللي تظهر، والغلط الشائع فيها.\n4. حدد المشاهد اللي محتاجة تسجيل شاشة والمشاهد اللي محتاجة كلام على شريحة.\n5. في الآخر: 3 أسئلة سريعة يتأكد بيها الموظف إنه فهم، ومين يرجع له لو وقف.\nمثال: «خطوات عمل أوردر في النظام، 6 خطوات، كل خطوة تسجيل شاشة 40 ثانية».\nممنوع: كلام نظري عن أهمية العملية، أو خطوات من غير ترتيب، أو إغفال الأخطاء الشائعة.",
+  "en": "I want an internal training video, [5] minutes long, about [PROCESS OR TOOL] for new staff in [DEPARTMENT].\nDetails:\n1. Open with the outcome: what the employee will be able to do after watching.\n2. Break the process into [5-7] numbered steps, one scene and one screen per step.\n3. Each step: what is done, the buttons or screens shown, and the common mistake at that step.\n4. Mark which scenes need a screen recording and which need narration over a slide.\n5. End with three quick questions the employee can use to check their understanding, and who to ask when stuck.\nExample: \"steps to create an order in the system, six steps, about 40 seconds of screen recording each\".\nForbidden: theory about why the process matters, unordered steps, or skipping the common mistakes."
+}
+);
