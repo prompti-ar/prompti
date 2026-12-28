@@ -762,7 +762,6 @@
   <url><loc>https://prompti.pages.dev/prompts/music/music-podcast-intro</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/music/music-occasion</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/music/music-loop</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/music/music-voiceover</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/music/music-fix</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/video/video-image-to-video</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/video/video-camera-move</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -772,4 +771,9 @@
   <url><loc>https://prompti.pages.dev/prompts/video/video-kids-cartoon</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/video/video-logo-animation</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/video/video-training-video</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://prompti.pages.dev/prompts/podcast/</loc><lastmod>2026-12-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://prompti.pages.dev/prompts/podcast/podcast-episode-plan</loc><lastmod>2026-12-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://prompti.pages.dev/prompts/podcast/podcast-interview-questions</loc><lastmod>2026-12-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://prompti.pages.dev/prompts/podcast/podcast-show-notes</loc><lastmod>2026-12-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://prompti.pages.dev/prompts/podcast/podcast-voiceover</loc><lastmod>2026-12-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 </urlset>

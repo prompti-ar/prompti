@@ -179,28 +179,7 @@ window.PROMPTS.push(
   "ar": "محتاج موسيقى خلفية لمدة [٣ / ٥] دقايق لفيديو [شرح / تدريب / جلسة عمل]، والموسيقى مش هي البطل.\nالمطلوب:\n1. ستايل بالإنجليزي: ambient أو lo-fi، إيقاع هادي [BPM]، آلات قليلة، ومن غير أصوات مفاجئة.\n2. وصف بيتكرر كل ٣٠ ثانية تقريبًا، عشان المونتاج يقدر يعمل لوب من غير ما يبان القطع.\n3. تعليمات: من غير انتقالات قوية، من غير دخول وخروج آلات، ومن غير صوت بيشبه التنبيه.\n4. إزاي أختبر اللوب: اسمع ٣ دقايق وأنا بشتغل، لو انتبهت للموسيقى يبقى عالية أو فيها تفاصيل كتير.\n5. نسخة أخف لمكالمات أو تسجيل شاشة.\nقواعد: من غير كلام، ومن غير إيقاع سريع، والوصف بالإنجليزي.",
   "en": "I need [3 / 5] minutes of background music for a [TUTORIAL / TRAINING / FOCUS] video where the music is not the star.\nProduce:\n1. An English style line: ambient or lo-fi, calm tempo in BPM, few instruments, no sudden sounds.\n2. A pattern that repeats roughly every 30 seconds so the edit can loop it without a visible cut.\n3. Notes: no strong transitions, no instrument entries or exits, and nothing that sounds like a notification.\n4. How to test the loop: listen for three minutes while working; if you notice the music, it is too loud or too busy.\n5. A lighter version for calls or screen recordings.\nRules: no vocals, no fast beat, English style line."
 },
-{
-  "id": "music-voiceover",
-  "section": "music",
-  "title_ar": "بريف تعليق صوتي (TTS)",
-  "title_en": "Voiceover brief for TTS",
-  "desc_ar": "يجهّز نص تعليق صوتي بوقفات ونبرة، مناسب لأداة تحويل النص لصوت.",
-  "desc_en": "Prepares a voiceover script with pauses and tone for a text-to-speech tool.",
-  "tags_ar": [
-    "تعليق صوتي",
-    "TTS",
-    "فيديو",
-    "صوت"
-  ],
-  "tags_en": [
-    "voiceover",
-    "tts",
-    "video",
-    "audio"
-  ],
-  "ar": "محتاج نص تعليق صوتي لفيديو [الموضوع]، مدته [المدة]، بيتكلم بلهجة [مصرية / فصحى] بنبرة [ودودة / جدية / متحمسة].\nالمطلوب:\n1. النص مقسم لمقاطع قصيرة (سطر أو سطرين)، وكل مقطع جنبه توقيت تقريبي.\n2. علامات الأداء: [وقفة] بعد الجمل المهمة، و[تشديد] على الكلمات اللي محتاجة وزن، من غير رموز غريبة.\n3. نسخة من غير علامات، لو الأداة مش بتفهمها.\n4. كلمات ممنوعة أستبدلها قبل التوليد (أرقام طويلة، اختصارات إنجليزي، أسماء صعبة) وبدايلها.\n5. إزاي أختبر المقطع الأول بس، قبل ما أولّد الفيديو كله.\nقواعد: جمل قصيرة، ومفيش كلام بيلف ويدور، والشرح بالعربي.",
-  "en": "I need a voiceover script for a [TOPIC] video, [LENGTH], spoken in [Egyptian / formal Arabic] with a [friendly / serious / excited] tone.\nProduce:\n1. The script split into short blocks (one or two lines), each with an approximate timecode.\n2. Performance marks: [pause] after key lines and [emphasis] on words that need weight, using no odd symbols.\n3. A clean version without marks, in case the tool cannot read them.\n4. Words to replace before generating (long numbers, English abbreviations, hard names) and their substitutes.\n5. How to test the first block only, before generating the whole video.\nRules: short sentences, no filler, explanation in Arabic."
-},
+
 {
   "id": "music-fix",
   "section": "music",
