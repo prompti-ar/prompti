@@ -214,6 +214,13 @@
   var block = document.querySelector(".pblock");
   if (!arPre || !block || !block.parentNode) return;
   if (document.querySelector(".tryrow")) return;
+  if ((currentText().length || 0) > 3000) {
+    var longNote = document.createElement("p");
+    longNote.className = "try-note";
+    longNote.textContent = "البرومبت ده طويل على الفتح التلقائي — انسخه بزر النسخ اللي فوق والصقه في الأداة.";
+    block.parentNode.insertBefore(longNote, block.nextSibling);
+    return;
+  }
 
   var row = document.createElement("div");
   row.className = "tryrow";
