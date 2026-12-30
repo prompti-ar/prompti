@@ -318,12 +318,11 @@
     return true;
   }
   function run() {
-    if (fixCounts()) return;
-    var tries = 0;
-    var t = setInterval(function () {
-      tries++;
-      if (fixCounts() || tries > 20) clearInterval(t);
-    }, 400);
+    /* بنعيد التطبيق كذا مرة: app.js بيحط العنوان من config.js بعد التحميل،
+       فممكن يكتب رقم قديم لو الكاش قدّم نسخة قديمة من config.js */
+    [0, 700, 1600, 3200, 6000].forEach(function (ms) {
+      setTimeout(fixCounts, ms);
+    });
   }
   if (document.readyState === "complete") run();
   else window.addEventListener("load", function () { setTimeout(run, 300); });
