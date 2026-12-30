@@ -276,3 +276,55 @@
     window.open(url, "_blank", "noopener");
   });
 })();
+
+/* ============================================================
+   مزامنة الأرقام المكتوبة في الصفحة مع بيانات البرومبتات الحقيقية.
+   السبب: لو نسخة HTML قديمة اتخزنت في أي كاش (متصفح أو حافة)،
+   العنوان والأرقام المكتوبة بتبان قديمة. الدالة دي بتقرأ العدد من
+   نفس ملفات البيانات اللي المكتبة بتقرا منها وتصلّح الأرقام الظاهرة.
+   ============================================================ */
+(function () {
+  function fixCounts() {
+    var P = window.PROMPTS;
+    if (!P || !P.length) return false;
+    var n = P.length, secs = {}, i;
+    for (i = 0; i < P.length; i++) if (P[i].section) secs[P[i].section] = 1;
+    var sn = Object.keys(secs).length;
+
+    document.title = document.title
+      .replace(/[0-9][0-9,]*\s*برومبت/, n + " برومبت")
+      .replace(/[0-9]+\s*قسم/, sn + " قسم");
+
+    var meta = document.getElementById("libMeta");
+    if (meta && /برومبت|قسم/.test(meta.textContent)) {
+      meta.textContent = meta.textContent
+        .replace(/[0-9][0-9,]*\s*برومبت/, n + " برومبت")
+        .replace(/[0-9]+\s*قسم/, sn + " قسم");
+    }
+    var eyebrow = document.querySelector(".poster-eyebrow");
+    if (eyebrow) {
+      eyebrow.textContent = eyebrow.textContent.replace(/[0-9][0-9,]*\s*برومبت/, n + " برومبت");
+    }
+    var badge = document.getElementById("statBadge");
+    if (badge) badge.textContent = String(n);
+    var metas = document.querySelectorAll(".sec-meta");
+    for (i = 0; i < metas.length; i++) {
+      var t = metas[i].textContent;
+      if (/[0-9]+\s*قسم/.test(t) && /[0-9][0-9,]*\s*برومبت/.test(t)) {
+        metas[i].textContent = t.replace(/[0-9]+\s*قسم/, sn + " قسم")
+                                .replace(/[0-9][0-9,]*\s*برومبت/, n + " برومبت");
+      }
+    }
+    return true;
+  }
+  function run() {
+    if (fixCounts()) return;
+    var tries = 0;
+    var t = setInterval(function () {
+      tries++;
+      if (fixCounts() || tries > 20) clearInterval(t);
+    }, 400);
+  }
+  if (document.readyState === "complete") run();
+  else window.addEventListener("load", function () { setTimeout(run, 300); });
+})();

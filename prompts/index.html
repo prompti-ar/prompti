@@ -217,6 +217,16 @@
   var input=document.getElementById('libSearch');
   var items=[].slice.call(document.querySelectorAll('#libList .tool'));
   var meta=document.getElementById('libMeta');
+  /* الإجمالي بيتحسب من أعداد الأقسام المكتوبة في الصفحة نفسها، مش رقم ثابت */
+  var total=0, secCount=items.length;
+  items.forEach(function(li){
+    var m=(li.textContent||'').match(/([0-9][0-9,]*)\s*برومبت/);
+    if(m) total+=parseInt(m[1].replace(/,/g,''),10);
+  });
+  if(total>0){
+    document.title=document.title.replace(/[0-9][0-9,]*\s*برومبت/, total+' برومبت')
+                                 .replace(/[0-9]+\s*قسم/, secCount+' قسم');
+  }
   var empty=document.getElementById('libEmpty');
   function apply(){
     var q=(input.value||'').trim();
@@ -227,7 +237,7 @@
       li.style.display=ok?'':'none';
       if(ok) shown++;
     });
-    meta.textContent=q?(shown+' قسم فيه «'+q+'»'):('28 قسم · 654 برومبت');
+    meta.textContent=q?(shown+' قسم فيه «'+q+'»'):(secCount+' قسم · '+total+' برومبت');
     empty.hidden=shown!==0;
   }
   input.addEventListener('input',apply);
