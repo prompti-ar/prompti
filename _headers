@@ -1,3 +1,7 @@
+# الـHTML بيتأكد من السيرفر كل مرة: مفيش رقم قديم من الكاش، والكاش لسه شغال
+/*
+  Cache-Control: public, max-age=0, must-revalidate
+
 # خطوط الموقع ثابتة ومش بتتغير، فالمتصفح يخزنها سنة
 /assets/fonts/*
   Cache-Control: public, max-age=31536000, immutable
