@@ -136,10 +136,18 @@
   <url><loc>https://prompti.pages.dev/prompts/legal/legal-contract-risk-review</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/legal/legal-simple-nda</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/legal/legal-freelance-agreement</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/finance/</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/finance/finance-simple-model</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/finance/finance-cash-flow-risk</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://prompti.pages.dev/prompts/finance/finance-product-cost-pricing</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://prompti.pages.dev/prompts/finance/</loc><lastmod>2027-01-02</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://prompti.pages.dev/prompts/finance/finance-simple-model</loc><lastmod>2027-01-02</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://prompti.pages.dev/prompts/finance/finance-vat-invoice</loc><lastmod>2027-01-02</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://prompti.pages.dev/prompts/finance/finance-monthly-close</loc><lastmod>2027-01-02</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://prompti.pages.dev/prompts/finance/finance-receivables-aging</loc><lastmod>2027-01-02</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://prompti.pages.dev/prompts/finance/finance-ad-cost-ceiling</loc><lastmod>2027-01-02</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://prompti.pages.dev/prompts/finance/finance-freelance-day-rate</loc><lastmod>2027-01-02</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://prompti.pages.dev/prompts/finance/finance-installment-vs-cash</loc><lastmod>2027-01-02</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://prompti.pages.dev/prompts/finance/finance-read-statements</loc><lastmod>2027-01-02</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://prompti.pages.dev/prompts/finance/finance-runway</loc><lastmod>2027-01-02</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://prompti.pages.dev/prompts/finance/finance-cash-flow-risk</loc><lastmod>2027-01-02</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://prompti.pages.dev/prompts/finance/finance-product-cost-pricing</loc><lastmod>2027-01-02</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/hr/</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/hr/hr-cv-screening</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://prompti.pages.dev/prompts/hr/hr-offer-letter</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
